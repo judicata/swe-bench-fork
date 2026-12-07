@@ -1,0 +1,41 @@
+bugs:
+- id: B1a
+  kind: original
+  title: A zero Float equals S.false (and raises TypeError against a Relational) because Float.__eq__
+    applies its zero short-cut before the Boolean check
+  tests:
+  - test_b1a_eq_false
+  - test_b1a_ne_false
+  - test_b1a_other_precisions
+  - test_b1a_negative_zero
+  - test_b1a_parsed_zero
+  - test_b1a_eq_ne_zero_float_false
+  - test_b1a_list_membership
+  - test_b1a_list_index_raises
+  - test_b1a_finiteset_contains
+  - test_b1a_eq_relational
+  - test_b1a_ne_relational
+  - test_b1a_eq_unevaluated_eq
+  - test_b1a_Eq_relational
+- id: B1b
+  kind: original
+  title: A zero Float equals any empty container (Tuple, EmptySet, Dict, Range, empty Matrix) because
+    Float.__eq__ answers `not other` for a non-Number
+  tests:
+  - test_b1b_empty_tuple
+  - test_b1b_ne_empty_tuple
+  - test_b1b_python_empty_tuple
+  - test_b1b_empty_set
+  - test_b1b_empty_dict
+  - test_b1b_empty_range
+  - test_b1b_empty_matrix
+- id: R1
+  kind: regression
+  title: A zero Float no longer equals Python False (the Boolean check also catches a sympified Python
+    bool)
+  tests:
+  - test_r1_eq_python_false
+  - test_r1_python_false_eq
+  - test_r1_ne_python_false
+  - test_r1_other_zero_floats
+  - test_r1_parsed_false

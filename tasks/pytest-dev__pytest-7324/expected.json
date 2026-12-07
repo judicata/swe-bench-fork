@@ -1,0 +1,202 @@
+{
+  "instance_id": "pytest-dev__pytest-7324",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "testing/test_mark_expression.py::test_valid_idents[True]": {
+        "base": "fail"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[False]": {
+        "base": "fail"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[None]": {
+        "base": "fail"
+      },
+      "testing/test_mark_expression.py::test_empty_is_false": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_basic[true-True0]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_basic[true-True1]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_basic[false-False]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_basic[not": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_basic[true": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_basic[false": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_basic[(not": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_syntax_oddeties[": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_syntax_oddeties[(": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_syntax_oddeties[not": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_syntax_errors[(-2-expected": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_syntax_errors[": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_syntax_errors[)-1-expected": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_syntax_errors[)": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_syntax_errors[not-4-expected": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_syntax_errors[not": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_syntax_errors[(not)-5-expected": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_syntax_errors[and-1-expected": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_syntax_errors[ident": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[.]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[...]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[:::]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[a:::c]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[a+-b]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[\\u05d0\\u05d1\\u05d2\\u05d3]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[aa\\u05d0\\u05d1\\u05d2\\u05d3cc]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[a[bcd]]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[1234]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[1234abcd]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[1234and]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[notandor]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[not_and_or]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[not[and]or]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[1234+5678]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[123.232]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[if]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[else]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_valid_idents[while]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[/]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[\\\\]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[^]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[*]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[=]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[&]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[%]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[$]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[#]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[@]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[!]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[~]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[{]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[}]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[\"]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[']": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[|]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[;]": {
+        "base": "pass"
+      },
+      "testing/test_mark_expression.py::test_invalid_idents[\\u2190]": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B2": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    }
+  }
+}

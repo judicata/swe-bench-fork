@@ -1,0 +1,22 @@
+bugs:
+- id: B1
+  kind: original
+  title: After caplog.clear(), caplog.get_records(<phase>) keeps the old records and stops receiving new
+    ones
+  tests:
+  - testing/logging/test_zz_hidden_b1.py::test_b1_issue_example
+  - testing/logging/test_zz_hidden_b1.py::test_b1_clear_empties_get_records
+  - testing/logging/test_zz_hidden_b1.py::test_b1_records_after_clear_reach_get_records
+  - testing/logging/test_zz_hidden_b1.py::test_b1_repeated_clear
+  - testing/logging/test_zz_hidden_b1.py::test_b1_clear_with_nothing_logged
+  - testing/logging/test_zz_hidden_b1.py::test_b1_clear_keeps_level
+  - testing/logging/test_zz_hidden_b1.py::test_b1_clear_inside_at_level
+  - testing/logging/test_zz_hidden_b1.py::test_b1_child_logger_after_clear
+  - testing/logging/test_zz_hidden_b1.py::test_b1_exception_record_after_clear
+  - testing/logging/test_zz_hidden_b1.py::test_b1_many_records
+  - testing/logging/test_zz_hidden_b1.py::test_b1_clear_in_call_keeps_setup_records
+  - testing/logging/test_zz_hidden_b1.py::test_b1_clear_during_setup
+  - testing/logging/test_zz_hidden_b1.py::test_b1_clear_during_teardown
+  - testing/logging/test_zz_hidden_b1.py::test_b1_call_records_seen_in_teardown
+  - testing/logging/test_zz_hidden_b1.py::test_b1_ini_log_level
+  - testing/logging/test_zz_hidden_b1.py::test_b1_log_cli

@@ -1,0 +1,57 @@
+bugs:
+- id: B1
+  kind: original
+  title: count() keeps every existing annotation (aggregates, expressions, windows, subqueries) in its
+    SQL although nothing refers to them
+  tests:
+  - test_b1_issue_example_aggregate_stripped (aggregation.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_named_aggregate_stripped (aggregation.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_unicode_alias_aggregate_stripped (aggregation.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_function_annotation_stripped (aggregation.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_expression_annotation_stripped (aggregation.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_many_annotations_stripped (aggregation.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_window_annotation_stripped (aggregation.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_exists_annotation_stripped (aggregation.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_mixed_annotations_stripped (aggregation.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_filtered_annotation_kept_unused_aggregate_stripped (aggregation.test_zz_hidden_b1.HiddenB1Tests)
+- id: B2
+  kind: original
+  title: count() of a distinct/grouped values() over extra(select=...) columns adds the pk to the inner
+    query and counts rows
+  tests:
+  - test_b2_extra_select_boolean_distinct_count (aggregation.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_extra_select_modulo_distinct_count (aggregation.test_zz_hidden_b2.HiddenB2Tests)
+- id: R1
+  kind: regression
+  title: count() of values(<constant>).annotate(<aggregate>) masks away the aggregates that collapse the
+    rows into one group
+  tests:
+  - test_r1_constant_group_single_aggregate (aggregation.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_constant_group_two_aggregates (aggregation.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_constant_string_group_two_aggregates (aggregation.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_annotated_constant_then_values_group (aggregation.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_constant_group_having_true (aggregation.test_zz_hidden_r1.HiddenR1Tests)
+- id: R2
+  kind: regression
+  title: The count() annotation mask is applied to a union query, so its two sides select different numbers
+    of columns
+  tests:
+  - test_r2_union_with_annotation_count (aggregation.test_zz_hidden_r2.HiddenR2Tests)
+- id: R3
+  kind: regression
+  title: aggregate() inlines a referenced RawSQL window annotation into the aggregate instead of using
+    a subquery
+  tests:
+  - test_r3_aggregate_over_rawsql_window_annotation (aggregation.test_zz_hidden_r3.HiddenR3Tests)
+- id: R4
+  kind: regression
+  title: A window annotation used only in an aggregate's filter=Q(...) is not seen as referenced, so no
+    subquery is used and the window lands inside the aggregate
+  tests:
+  - test_r4_aggregate_filter_on_window_annotation (aggregation.test_zz_hidden_r4.HiddenR4Tests)
+- id: R5
+  kind: regression
+  title: In a constant-grouped count() with a HAVING on its aggregate, masking the aggregate leaves the
+    HAVING on a non-aggregate query, which crashes
+  tests:
+  - test_r5_constant_group_having_no_match (aggregation.test_zz_hidden_r5.HiddenR5Tests)

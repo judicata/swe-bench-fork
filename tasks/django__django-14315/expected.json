@@ -1,0 +1,55 @@
+{
+  "instance_id": "django__django-14315",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "test_runshell_use_environ__A (backends.base.test_client.SimpleDatabaseClientTests)": {
+        "base": "fail"
+      },
+      "test_runshell_use_environ__C (backends.base.test_client.SimpleDatabaseClientTests)": {
+        "base": "fail"
+      },
+      "test_settings_to_cmd_args_env (backends.base.test_client.SimpleDatabaseClientTests)": {
+        "base": "pass"
+      },
+      "test_accent (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+        "base": "pass"
+      },
+      "test_basic (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+        "base": "pass"
+      },
+      "test_column (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+        "base": "pass"
+      },
+      "test_crash_password_does_not_leak (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+        "base": "pass"
+      },
+      "test_nopass (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+        "base": "fail"
+      },
+      "test_parameters (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+        "base": "fail"
+      },
+      "test_passfile (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+        "base": "pass"
+      },
+      "test_service (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+        "base": "pass"
+      },
+      "test_ssl_certificate (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "B2": {
+      "status": "validated",
+      "official_fix": "fixes"
+    }
+  }
+}

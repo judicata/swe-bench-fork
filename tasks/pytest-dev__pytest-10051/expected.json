@@ -1,0 +1,63 @@
+{
+  "instance_id": "pytest-dev__pytest-10051",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "testing/logging/test_fixture.py::test_clear_for_call_stage": {
+        "base": "fail"
+      },
+      "testing/logging/test_fixture.py::test_change_level": {
+        "base": "pass"
+      },
+      "testing/logging/test_fixture.py::test_with_statement": {
+        "base": "pass"
+      },
+      "testing/logging/test_fixture.py::test_log_access": {
+        "base": "pass"
+      },
+      "testing/logging/test_fixture.py::test_messages": {
+        "base": "pass"
+      },
+      "testing/logging/test_fixture.py::test_record_tuples": {
+        "base": "pass"
+      },
+      "testing/logging/test_fixture.py::test_unicode": {
+        "base": "pass"
+      },
+      "testing/logging/test_fixture.py::test_clear": {
+        "base": "pass"
+      },
+      "testing/logging/test_fixture.py::test_caplog_captures_for_all_stages": {
+        "base": "pass"
+      },
+      "testing/logging/test_fixture.py::test_fixture_help": {
+        "base": "pass"
+      },
+      "testing/logging/test_fixture.py::test_change_level_undo": {
+        "base": "pass"
+      },
+      "testing/logging/test_fixture.py::test_change_level_undos_handler_level": {
+        "base": "pass"
+      },
+      "testing/logging/test_fixture.py::test_ini_controls_global_log_level": {
+        "base": "pass"
+      },
+      "testing/logging/test_fixture.py::test_caplog_can_override_global_log_level": {
+        "base": "pass"
+      },
+      "testing/logging/test_fixture.py::test_caplog_captures_despite_exception": {
+        "base": "pass"
+      },
+      "testing/logging/test_fixture.py::test_log_report_captures_according_to_config_option_upon_failure": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    }
+  }
+}

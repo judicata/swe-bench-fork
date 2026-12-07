@@ -1,0 +1,47 @@
+bugs:
+- id: B1
+  kind: original
+  title: get_format does not accept a lazy format name or format string (TypeError from getattr; the time
+    filter swallows it and returns '')
+  tests:
+  - test_b1_date_filter_lazy_literal (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_date_filter_lazy_literal_datetime (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_date_filter_lazy_literal_time_value (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_date_filter_lazy_from_variable (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_date_filter_lazy_name (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_date_filter_lazy_name_localized (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_time_filter_lazy_name (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_date_filter_function (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_time_filter_function (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_name (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_literal (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_non_format_setting (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_name_without_l10n (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_name_explicit_lang (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_name_active_lang (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_input_formats (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_decimal_separator (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_int_valued (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_wrapper (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_pgettext_lazy (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_empty (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_unicode (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_twice (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_and_plain_share_cache (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_evaluated_at_call_time (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_custom_format_module (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_get_format_lazy_region_locale (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_date_format_lazy_literal (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_date_format_lazy_name (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_date_format_lazy_name_localized (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_date_format_lazy_name_without_l10n (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_date_format_lazy_unicode (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_time_format_lazy_literal (i18n.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_time_format_lazy_name (i18n.test_zz_hidden_b1.HiddenB1Tests)
+- id: B2
+  kind: original
+  title: get_format's cache key ignores use_l10n, so with an explicit lang the settings value and the
+    localized value share one entry
+  tests:
+  - test_b2_localized_then_settings_value (i18n.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_settings_value_then_localized (i18n.test_zz_hidden_b2.HiddenB2Tests)

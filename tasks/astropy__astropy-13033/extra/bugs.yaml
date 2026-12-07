@@ -1,0 +1,21 @@
+bugs:
+- id: B1
+  kind: original
+  title: The required-column ValueError names only the first required and first found column, so a mismatch
+    at a later position reads "expected 'time' ... but found 'time'"
+  tests:
+  - astropy/timeseries/tests/test_zz_hidden_b1.py::test_b1_issue_remove_column
+  - astropy/timeseries/tests/test_zz_hidden_b1.py::test_b1_remove_columns
+  - astropy/timeseries/tests/test_zz_hidden_b1.py::test_b1_remove_column_other_column_moves_up
+  - astropy/timeseries/tests/test_zz_hidden_b1.py::test_b1_keep_columns
+  - astropy/timeseries/tests/test_zz_hidden_b1.py::test_b1_rename_column
+  - astropy/timeseries/tests/test_zz_hidden_b1.py::test_b1_add_column_before_required
+  - astropy/timeseries/tests/test_zz_hidden_b1.py::test_b1_add_columns_before_required
+  - astropy/timeseries/tests/test_zz_hidden_b1.py::test_b1_three_required_mismatch_in_middle
+  - astropy/timeseries/tests/test_zz_hidden_b1.py::test_b1_wrong_order_found_on_unrelated_add
+  - astropy/timeseries/tests/test_zz_hidden_b1.py::test_b1_binned_remove_time_bin_size
+  - astropy/timeseries/tests/test_zz_hidden_b1.py::test_b1_binned_relaxed_building
+  - astropy/timeseries/tests/test_zz_hidden_b1.py::test_b1_binned_after_relaxed_building
+  - astropy/timeseries/tests/test_zz_hidden_b1.py::test_b1_decorated_subclass_remove_column
+  - astropy/timeseries/tests/test_zz_hidden_b1.py::test_b1_decorated_subclass_constructor
+  - astropy/timeseries/tests/test_zz_hidden_b1.py::test_b1_decorated_subclass_relaxed_building

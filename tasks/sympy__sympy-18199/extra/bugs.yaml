@@ -1,0 +1,73 @@
+bugs:
+- id: B2
+  kind: original
+  title: nthroot_mod never reduces a mod p, so for n = 1 and a >= p it returns a itself (nthroot_mod(12,
+    1, 7) -> 12)
+  tests:
+  - test_b2_n1_a_above_p
+  - test_b2_n1_a_above_p_all
+- id: B3
+  kind: original
+  title: nthroot_mod(a, 2, p, True) returns [] instead of None when a has no square root mod p
+  tests:
+  - test_b3_no_sqrt_all_roots
+  - test_b3_no_sqrt_a_above_p
+  - test_b3_sweep_a_below_p
+  - test_b3_sweep_a_above_p
+- id: B4a
+  kind: original
+  title: nthroot_mod(..., True) and solveset find no root of x**n = a mod m when gcd(a, m) > 1 on a modulus
+    with a primitive root (Euler-criterion shortcut)
+  tests:
+  - test_b4a_cube_root_mod_6
+  - test_b4a_fourth_root_mod_6
+  - test_b4a_cube_root_mod_18
+  - test_b4a_fourth_root_mod_50
+  - test_b4a_solveset_cube_mod_6
+- id: B4b
+  kind: original
+  title: is_nthpow_residue(a, n, m) is False for solvable cases with gcd(a, m) > 1 (2 = 2**3 mod 6), and
+    nthroot_mod(2, 3, 6) does not return the smallest root 2
+  tests:
+  - test_b4b_smallest_cube_mod_6
+  - test_b4b_residue_2_3_6
+  - test_b4b_residue_4_4_6
+  - test_b4b_residue_9_3_18
+  - test_b4b_residue_2_3_10
+  - test_b4b_residue_sweep
+- id: B5
+  kind: original
+  title: nthroot_mod(a, 2, m) for composite m returns sqrt_mod's root, not the smallest root its docstring
+    promises (nthroot_mod(4, 2, 12) -> 4)
+  tests:
+  - test_b5_smallest_sqrt_mod_12
+  - test_b5_smallest_sqrt_mod_40
+  - test_b5_sweep_composite
+- id: R1
+  kind: regression
+  title: nthroot_mod(a, n, 0) raises ZeroDivisionError instead of ValueError (a %= p runs before the modulus
+    is validated)
+  tests:
+  - test_r1_modulus_zero
+  - test_r1_modulus_zero_a_zero
+- id: B1
+  kind: original
+  title: nthroot_mod has no case for a = 0 mod a prime p, so x**n = 0 mod p raises ValueError (Log does
+    not exist) or returns wrong roots instead of 0 / [0], and solveset(Mod(x**n, p)) does not give the
+    multiples of p
+  tests:
+  - test_b1_prime_n_all
+  - test_b1_prime_n_default
+  - test_b1_composite_n_all
+  - test_b1_composite_n_default
+  - test_b1_a_is_p
+  - test_b1_a_is_p_squared
+  - test_b1_n_not_dividing
+  - test_b1_n_above_p
+  - test_b1_p_two
+  - test_b1_p_three
+  - test_b1_huge_n
+  - test_b1_large_prime
+  - test_b1_solveset_p_17
+  - test_b1_solveset_p_7
+  - test_b1_solveset_p_2

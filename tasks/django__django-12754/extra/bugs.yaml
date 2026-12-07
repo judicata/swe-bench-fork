@@ -1,0 +1,49 @@
+bugs:
+- id: B1a
+  kind: original
+  title: A new subclass redeclaring a field removed from its base is created before the RemoveField and
+    clashes
+  tests:
+  - test_b1a_base_field_removed_and_other_added (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_cross_app_base (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_direct_base_is_existing_subclass (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_existing_sibling_subclass (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_explicit_parent_link (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_field_type_changes_on_the_move (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_issue_example (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_moved_field_in_index (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_moved_field_in_index_together (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_moved_field_in_unique_constraint (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_moved_field_in_unique_together (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_moved_field_is_order_with_respect_to (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_multiple_inheritance_first_base (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_multiple_inheritance_second_base (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_one_of_several_fields_moved (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_other_operations_in_same_app (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_removed_base_field_is_m2m (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_removed_base_field_is_relational (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_several_fields_moved (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_subclass_name_sorts_after_base (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_subclass_with_index_on_moved_field (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_two_new_subclasses (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_unicode_field_name (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_unmanaged_subclass (migrations.test_zz_hidden_b1a.HiddenB1aTests)
+- id: B1b
+  kind: original
+  title: 'A field moved to a new subclass while the base''s field is renamed away: clash'
+  tests:
+  - test_b1b_base_field_renamed_away (migrations.test_zz_hidden_b1b.HiddenB1bTests)
+- id: B2
+  kind: original
+  title: An AddField on a base model gets no dependency on the DeleteModel of a subclass declaring a field
+    of that name
+  tests:
+  - test_b2_delete_subclass_and_add_field_to_base (migrations.test_zz_hidden_b2.HiddenB2Tests)
+- id: B3
+  kind: original
+  title: A new subclass of a renamed base is created before the RenameModel (base dependency not satisfied
+    by RenameModel; RenameModel depends on the new subclass; original bugs B3 and B4)
+  tests:
+  - test_b3_new_subclass_of_renamed_base (migrations.test_zz_hidden_b3.HiddenB3Tests)
+  also_covers:
+  - B4

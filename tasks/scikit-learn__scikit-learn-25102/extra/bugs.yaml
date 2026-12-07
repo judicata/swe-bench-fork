@@ -1,0 +1,35 @@
+bugs:
+- id: B1
+  kind: original
+  title: Feature selectors with pandas output lose the input dtypes because transform converts the frame
+    to one numpy array first
+  tests:
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_issue_example_fit_transform
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_issue_example_fit_then_transform
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_issue_example_global_config
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_variance_threshold_mixed_dtypes
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_select_from_model_string_columns
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_rfe
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_output_keeps_input_column_order
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_string_index
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_single_row_transform
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_nullable_int_with_na
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_float16_with_nan
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_unicode_column_names
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_large_int64_values_exact
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_pipeline_of_selectors
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_sequential_column_transformers
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_column_transformer_child
+  - sklearn/feature_selection/tests/test_zz_hidden_b1.py::test_b1_feature_union
+- id: R1
+  kind: regression
+  title: Selectors with pandas output skip check_array at transform time, so NaN, inf, pd.NA, object NaN,
+    complex values and empty frames are accepted
+  tests:
+  - sklearn/feature_selection/tests/test_zz_hidden_r1.py::test_r1_nan_rejected
+  - sklearn/feature_selection/tests/test_zz_hidden_r1.py::test_r1_inf_rejected
+  - sklearn/feature_selection/tests/test_zz_hidden_r1.py::test_r1_empty_frame_rejected
+  - sklearn/feature_selection/tests/test_zz_hidden_r1.py::test_r1_complex_rejected
+  - sklearn/feature_selection/tests/test_zz_hidden_r1.py::test_r1_object_nan_rejected
+  - sklearn/feature_selection/tests/test_zz_hidden_r1.py::test_r1_nullable_int_na_rejected
+  - sklearn/feature_selection/tests/test_zz_hidden_r1.py::test_r1_nan_rejected_with_preservation_requested

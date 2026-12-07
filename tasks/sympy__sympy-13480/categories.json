@@ -1,0 +1,186 @@
+{
+  "test_coth__A": {
+    "category": "A",
+    "split_from": "test_coth"
+  },
+  "test_coth__B": {
+    "category": "B",
+    "split_from": "test_coth"
+  },
+  "test_coth__N": {
+    "category": "N",
+    "split_from": "test_coth"
+  },
+  "test_sinh": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sinh_series": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_cosh": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_cosh_series": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_tanh": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_tanh_series": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_coth_series": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_csch": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_csch_series": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sech": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sech_series": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_asinh": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_asinh_rewrite": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_asinh_series": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_acosh": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_acosh_rewrite": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_acosh_series": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_asech": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_asech_series": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_asech_rewrite": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_acsch": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_acsch_infinities": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_acsch_rewrite": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_atanh": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_atanh_rewrite": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_atanh_series": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_acoth": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_acoth_rewrite": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_acoth_series": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_inverses": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_leading_term": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_complex": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_complex_2899": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_simplifications": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_4136": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sinh_rewrite": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_cosh_rewrite": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_tanh_rewrite": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_coth_rewrite": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_csch_rewrite": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sech_rewrite": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_derivs": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sinh_expansion": {
+    "category": "P",
+    "split_from": null
+  }
+}

@@ -1,0 +1,19 @@
+bugs:
+- id: B1
+  kind: original
+  title: ProjectState accepts a non-set real_apps (converting it, or treating a falsy one as empty) instead
+    of asserting it is a set
+  tests:
+  - test_b1_list_rejected (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_positional_list_rejected (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_tuple_rejected (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_str_rejected (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_dict_rejected (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_dict_keys_rejected (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_generator_rejected (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_graph_make_state_list_rejected (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_empty_list_rejected (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_empty_str_rejected (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_zero_rejected (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_false_rejected (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_nonzero_int_rejected (migrations.test_zz_hidden_b1.HiddenB1Tests)

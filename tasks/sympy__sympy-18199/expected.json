@@ -1,0 +1,381 @@
+{
+  "instance_id": "sympy__sympy-18199",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "test_solve_modular": {
+        "base": "fail"
+      },
+      "test_invert_real": {
+        "base": "pass"
+      },
+      "test_invert_complex": {
+        "base": "pass"
+      },
+      "test_domain_check": {
+        "base": "pass"
+      },
+      "test_issue_11536": {
+        "base": "pass"
+      },
+      "test_issue_17479": {
+        "base": "pass"
+      },
+      "test_is_function_class_equation": {
+        "base": "pass"
+      },
+      "test_garbage_input": {
+        "base": "pass"
+      },
+      "test_solve_mul": {
+        "base": "pass"
+      },
+      "test_solve_invert": {
+        "base": "pass"
+      },
+      "test_errorinverses": {
+        "base": "pass"
+      },
+      "test_solve_polynomial": {
+        "base": "pass"
+      },
+      "test_return_root_of": {
+        "base": "pass"
+      },
+      "test__has_rational_power": {
+        "base": "pass"
+      },
+      "test_solveset_sqrt_1": {
+        "base": "pass"
+      },
+      "test_solveset_sqrt_2": {
+        "base": "pass"
+      },
+      "test_solve_polynomial_symbolic_param": {
+        "base": "pass"
+      },
+      "test_solve_rational": {
+        "base": "pass"
+      },
+      "test_solveset_real_gen_is_pow": {
+        "base": "pass"
+      },
+      "test_no_sol": {
+        "base": "pass"
+      },
+      "test_sol_zero_real": {
+        "base": "pass"
+      },
+      "test_no_sol_rational_extragenous": {
+        "base": "pass"
+      },
+      "test_solve_polynomial_cv_1a": {
+        "base": "pass"
+      },
+      "test_solveset_real_rational": {
+        "base": "pass"
+      },
+      "test_solveset_real_log": {
+        "base": "pass"
+      },
+      "test_poly_gens": {
+        "base": "pass"
+      },
+      "test_solve_abs": {
+        "base": "pass"
+      },
+      "test_issue_9565": {
+        "base": "pass"
+      },
+      "test_issue_10069": {
+        "base": "pass"
+      },
+      "test_real_imag_splitting": {
+        "base": "pass"
+      },
+      "test_units": {
+        "base": "pass"
+      },
+      "test_solve_only_exp_1": {
+        "base": "pass"
+      },
+      "test_atan2": {
+        "base": "pass"
+      },
+      "test_piecewise_solveset": {
+        "base": "pass"
+      },
+      "test_solveset_complex_polynomial": {
+        "base": "pass"
+      },
+      "test_sol_zero_complex": {
+        "base": "pass"
+      },
+      "test_solveset_complex_rational": {
+        "base": "pass"
+      },
+      "test_solveset_complex_exp": {
+        "base": "pass"
+      },
+      "test_solveset_real_exp": {
+        "base": "pass"
+      },
+      "test_solve_complex_log": {
+        "base": "pass"
+      },
+      "test_solve_complex_sqrt": {
+        "base": "pass"
+      },
+      "test_solveset_complex_tan": {
+        "base": "pass"
+      },
+      "test_solve_invalid_sol": {
+        "base": "pass"
+      },
+      "test_solveset": {
+        "base": "pass"
+      },
+      "test__solveset_multi": {
+        "base": "pass"
+      },
+      "test_conditionset": {
+        "base": "pass"
+      },
+      "test_solveset_domain": {
+        "base": "pass"
+      },
+      "test_improve_coverage": {
+        "base": "pass"
+      },
+      "test_issue_9522": {
+        "base": "pass"
+      },
+      "test_solvify": {
+        "base": "pass"
+      },
+      "test_abs_invert_solvify": {
+        "base": "pass"
+      },
+      "test_linear_eq_to_matrix": {
+        "base": "pass"
+      },
+      "test_issue_16577": {
+        "base": "pass"
+      },
+      "test_linsolve": {
+        "base": "pass"
+      },
+      "test_linsolve_immutable": {
+        "base": "pass"
+      },
+      "test_solve_decomposition": {
+        "base": "pass"
+      },
+      "test_nonlinsolve_basic": {
+        "base": "pass"
+      },
+      "test_nonlinsolve_abs": {
+        "base": "pass"
+      },
+      "test_raise_exception_nonlinsolve": {
+        "base": "pass"
+      },
+      "test_trig_system": {
+        "base": "pass"
+      },
+      "test_nonlinsolve_positive_dimensional": {
+        "base": "pass"
+      },
+      "test_nonlinsolve_polysys": {
+        "base": "pass"
+      },
+      "test_nonlinsolve_using_substitution": {
+        "base": "pass"
+      },
+      "test_nonlinsolve_complex": {
+        "base": "pass"
+      },
+      "test_issue_5132_1": {
+        "base": "pass"
+      },
+      "test_issue_5132_2": {
+        "base": "pass"
+      },
+      "test_issue_6752": {
+        "base": "pass"
+      },
+      "test_issue_2777": {
+        "base": "pass"
+      },
+      "test_issue_8828": {
+        "base": "pass"
+      },
+      "test_nonlinsolve_conditionset": {
+        "base": "pass"
+      },
+      "test_substitution_basic": {
+        "base": "pass"
+      },
+      "test_issue_5132_substitution": {
+        "base": "pass"
+      },
+      "test_raises_substitution": {
+        "base": "pass"
+      },
+      "test_issue_9556": {
+        "base": "pass"
+      },
+      "test_issue_9611": {
+        "base": "pass"
+      },
+      "test_issue_9557": {
+        "base": "pass"
+      },
+      "test_issue_9778": {
+        "base": "pass"
+      },
+      "test_issue_10214": {
+        "base": "pass"
+      },
+      "test_issue_9849": {
+        "base": "pass"
+      },
+      "test_issue_9953": {
+        "base": "pass"
+      },
+      "test_issue_9913": {
+        "base": "pass"
+      },
+      "test_issue_10397": {
+        "base": "pass"
+      },
+      "test_issue_14987": {
+        "base": "pass"
+      },
+      "test_simplification": {
+        "base": "pass"
+      },
+      "test_issue_10555": {
+        "base": "pass"
+      },
+      "test_issue_8715": {
+        "base": "pass"
+      },
+      "test_issue_11174": {
+        "base": "pass"
+      },
+      "test_issue_11534": {
+        "base": "pass"
+      },
+      "test_issue_10477": {
+        "base": "pass"
+      },
+      "test_issue_10671": {
+        "base": "pass"
+      },
+      "test_issue_11064": {
+        "base": "pass"
+      },
+      "test_issue_12478": {
+        "base": "pass"
+      },
+      "test_issue_12429": {
+        "base": "pass"
+      },
+      "test_solveset_arg": {
+        "base": "pass"
+      },
+      "test__is_finite_with_finite_vars": {
+        "base": "pass"
+      },
+      "test_issue_13550": {
+        "base": "pass"
+      },
+      "test_issue_13849": {
+        "base": "pass"
+      },
+      "test_issue_14223": {
+        "base": "pass"
+      },
+      "test_issue_10158": {
+        "base": "pass"
+      },
+      "test_issue_14300": {
+        "base": "pass"
+      },
+      "test_issue_14454": {
+        "base": "pass"
+      },
+      "test_term_factors": {
+        "base": "pass"
+      },
+      "test_transolve": {
+        "base": "pass"
+      },
+      "test_exponential_real": {
+        "base": "pass"
+      },
+      "test_expo_conditionset": {
+        "base": "pass"
+      },
+      "test_exponential_symbols": {
+        "base": "pass"
+      },
+      "test_is_exponential": {
+        "base": "pass"
+      },
+      "test_solve_exponential": {
+        "base": "pass"
+      },
+      "test_logarithmic": {
+        "base": "pass"
+      },
+      "test_is_logarithmic": {
+        "base": "pass"
+      },
+      "test_solve_logarithm": {
+        "base": "pass"
+      },
+      "test_linear_coeffs": {
+        "base": "pass"
+      },
+      "test_is_modular": {
+        "base": "pass"
+      },
+      "test_invert_modular": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B2": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B3": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B4a": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "B4b": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B5": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "R1": {
+      "status": "validated",
+      "proven": true
+    },
+    "B1": {
+      "status": "validated",
+      "official_fix": "partly"
+    }
+  }
+}

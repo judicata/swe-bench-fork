@@ -1,0 +1,170 @@
+{
+  "test_partitions": {
+    "category": "A",
+    "split_from": null
+  },
+  "test_uniq": {
+    "category": "A",
+    "split_from": null
+  },
+  "test_is_palindromic": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_postorder_traversal": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_flatten": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_iproduct": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_group": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_subsets": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_variations": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_cartes": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_filter_symbols": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_numbered_symbols": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sift": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_take": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_dict_merge": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_prefixes": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_postfixes": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_topological_sort": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_strongly_connected_components": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_connected_components": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_rotate": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_multiset_partitions": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_multiset_combinations": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_multiset_permutations": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_binary_partitions": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_bell_perm": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_involutions": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_derangements": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_necklaces": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_bracelets": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_generate_oriented_forest": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_unflatten": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_common_prefix_suffix": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_minlex": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_ordered": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_runs": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_reshape": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_kbins": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_has_dups": {
+    "category": "P",
+    "split_from": null
+  },
+  "test__partition": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_ordered_partitions": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_rotations": {
+    "category": "P",
+    "split_from": null
+  }
+}

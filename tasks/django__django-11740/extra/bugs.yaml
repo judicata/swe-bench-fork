@@ -1,0 +1,56 @@
+bugs:
+- id: B1
+  kind: original
+  title: A field altered into a relation gets no dependency on the migration that provides the related
+    model
+  tests:
+  - test_b1_char_to_o2o_other_app (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_fk_retargeted_to_other_app (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_fk_to_model_created_in_same_change (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_fk_to_model_created_in_same_change_trimmed (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_fk_to_proxy_in_other_app (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_fk_to_swappable_model (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_m2m_retargeted_to_other_app (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_m2m_through_created_in_same_change (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_two_fields_to_two_apps (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_uuid_to_fk_other_app (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_uuid_to_fk_other_app_state_renders (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_uuid_to_fk_other_app_unmigrated (migrations.test_zz_hidden_b1.HiddenB1Tests)
+- id: B2
+  kind: original
+  title: Altering a field to point at a renamed model copies the old field's target without checking it
+    was a relation to that model
+  tests:
+  - test_b2_fk_retargeted_from_same_named_model_in_other_app (migrations.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_fk_retargeted_from_unrelated_model_to_renamed_model (migrations.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_integer_to_fk_to_renamed_model_app_sorting_last (migrations.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_integer_to_fk_to_renamed_model_other_app (migrations.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_integer_to_fk_to_renamed_model_same_app (migrations.test_zz_hidden_b2.HiddenB2Tests)
+- id: B3
+  kind: original
+  title: Altering a field to an FK whose to_field was renamed copies the old field's to_field without
+    checking the old field's target
+  tests:
+  - test_b3_fk_retargeted_keeps_new_to_field (migrations.test_zz_hidden_b3.HiddenB3Tests)
+  - test_b3_integer_to_fk_with_renamed_to_field (migrations.test_zz_hidden_b3.HiddenB3Tests)
+- id: B4
+  kind: original
+  title: Altering a field to an M2M whose through model was renamed copies the old field's through without
+    checking it had one
+  tests:
+  - test_b4_concrete_to_m2m_with_renamed_through (migrations.test_zz_hidden_b4.HiddenB4Tests)
+  - test_b4_m2m_gains_renamed_through (migrations.test_zz_hidden_b4.HiddenB4Tests)
+- id: R1
+  kind: regression
+  title: The new FK dependency, taken after the target was swapped back to the pre-rename model, orders
+    the AlterField after the other app's RenameModel
+  tests:
+  - test_r1_fk_to_renamed_model_other_app_null_changed (migrations.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_fk_to_renamed_model_other_app_to_field_changed (migrations.test_zz_hidden_r1.HiddenR1Tests)
+- id: R2
+  kind: regression
+  title: Dependencies computed from the cloned field on the not-null path crash ('str' object has no attribute
+    '_meta')
+  tests:
+  - test_r2_fk_null_to_not_null_other_app (migrations.test_zz_hidden_r2.HiddenR2Tests)
+  - test_r2_fk_null_to_not_null_same_app (migrations.test_zz_hidden_r2.HiddenR2Tests)

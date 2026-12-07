@@ -1,0 +1,114 @@
+{
+  "tests/test_domain_cpp.py::test_expressions__A": {
+    "category": "A",
+    "split_from": "tests/test_domain_cpp.py::test_expressions"
+  },
+  "tests/test_domain_cpp.py::test_expressions__B": {
+    "category": "B",
+    "split_from": "tests/test_domain_cpp.py::test_expressions"
+  },
+  "tests/test_domain_cpp.py::test_expressions__C": {
+    "category": "C",
+    "split_from": "tests/test_domain_cpp.py::test_expressions"
+  },
+  "tests/test_domain_cpp.py::test_expressions__N": {
+    "category": "N",
+    "split_from": "tests/test_domain_cpp.py::test_expressions"
+  },
+  "tests/test_domain_cpp.py::test_fundamental_types": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_type_definitions": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_concept_definitions": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_member_definitions": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_function_definitions": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_operators": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_class_definitions": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_union_definitions": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_enum_definitions": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_anon_definitions": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_templates": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_template_args": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_initializers": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_attributes": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_xref_parsing": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_build_domain_cpp_multi_decl_lookup": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_build_domain_cpp_warn_template_param_qualified_name": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_build_domain_cpp_backslash_ok": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_build_domain_cpp_semicolon": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_build_domain_cpp_anon_dup_decl": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_build_domain_cpp_misuse_of_roles": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_build_domain_cpp_with_add_function_parentheses_is_True": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_build_domain_cpp_with_add_function_parentheses_is_False": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_cpp.py::test_xref_consistency": {
+    "category": "P",
+    "split_from": null
+  }
+}

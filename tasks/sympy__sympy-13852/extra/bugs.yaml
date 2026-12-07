@@ -1,0 +1,51 @@
+bugs:
+- id: B4
+  kind: original
+  title: lerchphi(0, s, a) with rational a does not expand to a**(-s) (crash or nan)
+  tests:
+  - test_b4_zero_a_one
+  - test_b4_zero_half_2
+  - test_b4_zero_half_s
+  - test_b4_zero_two_s
+  - test_b4_zero_gt1_num
+  - test_b4_zero_neg_a
+- id: R1
+  kind: regression
+  title: Auto-evaluating polylog(2, 1/2) crashes rational-a lerchphi expansions that reach it
+  tests:
+  - test_r1_lerchphi_half_2_1_expands
+  - test_r1_lerchphi_half_2_1_rewrite_polylog
+  - test_r1_lerchphi_quarter_2_half_expands
+  - test_r1_lerchphi_half_2_2_expands
+- id: B1
+  kind: original
+  title: polylog(2, 1/2) stays unevaluated (no closed form pi**2/12 - log(2)**2/2), with or without expand_func
+  tests:
+  - test_b1_expand_func
+  - test_b1_auto_eval
+  - test_b1_expand_noeval
+  - test_b1_subs_half
+  - test_b1_sum_r18
+- id: B2
+  kind: original
+  title: expand_func(polylog(1, z)) returns -log(1 + exp_polar(-I*pi)*z) instead of -log(1 - z), so the
+    result carries exp_polar and the issue's derivative check is not 0
+  tests:
+  - test_b2_symbol
+  - test_b2_derivative
+  - test_b2_positive_symbol
+  - test_b2_composite
+  - test_b2_nested
+  - test_b2_gt_one
+  - test_b2_negative
+  - test_b2_complex
+  - test_b2_float
+  - test_b2_polar_argument_wound
+  - test_b2_polar_lift_argument
+- id: B3
+  kind: original
+  title: lerchphi._eval_expand_func (rational a) calls ._eval_expand_func on an auto-evaluated polylog,
+    so expand_func(lerchphi(-1, s, 1)) raises AttributeError instead of giving eta(s)
+  tests:
+  - test_b3_minus_one_num
+  - test_b3_minus_one_sym

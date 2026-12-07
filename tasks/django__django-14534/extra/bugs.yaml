@@ -1,0 +1,35 @@
+bugs:
+- id: B1a
+  kind: original
+  title: BoundWidget.id_for_label rebuilds 'id_<name>_<index>' instead of the subwidget's rendered id,
+    and crashes on non-choice subwidgets
+  tests:
+  - test_b1a_add_id_index_false (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_auto_id_false_no_id (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_auto_id_true (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_boundwidget_uses_data_attrs_id (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_custom_auto_id (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_empty_widget_id_falls_back_to_auto_id (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_grouped_choices (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_id_matches_rendered_tag (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_non_choice_widgets (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_non_choice_widgets_without_id (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_option_inherits_attrs_false (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_select_options_have_no_id (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_slicing_and_indexing (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_template_label_for (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_widget_attrs_id (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_widget_attrs_id_beats_custom_auto_id (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_widget_attrs_id_without_auto_id (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_widget_id_for_label_hook (forms_tests.tests.test_zz_hidden_b1a.HiddenB1aTests)
+- id: B1b
+  kind: original
+  title: BoundWidget.id_for_label of a MultiWidget/SelectDateWidget subwidget is the bare widget id, which
+    no rendered element has
+  tests:
+  - test_b1b_multiwidget_custom_auto_id (forms_tests.tests.test_zz_hidden_b1b.HiddenB1bTests)
+  - test_b1b_multiwidget_dict_widgets (forms_tests.tests.test_zz_hidden_b1b.HiddenB1bTests)
+  - test_b1b_multiwidget_outer_attrs_id (forms_tests.tests.test_zz_hidden_b1b.HiddenB1bTests)
+  - test_b1b_select_date_widget (forms_tests.tests.test_zz_hidden_b1b.HiddenB1bTests)
+  - test_b1b_split_datetime (forms_tests.tests.test_zz_hidden_b1b.HiddenB1bTests)
+  - test_b1b_split_hidden_datetime (forms_tests.tests.test_zz_hidden_b1b.HiddenB1bTests)

@@ -1,0 +1,45 @@
+bugs:
+- id: B2
+  kind: original
+  title: AnnotationBbox without xybox keeps the caller's xy object as xybox, so mutating it afterwards
+    moves the box
+  tests:
+  - lib/matplotlib/tests/test_zz_hidden_b2.py::test_b2_default_box_position_array
+  - lib/matplotlib/tests/test_zz_hidden_b2.py::test_b2_default_box_position_list
+  - lib/matplotlib/tests/test_zz_hidden_b2.py::test_b2_default_xybox_value
+- id: B3
+  kind: original
+  title: Drawing an unclipped annotation whose arrow points at xy=(1e300, 1e300) never finishes
+  tests:
+  - lib/matplotlib/tests/test_zz_hidden_b3.py::test_b3_huge_xy_unclipped_draw_finishes
+- id: B1
+  kind: original
+  title: _AnnotationBase stores the caller's xy object, so mutating that array or list afterwards moves
+    the annotated point, arrow and clipping decision
+  tests:
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_issue_example_render
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_issue_xy_attribute
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_list_xy
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_text_at_xy_no_arrow
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_clipping_decision[inside_moved_out]
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_clipping_decision[outside_moved_in]
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_offset_points_text
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_simple_arrow
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_xycoords[axes_fraction]
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_xycoords[blended]
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_xycoords[artist]
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_xycoords[polar]
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_row_view
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_mutation_between_draws
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_annotation_class_directly
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_array_types[masked]
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_array_types[float32]
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_unit_converted_xy[datetime64_object_array]
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_unit_converted_xy[datetime_list]
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_unit_converted_xy[categorical]
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_str
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_reused_buffer
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_window_extent
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_annotationbbox_xy_value
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_annotationbbox_str
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_annotationbbox_arrow_end

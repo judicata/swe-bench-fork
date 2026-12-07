@@ -1,0 +1,270 @@
+{
+  "xarray/tests/test_combine.py::TestCombineAuto::test_combine_leaving_bystander_dimensions": {
+    "category": "A",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromNestedList::test_1d": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromNestedList::test_2d": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromNestedList::test_3d": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromNestedList::test_single_dataset": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromNestedList::test_redundant_nesting": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromNestedList::test_ignore_empty_list": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromNestedList::test_uneven_depth_input": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromNestedList::test_uneven_length_input": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromNestedList::test_infer_from_datasets": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromCoords::test_1d": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromCoords::test_2d": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromCoords::test_no_dimension_coords": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromCoords::test_coord_not_monotonic": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromCoords::test_coord_monotonically_decreasing": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromCoords::test_no_concatenation_needed": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromCoords::test_2d_plus_bystander_dim": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromCoords::test_string_coords": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromCoords::test_lexicographic_sort_string_coords": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestTileIDsFromCoords::test_datetime_coords": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestNewTileIDs::test_new_tile_id[old_id0-new_id0]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestNewTileIDs::test_new_tile_id[old_id1-new_id1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestNewTileIDs::test_new_tile_id[old_id2-new_id2]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestNewTileIDs::test_new_tile_id[old_id3-new_id3]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestNewTileIDs::test_new_tile_id[old_id4-new_id4]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestNewTileIDs::test_get_new_tile_ids": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestCombineND::test_concat_once[dim1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestCombineND::test_concat_once[new_dim]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestCombineND::test_concat_only_first_dim": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestCombineND::test_concat_twice[dim1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestCombineND::test_concat_twice[new_dim]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestCheckShapeTileIDs::test_check_depths": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestCheckShapeTileIDs::test_check_lengths": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestManualCombine::test_manual_concat": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestManualCombine::test_empty_input": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestManualCombine::test_manual_concat_along_new_dim": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestManualCombine::test_manual_merge": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestManualCombine::test_concat_multiple_dims": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestManualCombine::test_concat_name_symmetry": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestManualCombine::test_concat_one_dim_merge_another": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestManualCombine::test_auto_combine_2d": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestManualCombine::test_manual_combine_missing_data_new_dim": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestManualCombine::test_invalid_hypercube_input": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestManualCombine::test_merge_one_dim_concat_another": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestManualCombine::test_combine_concat_over_redundant_nesting": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestManualCombine::test_manual_combine_but_need_auto_combine": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestManualCombine::test_combine_nested_fill_value[fill_value0]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestManualCombine::test_combine_nested_fill_value[2]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestManualCombine::test_combine_nested_fill_value[2.0]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestCombineAuto::test_combine_by_coords": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestCombineAuto::test_infer_order_from_coords": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestCombineAuto::test_combine_by_coords_previously_failed": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestCombineAuto::test_combine_by_coords_still_fails": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestCombineAuto::test_combine_by_coords_no_concat": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestCombineAuto::test_check_for_impossible_ordering": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestAutoCombineOldAPI::test_auto_combine": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestAutoCombineOldAPI::test_auto_combine_previously_failed": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestAutoCombineOldAPI::test_auto_combine_still_fails": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestAutoCombineOldAPI::test_auto_combine_no_concat": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestAutoCombineOldAPI::test_auto_combine_order_by_appearance_not_coords": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestAutoCombineOldAPI::test_auto_combine_fill_value[fill_value0]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestAutoCombineOldAPI::test_auto_combine_fill_value[2]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestAutoCombineOldAPI::test_auto_combine_fill_value[2.0]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestAutoCombineDeprecation::test_auto_combine_with_concat_dim": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestAutoCombineDeprecation::test_auto_combine_with_merge_and_concat": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestAutoCombineDeprecation::test_auto_combine_with_coords": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_combine.py::TestAutoCombineDeprecation::test_auto_combine_without_coords": {
+    "category": "P",
+    "split_from": null
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "test_add_model_with_field_removed_from_base_model (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "A",
+    "split_from": null
+  },
+  "test_add_alter_order_with_respect_to (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_add_blank_textfield_and_charfield (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Test change detection of new constraints.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_add_date_fields_with_auto_now_add_asking_for_default (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_add_date_fields_with_auto_now_add_not_asking_for_null_addition (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_add_date_fields_with_auto_now_not_asking_for_default (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests autodetection of new fields.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_add_field_and_foo_together (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "#22030 - Adding a field with a default should work.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests index/unique_together detection.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Test change detection of new indexes.": {
+    "category": "P",
+    "split_from": null
+  },
+  "#22435 - Adding a ManyToManyField should not prompt for a default.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_add_model_order_with_respect_to (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_add_non_blank_textfield_and_charfield (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests detection for adding db_table in model's options.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests detection for changing db_table in model's options'.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_alter_db_table_no_changes (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests detection for removing db_table in model's options.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_alter_db_table_with_model_change (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_alter_field_to_fk_dependency_other_app (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_alter_field_to_not_null_oneoff_default (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_alter_field_to_not_null_with_default (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_alter_field_to_not_null_without_default (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_alter_fk_before_model_deletion (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_alter_many_to_many (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_alter_model_managers (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Changing a model's options should make a change.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Changing a proxy model's options should also make a change.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests auto-naming of migrations for graph matching.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Bases of other models come first.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_circular_dependency_mixed_addcreate (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_circular_dependency_swappable (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_circular_dependency_swappable2 (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_circular_dependency_swappable_self (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_circular_fk_dependency (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_concrete_field_changed_to_many_to_many (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_create_model_and_unique_together (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Test creation of new model with constraints already defined.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Test creation of new model with indexes already defined.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_create_with_through_model (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_custom_deconstructible (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests custom naming of migrations for graph matching.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Field instances are handled correctly by nested deconstruction.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_deconstruct_type (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Nested deconstruction descends into dict values.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Nested deconstruction descends into lists.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Nested deconstruction descends into tuples.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_default_related_name_option (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_different_regex_does_alter (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_empty_foo_together (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_first_dependency (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Having a ForeignKey automatically adds a dependency.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_fk_dependency_other_app (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_foo_together_no_changes (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_foo_together_ordering (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests unique_together and field removal detection & ordering": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_foreign_key_removed_before_target_model (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_identical_regex_doesnt_alter (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_keep_db_table_with_model_change (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_last_dependency (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_m2m_w_through_multistep_remove (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_managed_to_unmanaged (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_many_to_many_changed_to_concrete_field (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_many_to_many_removed_before_through_model (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_many_to_many_removed_before_through_model_2 (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_mti_inheritance_model_removal (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "#23956 - Inheriting models doesn't move *_ptr fields into AddField operations.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_nested_deconstructible_objects (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests autodetection of new models.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_non_circular_foreignkey_dependency_removal (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests deletion of old models.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Test change detection of reordering of fields in indexes.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_pk_fk_included (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "The autodetector correctly deals with proxy models.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Bases of proxies come first.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_proxy_custom_pk (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "FK dependencies still work on proxy models.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_proxy_to_mti_with_fk_to_proxy (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_proxy_to_mti_with_fk_to_proxy_proxy (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_remove_alter_order_with_respect_to (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Test change detection of removed constraints.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests autodetection of removed fields.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_remove_field_and_foo_together (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Test change detection of removed indexes.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests autodetection of renamed fields.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_rename_field_and_foo_together (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_rename_field_foreign_key_to_field (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_rename_field_preserved_db_column (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_rename_foreign_object_fields (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_rename_m2m_through_model (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests autodetection of renamed models.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_rename_model_case (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_rename_model_reverse_relation_dependencies (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_rename_model_with_fks_in_different_position (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_rename_model_with_renamed_rel_field (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_rename_referenced_primary_key (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_rename_related_field_preserved_db_column (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_replace_string_with_foreignkey (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_same_app_circular_fk_dependency (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_same_app_circular_fk_dependency_with_unique_together_and_indexes (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_same_app_no_fk_dependency (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Setting order_with_respect_to adds a field.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_supports_functools_partial (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_swappable (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_swappable_changed (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_swappable_circular_multi_mti (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Swappable models get their CreateModel first.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_trim_apps (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "The autodetector correctly deals with managed models.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_unmanaged_custom_pk (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_unmanaged_delete (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_unmanaged_to_managed (migrations.test_autodetector.AutodetectorTests)": {
+    "category": "P",
+    "split_from": null
+  }
+}

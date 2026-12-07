@@ -1,0 +1,126 @@
+{
+  "instance_id": "pylint-dev__pylint-4604",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "tests/checkers/unittest_variables.py::TestVariablesChecker::test_bitbucket_issue_78": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesChecker::test_no_name_in_module_skipped": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesChecker::test_all_elements_without_parent": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesChecker::test_redefined_builtin_ignored": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesChecker::test_redefined_builtin_custom_modules": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesChecker::test_redefined_builtin_modname_not_ignored": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesChecker::test_redefined_builtin_in_function": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesChecker::test_unassigned_global": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesChecker::test_listcomp_in_decorator": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesChecker::test_listcomp_in_ancestors": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesChecker::test_return_type_annotation": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesChecker::test_attribute_in_type_comment": {
+        "base": "fail"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesCheckerWithTearDown::test_custom_callback_string": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesCheckerWithTearDown::test_redefined_builtin_modname_not_ignored": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesCheckerWithTearDown::test_redefined_builtin_in_function": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesCheckerWithTearDown::test_import_as_underscore": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesCheckerWithTearDown::test_lambda_in_classdef": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesCheckerWithTearDown::test_nested_lambda": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesCheckerWithTearDown::test_ignored_argument_names_no_message": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestVariablesCheckerWithTearDown::test_ignored_argument_names_starred_args": {
+        "base": "pass"
+      },
+      "tests/checkers/unittest_variables.py::TestMissingSubmodule::test_package_all": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1a": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "B1b": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B3": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B4": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B5": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B6": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B7": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B8": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B9": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B10": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B11": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "R1": {
+      "status": "validated",
+      "proven": true
+    },
+    "B2": {
+      "status": "validated",
+      "official_fix": "leaves"
+    }
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "instance_id": "sympy__sympy-16597",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "test_infinity__A": {
+        "base": "fail"
+      },
+      "test_infinity__B": {
+        "base": "fail"
+      },
+      "test_neg_infinity__A": {
+        "base": "fail"
+      },
+      "test_neg_infinity__B": {
+        "base": "fail"
+      },
+      "test_other_symbol__A": {
+        "base": "fail"
+      },
+      "test_other_symbol__B": {
+        "base": "fail"
+      },
+      "test_infinity__N": {
+        "base": "pass"
+      },
+      "test_neg_infinity__N": {
+        "base": "pass"
+      },
+      "test_other_symbol__N": {
+        "base": "pass"
+      },
+      "test_symbol_unset": {
+        "base": "pass"
+      },
+      "test_zero": {
+        "base": "pass"
+      },
+      "test_one": {
+        "base": "pass"
+      },
+      "test_negativeone": {
+        "base": "pass"
+      },
+      "test_zoo": {
+        "base": "pass"
+      },
+      "test_nan": {
+        "base": "pass"
+      },
+      "test_pos_rational": {
+        "base": "pass"
+      },
+      "test_neg_rational": {
+        "base": "pass"
+      },
+      "test_pi": {
+        "base": "pass"
+      },
+      "test_E": {
+        "base": "pass"
+      },
+      "test_I": {
+        "base": "pass"
+      },
+      "test_symbol_real": {
+        "base": "pass"
+      },
+      "test_symbol_imaginary": {
+        "base": "pass"
+      },
+      "test_symbol_zero": {
+        "base": "pass"
+      },
+      "test_symbol_positive": {
+        "base": "pass"
+      },
+      "test_neg_symbol_positive": {
+        "base": "pass"
+      },
+      "test_symbol_nonpositive": {
+        "base": "pass"
+      },
+      "test_neg_symbol_nonpositive": {
+        "base": "pass"
+      },
+      "test_symbol_falsepositive": {
+        "base": "pass"
+      },
+      "test_symbol_falsepositive_mul": {
+        "base": "pass"
+      },
+      "test_neg_symbol_falsepositive": {
+        "base": "pass"
+      },
+      "test_neg_symbol_falsenegative": {
+        "base": "pass"
+      },
+      "test_symbol_falsepositive_real": {
+        "base": "pass"
+      },
+      "test_neg_symbol_falsepositive_real": {
+        "base": "pass"
+      },
+      "test_symbol_falsenonnegative": {
+        "base": "pass"
+      },
+      "test_symbol_falsenonnegative_real": {
+        "base": "pass"
+      },
+      "test_neg_symbol_falsenonnegative_real": {
+        "base": "pass"
+      },
+      "test_prime": {
+        "base": "pass"
+      },
+      "test_composite": {
+        "base": "pass"
+      },
+      "test_prime_symbol": {
+        "base": "pass"
+      },
+      "test_symbol_noncommutative": {
+        "base": "pass"
+      },
+      "test_issue_3825": {
+        "base": "pass"
+      },
+      "test_issue_4822": {
+        "base": "pass"
+      },
+      "test_hash_vs_typeinfo": {
+        "base": "pass"
+      },
+      "test_hash_vs_typeinfo_2": {
+        "base": "pass"
+      },
+      "test_hash_vs_eq": {
+        "base": "pass"
+      },
+      "test_Add_is_pos_neg": {
+        "base": "pass"
+      },
+      "test_Add_is_imaginary": {
+        "base": "pass"
+      },
+      "test_Add_is_algebraic": {
+        "base": "pass"
+      },
+      "test_Mul_is_algebraic": {
+        "base": "pass"
+      },
+      "test_Pow_is_algebraic": {
+        "base": "pass"
+      },
+      "test_Mul_is_prime_composite": {
+        "base": "pass"
+      },
+      "test_Pow_is_pos_neg": {
+        "base": "pass"
+      },
+      "test_Pow_is_prime_composite": {
+        "base": "pass"
+      },
+      "test_Mul_is_infinite": {
+        "base": "pass"
+      },
+      "test_special_is_rational": {
+        "base": "pass"
+      },
+      "test_sanitize_assumptions": {
+        "base": "pass"
+      },
+      "test_special_assumptions": {
+        "base": "pass"
+      },
+      "test_inconsistent": {
+        "base": "pass"
+      },
+      "test_issue_6631": {
+        "base": "pass"
+      },
+      "test_issue_2730": {
+        "base": "pass"
+      },
+      "test_issue_4149": {
+        "base": "pass"
+      },
+      "test_issue_2920": {
+        "base": "pass"
+      },
+      "test_issue_7899": {
+        "base": "pass"
+      },
+      "test_issue_8075": {
+        "base": "pass"
+      },
+      "test_issue_8642": {
+        "base": "pass"
+      },
+      "test_issues_8632_8633_8638_8675_8992": {
+        "base": "pass"
+      },
+      "test_issue_9115_9150": {
+        "base": "pass"
+      },
+      "test_issue_9165": {
+        "base": "pass"
+      },
+      "test_issue_10024": {
+        "base": "pass"
+      },
+      "test_issue_10302": {
+        "base": "pass"
+      },
+      "test_complex_reciprocal_imaginary": {
+        "base": "pass"
+      },
+      "test_Min": {
+        "base": "pass"
+      },
+      "test_Max": {
+        "base": "pass"
+      },
+      "test_minmax_assumptions": {
+        "base": "pass"
+      },
+      "test_issue_8413": {
+        "base": "pass"
+      },
+      "test_root": {
+        "base": "pass"
+      },
+      "test_real_root": {
+        "base": "pass"
+      },
+      "test_rewrite_MaxMin_as_Heaviside": {
+        "base": "pass"
+      },
+      "test_rewrite_MaxMin_as_Piecewise": {
+        "base": "pass"
+      },
+      "test_issue_11099": {
+        "base": "pass"
+      },
+      "test_issue_12638": {
+        "base": "pass"
+      },
+      "test_instantiation_evaluation": {
+        "base": "pass"
+      },
+      "test_rewrite_as_Abs": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "B4": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "R1": {
+      "status": "validated",
+      "proven": true
+    },
+    "R2": {
+      "status": "validated",
+      "proven": true
+    },
+    "R3": {
+      "status": "validated",
+      "proven": true
+    },
+    "R4": {
+      "status": "validated",
+      "proven": true
+    },
+    "R5": {
+      "status": "validated",
+      "proven": true
+    },
+    "R6": {
+      "status": "validated",
+      "proven": true
+    },
+    "R7": {
+      "status": "validated",
+      "proven": true
+    },
+    "R8": {
+      "status": "validated",
+      "proven": true
+    },
+    "R9": {
+      "status": "validated",
+      "proven": true
+    },
+    "R10": {
+      "status": "validated",
+      "proven": true
+    },
+    "R11": {
+      "status": "validated",
+      "proven": true
+    },
+    "R12": {
+      "status": "validated",
+      "proven": true
+    },
+    "R13": {
+      "status": "validated",
+      "proven": true
+    },
+    "R14": {
+      "status": "validated",
+      "proven": true
+    },
+    "R16": {
+      "status": "validated",
+      "proven": true
+    },
+    "R17": {
+      "status": "validated",
+      "proven": true
+    },
+    "B2": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B3": {
+      "status": "validated",
+      "official_fix": "leaves"
+    }
+  }
+}

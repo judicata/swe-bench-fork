@@ -1,0 +1,141 @@
+{
+  "instance_id": "sympy__sympy-20154",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "test_partitions": {
+        "base": "fail"
+      },
+      "test_uniq": {
+        "base": "fail"
+      },
+      "test_is_palindromic": {
+        "base": "pass"
+      },
+      "test_postorder_traversal": {
+        "base": "pass"
+      },
+      "test_flatten": {
+        "base": "pass"
+      },
+      "test_iproduct": {
+        "base": "pass"
+      },
+      "test_group": {
+        "base": "pass"
+      },
+      "test_subsets": {
+        "base": "pass"
+      },
+      "test_variations": {
+        "base": "pass"
+      },
+      "test_cartes": {
+        "base": "pass"
+      },
+      "test_filter_symbols": {
+        "base": "pass"
+      },
+      "test_numbered_symbols": {
+        "base": "pass"
+      },
+      "test_sift": {
+        "base": "pass"
+      },
+      "test_take": {
+        "base": "pass"
+      },
+      "test_dict_merge": {
+        "base": "pass"
+      },
+      "test_prefixes": {
+        "base": "pass"
+      },
+      "test_postfixes": {
+        "base": "pass"
+      },
+      "test_topological_sort": {
+        "base": "pass"
+      },
+      "test_strongly_connected_components": {
+        "base": "pass"
+      },
+      "test_connected_components": {
+        "base": "pass"
+      },
+      "test_rotate": {
+        "base": "pass"
+      },
+      "test_multiset_partitions": {
+        "base": "pass"
+      },
+      "test_multiset_combinations": {
+        "base": "pass"
+      },
+      "test_multiset_permutations": {
+        "base": "pass"
+      },
+      "test_binary_partitions": {
+        "base": "pass"
+      },
+      "test_bell_perm": {
+        "base": "pass"
+      },
+      "test_involutions": {
+        "base": "pass"
+      },
+      "test_derangements": {
+        "base": "pass"
+      },
+      "test_necklaces": {
+        "base": "pass"
+      },
+      "test_bracelets": {
+        "base": "pass"
+      },
+      "test_generate_oriented_forest": {
+        "base": "pass"
+      },
+      "test_unflatten": {
+        "base": "pass"
+      },
+      "test_common_prefix_suffix": {
+        "base": "pass"
+      },
+      "test_minlex": {
+        "base": "pass"
+      },
+      "test_ordered": {
+        "base": "pass"
+      },
+      "test_runs": {
+        "base": "pass"
+      },
+      "test_reshape": {
+        "base": "pass"
+      },
+      "test_kbins": {
+        "base": "pass"
+      },
+      "test_has_dups": {
+        "base": "pass"
+      },
+      "test__partition": {
+        "base": "pass"
+      },
+      "test_ordered_partitions": {
+        "base": "pass"
+      },
+      "test_rotations": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    }
+  }
+}

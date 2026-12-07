@@ -1,0 +1,35 @@
+bugs:
+- id: B2
+  kind: original
+  title: 'A paste-service reply without a paste id raises TypeError (str + bytes) instead of returning
+    ''bad response: <reply>'''
+  tests:
+  - testing/test_zz_hidden_b2.py::test_b2_bad_reply_reported[text]
+  - testing/test_zz_hidden_b2.py::test_b2_bad_reply_reported[empty]
+  - testing/test_zz_hidden_b2.py::test_b2_bad_reply_reported[non_ascii]
+  - testing/test_zz_hidden_b2.py::test_b2_bad_reply_reported[id_with_dash]
+  - testing/test_zz_hidden_b2.py::test_b2_bad_reply_reported[no_id]
+  - testing/test_zz_hidden_b2.py::test_b2_bad_reply_session_log
+  - testing/test_zz_hidden_b2.py::test_b2_bad_reply_failed_mode
+- id: R1
+  kind: regression
+  title: An HTTP error from the paste service is swallowed into a 'bad response' string
+  tests:
+  - testing/test_zz_hidden_r1.py::test_r1_http_error_propagates
+- id: B1
+  kind: original
+  title: create_new_paste posts console output with lexer python3 (rejected by bpaste.net with HTTP 400)
+    instead of text
+  tests:
+  - testing/test_zz_hidden_b1.py::test_b1_lexer_is_text[bytes]
+  - testing/test_zz_hidden_b1.py::test_b1_lexer_is_text[str]
+  - testing/test_zz_hidden_b1.py::test_b1_lexer_is_text[empty]
+  - testing/test_zz_hidden_b1.py::test_b1_lexer_is_text[utf8_bytes]
+  - testing/test_zz_hidden_b1.py::test_b1_lexer_is_text[unicode_str]
+  - testing/test_zz_hidden_b1.py::test_b1_lexer_is_text[raw_bytes]
+  - testing/test_zz_hidden_b1.py::test_b1_lexer_is_text[large]
+  - testing/test_zz_hidden_b1.py::test_b1_request_params
+  - testing/test_zz_hidden_b1.py::test_b1_console_output_accepted
+  - testing/test_zz_hidden_b1.py::test_b1_contents_do_not_inject_lexer
+  - testing/test_zz_hidden_b1.py::test_b1_pastebin_failed_mode
+  - testing/test_zz_hidden_b1.py::test_b1_pastebin_all_mode

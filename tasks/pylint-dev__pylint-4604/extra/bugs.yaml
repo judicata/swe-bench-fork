@@ -1,0 +1,108 @@
+bugs:
+- id: B1a
+  kind: original
+  title: A module used through an attribute (abc.ABC) in a type comment is reported as an unused import
+  tests:
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_issue_example
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_module_attribute_in_assignment
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_import_after_comment
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_aliased_dotted_import_attribute
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_plain_alias_attribute
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_unicode_alias_attribute
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_other_imports_still_unused
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_other_import_statement_still_unused
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_attribute_name_is_not_a_use
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_for_comment
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_with_comment
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_signature_comment
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_per_argument_comment
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_class_body_comment
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_method_body_comment
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_method_skips_class_attribute
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_method_signature_comment
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_signature_resolves_in_enclosing_scope
+  - tests/checkers/test_zz_hidden_b1a.py::test_b1a_dunder_all
+- id: B1b
+  kind: original
+  title: Modules used in a type comment through a dotted import's chain, or in a tuple or | union comment,
+    are reported as unused
+  tests:
+  - tests/checkers/test_zz_hidden_b1b.py::test_b1b_dotted_import_full_chain
+  - tests/checkers/test_zz_hidden_b1b.py::test_b1b_deep_dotted_import_full_chain
+  - tests/checkers/test_zz_hidden_b1b.py::test_b1b_dotted_import_root_attribute
+  - tests/checkers/test_zz_hidden_b1b.py::test_b1b_two_dotted_imports_shared_root
+  - tests/checkers/test_zz_hidden_b1b.py::test_b1b_union_comment
+  - tests/checkers/test_zz_hidden_b1b.py::test_b1b_tuple_comment_attributes
+  - tests/checkers/test_zz_hidden_b1b.py::test_b1b_tuple_comment_names
+- id: B3
+  kind: original
+  title: Names inside the brackets of a typing.X[...] type comment are not recorded
+  tests:
+  - tests/checkers/test_zz_hidden_b3.py::test_b3_attribute_inside_typing_subscript
+  - tests/checkers/test_zz_hidden_b3.py::test_b3_name_inside_typing_subscript
+  - tests/checkers/test_zz_hidden_b3.py::test_b3_nested_typing_subscripts
+- id: B4
+  kind: original
+  title: An async for statement's type comment is never recorded
+  tests:
+  - tests/checkers/test_zz_hidden_b4.py::test_b4_async_for_comment_name
+  - tests/checkers/test_zz_hidden_b4.py::test_b4_async_for_comment_attribute
+- id: B5
+  kind: original
+  title: An async with statement's type comment is never recorded
+  tests:
+  - tests/checkers/test_zz_hidden_b5.py::test_b5_async_with_comment_attribute
+- id: B6
+  kind: original
+  title: Per-argument type comments of positional-only and keyword-only arguments are ignored
+  tests:
+  - tests/checkers/test_zz_hidden_b6.py::test_b6_keyword_only_argument_name
+  - tests/checkers/test_zz_hidden_b6.py::test_b6_keyword_only_argument_attribute
+  - tests/checkers/test_zz_hidden_b6.py::test_b6_positional_only_argument_attribute
+  - tests/checkers/test_zz_hidden_b6.py::test_b6_positional_only_argument_name
+- id: B7
+  kind: original
+  title: A for statement's type comment is ignored when redefined-outer-name is disabled
+  tests:
+  - tests/checkers/test_zz_hidden_b7.py::test_b7_for_comment_only_unused_import_enabled
+  - tests/checkers/test_zz_hidden_b7.py::test_b7_for_comment_redefined_outer_name_disabled
+- id: B8
+  kind: original
+  title: A function-local import used only in a type comment is reported as unused
+  tests:
+  - tests/checkers/test_zz_hidden_b8.py::test_b8_local_import_attribute
+  - tests/checkers/test_zz_hidden_b8.py::test_b8_local_from_import_name
+  - tests/checkers/test_zz_hidden_b8.py::test_b8_enclosing_function_import
+  - tests/checkers/test_zz_hidden_b8.py::test_b8_local_import_shadowing_module_import_is_used
+- id: B9
+  kind: original
+  title: With only unused-import enabled, unused function-local imports are never reported
+  tests:
+  - tests/checkers/test_zz_hidden_b9.py::test_b9_local_unused_import_reported
+  - tests/checkers/test_zz_hidden_b9.py::test_b9_local_unused_import_reported_next_to_used_one
+- id: B10
+  kind: original
+  title: A name in a function's type comment that resolves to a local binding credits a module import
+    of the same name
+  tests:
+  - tests/checkers/test_zz_hidden_b10.py::test_b10_local_variable_shadows_module_import
+- id: B11
+  kind: original
+  title: Type-comment names of one linted module credit imports in a later module of the same run
+  tests:
+  - tests/checkers/test_zz_hidden_b11.py::test_b11_from_import_not_credited_by_other_module
+  - tests/checkers/test_zz_hidden_b11.py::test_b11_import_not_credited_by_other_module
+- id: R1
+  kind: regression
+  title: 'An aliased import is credited by its original (unbound) name in a type comment (import abc as
+    abstract; # type: abc.ABC)'
+  tests:
+  - tests/checkers/test_zz_hidden_r1.py::test_r1_aliased_import_original_name_in_comment
+- id: B2
+  kind: original
+  title: An import is credited by its source name instead of the name it binds (import a.b on 'a.b', a
+    wildcard on '*', from x import A as B by 'A')
+  tests:
+  - tests/checkers/test_zz_hidden_b2.py::test_b2_dotted_import_root_inside_subscript
+  - tests/checkers/test_zz_hidden_b2.py::test_b2_from_alias_not_credited_by_original_name
+  - tests/checkers/test_zz_hidden_b2.py::test_b2_wildcard_name_used_in_comment

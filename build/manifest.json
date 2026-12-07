@@ -1,0 +1,23 @@
+{
+  "fork_version": "1.0.0-dev",
+  "swebench_version": "5.0.2",
+  "upstream": {
+    "dataset": "SWE-bench/SWE-bench_Verified",
+    "dataset_file_sha256": "030cfd7f2a704c4c0226e7f104c725a3b41230b1d3517f9c915ad7ea5be3fa25",
+    "subset_file_sha256": "267a9535480d804a8d8abcced4f33594265b47ef831eab10b15c66b909b27e25",
+    "sample": "next50 (positions 21 to 70)"
+  },
+  "complete": true,
+  "inputs_sha256": "a3e4bfc91876d2f3d40d88eea6fc8ef0c185c8375a2f0f4ae6a06734bc709c37",
+  "counts": {
+    "instances": 50,
+    "pass_b_tests": 4180,
+    "pass_c_instances": 50,
+    "pass_c_tests": 1403,
+    "pass_r_repaired": [
+      "astropy__astropy-7336",
+      "django__django-11749",
+      "pylint-dev__pylint-4604"
+    ]
+  }
+}

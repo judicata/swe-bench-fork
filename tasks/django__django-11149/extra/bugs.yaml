@@ -1,0 +1,34 @@
+bugs:
+- id: B1
+  kind: original
+  title: Inline for an auto-created M2M through model grants add/change/delete to a user with only the
+    view permission on the target
+  tests:
+  - test_b1_formset_cannot_delete (admin_inlines.test_zz_hidden_b1.HiddenB1PermissionTests)
+  - test_b1_inline_instance_has_no_extra_rows (admin_inlines.test_zz_hidden_b1.HiddenB1PermissionTests)
+  - test_b1_overridden_change_permission_only_affects_change (admin_inlines.test_zz_hidden_b1.HiddenB1PermissionTests)
+  - test_b1_overridden_view_permission_grants_no_writes (admin_inlines.test_zz_hidden_b1.HiddenB1PermissionTests)
+  - test_b1_post_cannot_add_relation (admin_inlines.test_zz_hidden_b1.HiddenB1ChangeViewTests)
+  - test_b1_post_cannot_change_relation (admin_inlines.test_zz_hidden_b1.HiddenB1ChangeViewTests)
+  - test_b1_post_cannot_delete_relation (admin_inlines.test_zz_hidden_b1.HiddenB1ChangeViewTests)
+  - test_b1_proxy_target_view_perm (admin_inlines.test_zz_hidden_b1.HiddenB1PermissionTests)
+  - test_b1_reverse_side_view_perm_on_target (admin_inlines.test_zz_hidden_b1.HiddenB1PermissionTests)
+  - test_b1_view_perm_on_target (admin_inlines.test_zz_hidden_b1.HiddenB1PermissionTests)
+- id: B2
+  kind: original
+  title: Inline for a self-referential M2M's auto-created through model ignores the model's own view/change
+    permissions
+  tests:
+  - test_b2_nonsymmetrical_self_m2m_change (admin_inlines.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_nonsymmetrical_self_m2m_view_only (admin_inlines.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_symmetrical_self_m2m_change (admin_inlines.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_symmetrical_self_m2m_view_only (admin_inlines.test_zz_hidden_b2.HiddenB2Tests)
+- id: B3
+  kind: original
+  title: M2M inline on an MTI child or proxy of the source model takes the source model as the relation's
+    target
+  tests:
+  - test_b3_mti_child_parent_change_target (admin_inlines.test_zz_hidden_b3.HiddenB3Tests)
+  - test_b3_mti_child_parent_view_source_only (admin_inlines.test_zz_hidden_b3.HiddenB3Tests)
+  - test_b3_mti_child_parent_view_target (admin_inlines.test_zz_hidden_b3.HiddenB3Tests)
+  - test_b3_proxy_parent_view_target (admin_inlines.test_zz_hidden_b3.HiddenB3Tests)

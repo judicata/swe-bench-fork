@@ -1,0 +1,26 @@
+{
+  "tests/test_ext_autodoc_mock.py::test_MockObject": {
+    "category": "A",
+    "split_from": null
+  },
+  "tests/test_ext_autodoc_mock.py::test_MockModule": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_ext_autodoc_mock.py::test_mock": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_ext_autodoc_mock.py::test_mock_does_not_follow_upper_modules": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_ext_autodoc_mock.py::test_abc_MockObject": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_ext_autodoc_mock.py::test_mock_decorator": {
+    "category": "P",
+    "split_from": null
+  }
+}

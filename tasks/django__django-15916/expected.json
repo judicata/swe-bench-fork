@@ -1,0 +1,495 @@
+{
+  "instance_id": "django__django-15916",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "test_custom_callback_from_base_form_meta__A (model_forms.tests.FormFieldCallbackTests)": {
+        "base": "fail"
+      },
+      "test_custom_callback_from_base_form_meta__B (model_forms.tests.FormFieldCallbackTests)": {
+        "base": "fail"
+      },
+      "test_custom_callback_in_meta (model_forms.tests.FormFieldCallbackTests)": {
+        "base": "fail"
+      },
+      "test_modelform_factory_metaclass (model_forms.tests.CustomMetaclassTestCase)": {
+        "base": "pass"
+      },
+      "Regression test for #12960. Make sure the cleaned_data returned from": {
+        "base": "pass"
+      },
+      "Regression for #12596: Calling super from ModelForm.clean() should be": {
+        "base": "pass"
+      },
+      "test_bad_callback (model_forms.tests.FormFieldCallbackTests)": {
+        "base": "pass"
+      },
+      "Using base forms with widgets defined in Meta should not raise errors.": {
+        "base": "pass"
+      },
+      "A custom formfield_callback is used if provided": {
+        "base": "pass"
+      },
+      "Regression for #15315: modelform_factory should accept widgets": {
+        "base": "pass"
+      },
+      "test_inherit_after_custom_callback (model_forms.tests.FormFieldCallbackTests)": {
+        "base": "pass"
+      },
+      "Regression for #19733": {
+        "base": "pass"
+      },
+      "A model ValidationError using the dict form should put the error": {
+        "base": "pass"
+      },
+      "A model ValidationError not using the dict form should put the error": {
+        "base": "pass"
+      },
+      "test_notrequired_overrides_notblank (model_forms.tests.ValidationTest)": {
+        "base": "pass"
+      },
+      "test_validates_with_replaced_field_excluded (model_forms.tests.ValidationTest)": {
+        "base": "pass"
+      },
+      "test_validates_with_replaced_field_not_specified (model_forms.tests.ValidationTest)": {
+        "base": "pass"
+      },
+      "test_field_removal (model_forms.tests.ModelFormInheritanceTests)": {
+        "base": "pass"
+      },
+      "Form fields can be removed in subclasses by setting them to None": {
+        "base": "pass"
+      },
+      "test_form_subclass_inheritance (model_forms.tests.ModelFormInheritanceTests)": {
+        "base": "pass"
+      },
+      "Data for a ManyToManyField is a list rather than a lazy QuerySet.": {
+        "base": "pass"
+      },
+      "test_model_form_applies_localize_to_all_fields (model_forms.tests.LocalizedModelFormTest)": {
+        "base": "pass"
+      },
+      "test_model_form_applies_localize_to_some_fields (model_forms.tests.LocalizedModelFormTest)": {
+        "base": "pass"
+      },
+      "test_model_form_refuses_arbitrary_string (model_forms.tests.LocalizedModelFormTest)": {
+        "base": "pass"
+      },
+      "test_callable_called_each_time_form_is_instantiated (model_forms.tests.LimitChoicesToTests)": {
+        "base": "pass"
+      },
+      "A custom field with a `queryset` attribute but no `limit_choices_to`": {
+        "base": "pass"
+      },
+      "test_fields_for_model_applies_limit_choices_to (model_forms.tests.LimitChoicesToTests)": {
+        "base": "pass"
+      },
+      "A ForeignKey can use limit_choices_to as a callable (#2554).": {
+        "base": "pass"
+      },
+      "A ManyToManyField can use limit_choices_to as a callable (#2554).": {
+        "base": "pass"
+      },
+      "test_limit_choices_to_m2m_through (model_forms.tests.LimitChoicesToTests)": {
+        "base": "pass"
+      },
+      "test_limit_choices_to_no_duplicates (model_forms.tests.LimitChoicesToTests)": {
+        "base": "pass"
+      },
+      "test_error_messages_overrides (model_forms.tests.TestFieldOverridesByFormMeta)": {
+        "base": "pass"
+      },
+      "test_field_type_overrides (model_forms.tests.TestFieldOverridesByFormMeta)": {
+        "base": "pass"
+      },
+      "test_help_text_overrides (model_forms.tests.TestFieldOverridesByFormMeta)": {
+        "base": "pass"
+      },
+      "test_label_overrides (model_forms.tests.TestFieldOverridesByFormMeta)": {
+        "base": "pass"
+      },
+      "test_widget_overrides (model_forms.tests.TestFieldOverridesByFormMeta)": {
+        "base": "pass"
+      },
+      "test_big_integer_field (model_forms.tests.ModelOtherFieldTests)": {
+        "base": "pass"
+      },
+      "If the http:// prefix is omitted on form input, the field adds it again.": {
+        "base": "pass"
+      },
+      "When explicitly including a non-editable field in a ModelForm, the": {
+        "base": "pass"
+      },
+      "Check basic URL field validation on model forms": {
+        "base": "pass"
+      },
+      "test_custom_error_messages (model_forms.tests.ModelFormCustomErrorTests)": {
+        "base": "pass"
+      },
+      "test_model_clean_error_messages (model_forms.tests.ModelFormCustomErrorTests)": {
+        "base": "pass"
+      },
+      "test_assignment_of_none (model_forms.tests.ModelOneToOneFieldTests)": {
+        "base": "pass"
+      },
+      "test_assignment_of_none_null_false (model_forms.tests.ModelOneToOneFieldTests)": {
+        "base": "pass"
+      },
+      "test_modelform_onetoonefield (model_forms.tests.ModelOneToOneFieldTests)": {
+        "base": "pass"
+      },
+      "test_modelform_subclassed_model (model_forms.tests.ModelOneToOneFieldTests)": {
+        "base": "pass"
+      },
+      "test_onetoonefield (model_forms.tests.ModelOneToOneFieldTests)": {
+        "base": "pass"
+      },
+      "test_article_form (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_bad_form (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_base_form (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "A ModelForm with a model having ForeignKey(blank=False, null=True)": {
+        "base": "pass"
+      },
+      "test_blank_foreign_key_with_radio (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "#13776 -- ModelForm's with models having a FK set to null=False and": {
+        "base": "pass"
+      },
+      "test_confused_form (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_default_filefield (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_default_not_populated_on_checkboxselectmultiple (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_default_not_populated_on_non_empty_value_in_cleaned_data (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_default_not_populated_on_optional_checkbox_input (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_default_not_populated_on_selectmultiple (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_default_populated_on_optional_field (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_default_selectdatewidget (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_default_splitdatetime_field (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "No fields on a ModelForm should actually result in no fields.": {
+        "base": "pass"
+      },
+      "No fields should be set on a model instance if construct_instance": {
+        "base": "pass"
+      },
+      "An argument of fields=() to fields_for_model should return an empty dictionary": {
+        "base": "pass"
+      },
+      "test_exclude_and_validation (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_exclude_fields (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_exclude_fields_with_string (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_exclude_nonexistent_field (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_extra_declared_field_model_form (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_extra_field_model_form (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_extra_field_modelform_factory (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_extra_fields (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_invalid_meta_model (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_limit_fields_with_string (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_limit_nonexistent_field (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_missing_fields_attribute (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_mixmodel_form (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_no_model_class (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_non_blank_foreign_key_with_radio (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_orderfields2_form (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_orderfields_form (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_override_field (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_prefixed_form_with_default_field (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_renderer_kwarg (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_replace_field (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_replace_field_variant_2 (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_replace_field_variant_3 (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "A ModelForm with a model with a field set to blank=False and the form": {
+        "base": "pass"
+      },
+      "test_save_blank_null_unique_charfield_saves_null (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_subcategory_form (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_subclassmeta_form (model_forms.tests.ModelFormBaseTest)": {
+        "base": "pass"
+      },
+      "test_abstract_inherited_unique (model_forms.tests.UniqueTest)": {
+        "base": "pass"
+      },
+      "test_abstract_inherited_unique_together (model_forms.tests.UniqueTest)": {
+        "base": "pass"
+      },
+      "Ensure keys and blank character strings are tested for uniqueness.": {
+        "base": "pass"
+      },
+      "Test for primary_key being in the form and failing validation.": {
+        "base": "pass"
+      },
+      "test_inherited_unique (model_forms.tests.UniqueTest)": {
+        "base": "pass"
+      },
+      "test_inherited_unique_for_date (model_forms.tests.UniqueTest)": {
+        "base": "pass"
+      },
+      "test_inherited_unique_together (model_forms.tests.UniqueTest)": {
+        "base": "pass"
+      },
+      "When the same field is involved in multiple unique_together": {
+        "base": "pass"
+      },
+      "test_override_unique_for_date_message (model_forms.tests.UniqueTest)": {
+        "base": "pass"
+      },
+      "test_override_unique_message (model_forms.tests.UniqueTest)": {
+        "base": "pass"
+      },
+      "test_override_unique_together_message (model_forms.tests.UniqueTest)": {
+        "base": "pass"
+      },
+      "test_simple_unique (model_forms.tests.UniqueTest)": {
+        "base": "pass"
+      },
+      "test_unique_for_date (model_forms.tests.UniqueTest)": {
+        "base": "pass"
+      },
+      "If the date for unique_for_* constraints is excluded from the": {
+        "base": "pass"
+      },
+      "test_unique_for_date_with_nullable_date (model_forms.tests.UniqueTest)": {
+        "base": "pass"
+      },
+      "test_unique_null (model_forms.tests.UniqueTest)": {
+        "base": "pass"
+      },
+      "ModelForm test of unique_together constraint": {
+        "base": "pass"
+      },
+      "Forms don't validate unique_together constraints when only part of the": {
+        "base": "pass"
+      },
+      "test_callable_field_default (model_forms.tests.OtherModelFormTests)": {
+        "base": "pass"
+      },
+      "test_choices_type (model_forms.tests.OtherModelFormTests)": {
+        "base": "pass"
+      },
+      "test_foreignkeys_which_use_to_field (model_forms.tests.OtherModelFormTests)": {
+        "base": "pass"
+      },
+      "test_iterable_model_m2m (model_forms.tests.OtherModelFormTests)": {
+        "base": "pass"
+      },
+      "test_media_on_modelform (model_forms.tests.OtherModelFormTests)": {
+        "base": "pass"
+      },
+      "test_model_field_that_returns_none_to_exclude_itself_with_explicit_fields (model_forms.tests.OtherModelFormTests)": {
+        "base": "pass"
+      },
+      "ModelChoiceField should respect a prefetch_related() on its queryset.": {
+        "base": "pass"
+      },
+      "test_clean_does_deduplicate_values (model_forms.tests.ModelMultipleChoiceFieldTests)": {
+        "base": "pass"
+      },
+      "test_model_multiple_choice_field (model_forms.tests.ModelMultipleChoiceFieldTests)": {
+        "base": "pass"
+      },
+      "#22745 -- Make sure that ModelMultipleChoiceField with": {
+        "base": "pass"
+      },
+      "ModelMultipleChoiceField does O(1) queries instead of O(n) (#10156).": {
+        "base": "pass"
+      },
+      "test_model_multiple_choice_required_false (model_forms.tests.ModelMultipleChoiceFieldTests)": {
+        "base": "pass"
+      },
+      "ModelMultipleChoiceField run given validators (#14144).": {
+        "base": "pass"
+      },
+      "Test support of show_hidden_initial by ModelMultipleChoiceField.": {
+        "base": "pass"
+      },
+      "test_show_hidden_initial_changed_queries_efficiently (model_forms.tests.ModelMultipleChoiceFieldTests)": {
+        "base": "pass"
+      },
+      "test_to_field_name_with_initial_data (model_forms.tests.ModelMultipleChoiceFieldTests)": {
+        "base": "pass"
+      },
+      "test_auto_id (model_forms.tests.ModelFormBasicTests)": {
+        "base": "pass"
+      },
+      "test_base_form (model_forms.tests.ModelFormBasicTests)": {
+        "base": "pass"
+      },
+      "test_basic_creation (model_forms.tests.ModelFormBasicTests)": {
+        "base": "pass"
+      },
+      "test_custom_form_fields (model_forms.tests.ModelFormBasicTests)": {
+        "base": "pass"
+      },
+      "test_initial_values (model_forms.tests.ModelFormBasicTests)": {
+        "base": "pass"
+      },
+      "test_m2m_editing (model_forms.tests.ModelFormBasicTests)": {
+        "base": "pass"
+      },
+      "A callable can be provided as the initial value for an m2m field.": {
+        "base": "pass"
+      },
+      "test_multi_fields (model_forms.tests.ModelFormBasicTests)": {
+        "base": "pass"
+      },
+      "Re-cleaning an instance that was added via a ModelForm shouldn't raise": {
+        "base": "pass"
+      },
+      "test_runtime_choicefield_populated (model_forms.tests.ModelFormBasicTests)": {
+        "base": "pass"
+      },
+      "test_save_commit_false (model_forms.tests.ModelFormBasicTests)": {
+        "base": "pass"
+      },
+      "test_save_with_data_errors (model_forms.tests.ModelFormBasicTests)": {
+        "base": "pass"
+      },
+      "test_subset_fields (model_forms.tests.ModelFormBasicTests)": {
+        "base": "pass"
+      },
+      "test_validate_foreign_key_to_model_with_overridden_manager (model_forms.tests.ModelFormBasicTests)": {
+        "base": "pass"
+      },
+      "test_validate_foreign_key_uses_default_manager (model_forms.tests.ModelFormBasicTests)": {
+        "base": "pass"
+      },
+      "If the ``clean`` method on a non-required FileField receives False as": {
+        "base": "pass"
+      },
+      "If the ``clean`` method on a required FileField receives False as the": {
+        "base": "pass"
+      },
+      "If the user submits a new file upload AND checks the clear checkbox,": {
+        "base": "pass"
+      },
+      "Regression for #11149: save_form_data should be called only once": {
+        "base": "pass"
+      },
+      "test_file_field_data (model_forms.tests.FileAndImageFieldTests)": {
+        "base": "pass"
+      },
+      "Simulate a file upload and check how many times Model.save() gets": {
+        "base": "pass"
+      },
+      "FilePathField(blank=True) includes the empty option.": {
+        "base": "pass"
+      },
+      "test_filefield_required_false (model_forms.tests.FileAndImageFieldTests)": {
+        "base": "pass"
+      },
+      "Integration happy-path test that a model FileField can actually be set": {
+        "base": "pass"
+      },
+      "test_image_field (model_forms.tests.FileAndImageFieldTests)": {
+        "base": "pass"
+      },
+      "test_render_empty_file_field (model_forms.tests.FileAndImageFieldTests)": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "B2": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "B3": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "R1": {
+      "status": "validated",
+      "proven": true
+    },
+    "R2": {
+      "status": "validated",
+      "proven": true
+    },
+    "R3": {
+      "status": "validated",
+      "proven": true
+    },
+    "R4": {
+      "status": "validated",
+      "proven": true
+    }
+  }
+}

@@ -1,0 +1,149 @@
+bugs:
+- id: B1
+  kind: original
+  title: integer, rational and algebraic do not imply finite (symbols not known finite; infinities not
+    excluded from those sets)
+  tests:
+  - test_b1_int_symbols_finite
+  - test_b1_int_symbols_not_infinite
+  - test_b1_rat_alg_symbols_finite
+  - test_b1_int_infinite_inconsistent
+  - test_b1_rat_alg_inf_inconsistent
+  - test_b1_inf_real_not_integer
+  - test_b1_inf_symbol_not_int_family
+  - test_b1_inf_symbol_not_rat_alg
+  - test_b1_oo_not_in_integer_family
+  - test_b1_infinities_not_rat_alg
+  - test_b1_integer_arithmetic_finite
+  - test_b1_sqrt_of_integer_finite
+  - test_b1_sqrt_pos_rational_finite
+  - test_b1_exp_of_integer_finite
+  - test_b1_log_pos_integer_finite
+  - test_b1_factorial_binomial_finite
+  - test_b1_abs_max_finite
+  - test_b1_int_plus_oo_absorbs
+  - test_b1_eq_even_symbol_oo_false
+  - test_b1_rat_plus_oo_and_eq
+  - test_b1_int_sets_exclude_oo
+  - test_b1_oo_in_integers_is_false
+  - test_b1_partition_totient_oo
+- id: B4
+  kind: original
+  title: transcendental does not imply finite (transcendental symbols not known finite; infinities not
+    known non-transcendental)
+  tests:
+  - test_b4_transc_symbol_finite
+  - test_b4_transc_inf_inconsistent
+  - test_b4_inf_symbol_not_transc
+  - test_b4_infinities_not_transc
+- id: R1
+  kind: regression
+  title: floor/ceiling of a real that may be oo claimed finite
+  tests:
+  - test_r1_floor_of_real_not_known_finite
+  - test_r1_ceiling_of_real_not_known_finite
+- id: R2
+  kind: regression
+  title: polygamma with an infinite order claimed zero
+  tests:
+  - test_r2_polygamma_order_oo_not_zero
+  - test_r2_polygamma_infinite_symbol_order_not_zero
+- id: R3
+  kind: regression
+  title: factorial(-oo) (and of a negative infinite symbol) claimed real
+  tests:
+  - test_r3_factorial_neg_oo_not_real
+  - test_r3_factorial_negative_infinite_symbol_not_real
+- id: R4
+  kind: regression
+  title: gamma(-oo) (and of a negative infinite symbol) claimed real
+  tests:
+  - test_r4_gamma_neg_oo_not_real
+  - test_r4_gamma_negative_infinite_symbol_not_real
+- id: R5
+  kind: regression
+  title: catalan(-oo) evaluates to 0
+  tests:
+  - test_r5_catalan_neg_oo_not_evaluated_to_number
+- id: R6
+  kind: regression
+  title: Pow(0, x) claimed finite for an exponent that may be negative
+  tests:
+  - test_r6_zero_to_real_power_not_known_finite
+  - test_r6_zero_to_symbol_power_not_known_finite
+- id: R7
+  kind: regression
+  title: negative or unknown-sign rational power of a possibly-zero integer/rational/algebraic base claimed
+    finite
+  tests:
+  - test_r7_reciprocal_of_integer_not_known_finite
+  - test_r7_negative_power_of_rational_not_known_finite
+  - test_r7_reciprocal_of_algebraic_not_known_finite
+  - test_r7_algebraic_to_rational_power_not_known_finite
+- id: R8
+  kind: regression
+  title: ask no longer derives irrational from real & ~rational, or transcendental from complex & ~algebraic
+  tests:
+  - test_r8_ask_irrational_from_real_not_rational
+  - test_r8_ask_transcendental_from_complex_not_algebraic
+- id: R9
+  kind: regression
+  title: ask(Q.finite(log(x))) True for an integer or rational x that may be 0
+  tests:
+  - test_r9_ask_finite_log_of_integer_undecided
+  - test_r9_ask_finite_log_of_rational_undecided
+- id: R10
+  kind: regression
+  title: (1/inf).is_algebraic False for an infinite symbol
+  tests:
+  - test_r10_reciprocal_of_infinite_symbol_algebraic_not_false
+- id: R11
+  kind: regression
+  title: log of an integer or rational symbol that may be 0 claimed finite
+  tests:
+  - test_r11_log_of_integer_not_known_finite
+  - test_r11_log_of_rational_not_known_finite
+- id: R12
+  kind: regression
+  title: log1p of an integer symbol that may be -1 claimed finite
+  tests:
+  - test_r12_log1p_of_integer_not_known_finite
+- id: R13
+  kind: regression
+  title: tan/cot/sec/csc at a rational multiple of pi (possible pole) claimed finite
+  tests:
+  - test_r13_tan_rational_multiple_of_pi_not_known_finite
+  - test_r13_cot_rational_multiple_of_pi_not_known_finite
+  - test_r13_sec_rational_multiple_of_pi_not_known_finite
+  - test_r13_csc_rational_multiple_of_pi_not_known_finite
+- id: R14
+  kind: regression
+  title: Idx rejects documented infinite bounds (oo, -oo, or a positive infinite symbol)
+  tests:
+  - test_r14_idx_upper_bound_oo
+  - test_r14_idx_bounds_neg_oo_oo
+  - test_r14_idx_lower_bound_neg_oo
+  - test_r14_idx_infinite_symbol_upper_bound
+- id: R16
+  kind: regression
+  title: re(inf).is_algebraic False for an infinite symbol
+  tests:
+  - test_r16_re_of_infinite_symbol_algebraic_not_false
+- id: R17
+  kind: regression
+  title: im(inf).is_algebraic and im(inf).is_zero False for an infinite symbol
+  tests:
+  - test_r17_im_of_infinite_symbol_algebraic_not_false
+  - test_r17_im_of_infinite_symbol_zero_undecided
+- id: B2
+  kind: original
+  title: RoundFunction._eval_is_integer returns args[0].is_real, so floor of a real that may be infinite
+    is claimed to be an integer
+  tests:
+  - test_b2_floor_real_integer
+- id: B3
+  kind: original
+  title: polygamma's is_positive/is_negative use the parity of a non-integer order, so polygamma(1/2,
+    y).is_zero is True
+  tests:
+  - test_b3_polygamma_half_zero

@@ -1,0 +1,278 @@
+{
+  "instance_id": "pytest-dev__pytest-10356",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "testing/test_mark.py::test_mark_mro__A": {
+        "base": "fail"
+      },
+      "testing/test_mark.py::test_mark_mro__C": {
+        "base": "fail"
+      },
+      "testing/test_mark.py::TestMark::test_pytest_exists_in_namespace_all[mark]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestMark::test_pytest_exists_in_namespace_all[param]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestMark::test_pytest_mark_notcallable": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestMark::test_mark_with_param": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestMark::test_pytest_mark_name_starts_with_underscore": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestMarkDecorator::test__eq__[lhs0-rhs0-True]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestMarkDecorator::test__eq__[lhs1-rhs1-False]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestMarkDecorator::test__eq__[lhs2-bar-False]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestMarkDecorator::test__eq__[foo-rhs3-False]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestMarkDecorator::test_aliases": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_pytest_param_id_requires_string": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_pytest_param_id_allows_none_or_string[None]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_pytest_param_id_allows_none_or_string[hello": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_marked_class_run_twice": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_ini_markers": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_markers_option": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_ini_markers_whitespace": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_marker_without_description": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_markers_option_with_plugin_in_current_dir": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_mark_on_pseudo_function": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_strict_prohibits_unregistered_markers[--strict-markers]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_strict_prohibits_unregistered_markers[--strict]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_mark_option[xyz-expected_passed0]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_mark_option[(((": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_mark_option[not": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_mark_option[xyz": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_mark_option[xyz2-expected_passed4]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_mark_option_custom[interface-expected_passed0]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_mark_option_custom[not": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_keyword_option_custom[interface-expected_passed0]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_keyword_option_custom[not": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_keyword_option_custom[pass-expected_passed2]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_keyword_option_custom[1": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_keyword_option_considers_mark": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_keyword_option_parametrize[None-expected_passed0]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_keyword_option_parametrize[[1.3]-expected_passed1]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_keyword_option_parametrize[2-3-expected_passed2]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_parametrize_with_module": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_keyword_option_wrong_arguments[foo": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_keyword_option_wrong_arguments[(foo-at": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_keyword_option_wrong_arguments[or": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_keyword_option_wrong_arguments[not": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_parametrized_collected_from_command_line": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_parametrized_collect_with_wrong_args": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_parametrized_with_kwargs": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_parametrize_iterator": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestFunctional::test_merging_markers_deep": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestFunctional::test_mark_decorator_subclass_does_not_propagate_to_base": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestFunctional::test_mark_should_not_pass_to_siebling_class": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestFunctional::test_mark_decorator_baseclasses_merged": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestFunctional::test_mark_closest": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestFunctional::test_mark_with_wrong_marker": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestFunctional::test_mark_dynamically_in_funcarg": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestFunctional::test_no_marker_match_on_unmarked_names": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestFunctional::test_keywords_at_node_level": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestFunctional::test_keyword_added_for_session": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestFunctional::test_mark_from_parameters": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestFunctional::test_reevaluate_dynamic_expr": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestKeywordSelection::test_select_simple": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestKeywordSelection::test_select_extra_keywords[xxx]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestKeywordSelection::test_select_extra_keywords[xxx": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestKeywordSelection::test_select_extra_keywords[TestClass]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestKeywordSelection::test_select_extra_keywords[TestClass": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestKeywordSelection::test_keyword_extra": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestKeywordSelection::test_no_magic_values[__]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestKeywordSelection::test_no_magic_values[+]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestKeywordSelection::test_no_magic_values[..]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::TestKeywordSelection::test_no_match_directories_outside_the_suite": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_parameterset_for_parametrize_marks[None]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_parameterset_for_parametrize_marks[]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_parameterset_for_parametrize_marks[skip]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_parameterset_for_parametrize_marks[xfail]": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_parameterset_for_fail_at_collect": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_parameterset_for_parametrize_bad_markname": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_mark_expressions_no_smear": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_addmarker_order": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_markers_from_parametrize": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_marker_expr_eval_failure_handling[NOT": {
+        "base": "pass"
+      },
+      "testing/test_mark.py::test_marker_expr_eval_failure_handling[bogus=]": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1a": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "B1b": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "R1": {
+      "status": "validated",
+      "proven": true
+    },
+    "R2": {
+      "status": "validated",
+      "proven": true
+    },
+    "R3": {
+      "status": "validated",
+      "proven": true
+    },
+    "R4": {
+      "status": "validated",
+      "proven": true
+    }
+  }
+}

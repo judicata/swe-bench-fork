@@ -1,0 +1,421 @@
+{
+  "instance_id": "django__django-15380",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "test_rename_field_with_renamed_model (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "error"
+      },
+      "test_auto (migrations.test_autodetector.MigrationSuggestNameTests)": {
+        "base": "pass"
+      },
+      "test_many_operations_suffix (migrations.test_autodetector.MigrationSuggestNameTests)": {
+        "base": "pass"
+      },
+      "test_no_operations (migrations.test_autodetector.MigrationSuggestNameTests)": {
+        "base": "pass"
+      },
+      "test_no_operations_initial (migrations.test_autodetector.MigrationSuggestNameTests)": {
+        "base": "pass"
+      },
+      "test_none_name (migrations.test_autodetector.MigrationSuggestNameTests)": {
+        "base": "pass"
+      },
+      "test_none_name_with_initial_true (migrations.test_autodetector.MigrationSuggestNameTests)": {
+        "base": "pass"
+      },
+      "test_operation_with_no_suggested_name (migrations.test_autodetector.MigrationSuggestNameTests)": {
+        "base": "pass"
+      },
+      "test_single_operation (migrations.test_autodetector.MigrationSuggestNameTests)": {
+        "base": "pass"
+      },
+      "test_single_operation_long_name (migrations.test_autodetector.MigrationSuggestNameTests)": {
+        "base": "pass"
+      },
+      "test_two_create_models (migrations.test_autodetector.MigrationSuggestNameTests)": {
+        "base": "pass"
+      },
+      "test_two_create_models_with_initial_true (migrations.test_autodetector.MigrationSuggestNameTests)": {
+        "base": "pass"
+      },
+      "test_two_operations (migrations.test_autodetector.MigrationSuggestNameTests)": {
+        "base": "pass"
+      },
+      "Setting order_with_respect_to when adding the FK too does": {
+        "base": "pass"
+      },
+      "#23405 - Adding a NOT NULL and blank `CharField` or `TextField`": {
+        "base": "pass"
+      },
+      "Test change detection of new constraints.": {
+        "base": "pass"
+      },
+      "test_add_custom_fk_with_hardcoded_to (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "test_add_date_fields_with_auto_now_add_asking_for_default (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "test_add_date_fields_with_auto_now_add_not_asking_for_null_addition (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "test_add_date_fields_with_auto_now_not_asking_for_default (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "Tests autodetection of new fields.": {
+        "base": "pass"
+      },
+      "Added fields will be created before using them in index/unique_together.": {
+        "base": "pass"
+      },
+      "#22030 - Adding a field with a default should work.": {
+        "base": "pass"
+      },
+      "Tests index/unique_together detection.": {
+        "base": "pass"
+      },
+      "Test change detection of new indexes.": {
+        "base": "pass"
+      },
+      "#22435 - Adding a ManyToManyField should not prompt for a default.": {
+        "base": "pass"
+      },
+      "Setting order_with_respect_to when adding the whole model": {
+        "base": "pass"
+      },
+      "test_add_model_order_with_respect_to_index_constraint (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "test_add_model_order_with_respect_to_index_foo_together (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "Removing a base field takes place before adding a new inherited model": {
+        "base": "pass"
+      },
+      "#23405 - Adding a NOT NULL and non-blank `CharField` or `TextField`": {
+        "base": "pass"
+      },
+      "Tests detection for adding db_table in model's options.": {
+        "base": "pass"
+      },
+      "Tests detection for changing db_table in model's options'.": {
+        "base": "pass"
+      },
+      "Alter_db_table doesn't generate a migration if no changes have been made.": {
+        "base": "pass"
+      },
+      "Tests detection for removing db_table in model's options.": {
+        "base": "pass"
+      },
+      "Tests when model and db_table changes, autodetector must create two": {
+        "base": "pass"
+      },
+      "Fields are altered after deleting some index/unique_together.": {
+        "base": "pass"
+      },
+      "test_alter_field_to_fk_dependency_other_app (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "#23609 - Tests autodetection of nullable to non-nullable alterations.": {
+        "base": "pass"
+      },
+      "ForeignKeys are altered _before_ the model they used to": {
+        "base": "pass"
+      },
+      "test_alter_many_to_many (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "Changing the model managers adds a new operation.": {
+        "base": "pass"
+      },
+      "Changing a model's options should make a change.": {
+        "base": "pass"
+      },
+      "Changing a proxy model's options should also make a change.": {
+        "base": "pass"
+      },
+      "Tests auto-naming of migrations for graph matching.": {
+        "base": "pass"
+      },
+      "test_arrange_for_graph_with_multiple_initial (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "Bases of other models come first.": {
+        "base": "pass"
+      },
+      "test_bases_first_mixed_case_app_label (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "#23315 - The dependency resolver knows to put all CreateModel": {
+        "base": "pass"
+      },
+      "#23322 - The dependency resolver knows to explicitly resolve": {
+        "base": "pass"
+      },
+      "Having a circular ForeignKey dependency automatically": {
+        "base": "pass"
+      },
+      "#23938 - Changing a concrete field into a ManyToManyField": {
+        "base": "pass"
+      },
+      "test_create_model_and_unique_together (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "Test creation of new model with constraints already defined.": {
+        "base": "pass"
+      },
+      "Test creation of new model with indexes already defined.": {
+        "base": "pass"
+      },
+      "Adding a m2m with a through model and the models that use it should be": {
+        "base": "pass"
+      },
+      "Two instances which deconstruct to the same value aren't considered a": {
+        "base": "pass"
+      },
+      "Tests custom naming of migrations for graph matching.": {
+        "base": "pass"
+      },
+      "Field instances are handled correctly by nested deconstruction.": {
+        "base": "pass"
+      },
+      "#22951 -- Uninstantiated classes with deconstruct are correctly returned": {
+        "base": "pass"
+      },
+      "Nested deconstruction descends into dict values.": {
+        "base": "pass"
+      },
+      "Nested deconstruction descends into lists.": {
+        "base": "pass"
+      },
+      "Nested deconstruction descends into tuples.": {
+        "base": "pass"
+      },
+      "test_default_related_name_option (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "test_different_regex_does_alter (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "#23452 - Empty unique/index_together shouldn't generate a migration.": {
+        "base": "pass"
+      },
+      "A dependency to an app with no migrations uses __first__.": {
+        "base": "pass"
+      },
+      "Having a ForeignKey automatically adds a dependency.": {
+        "base": "pass"
+      },
+      "#23100 - ForeignKeys correctly depend on other apps' models.": {
+        "base": "pass"
+      },
+      "index/unique_together doesn't generate a migration if no": {
+        "base": "pass"
+      },
+      "index/unique_together also triggers on ordering changes.": {
+        "base": "pass"
+      },
+      "Tests unique_together and field removal detection & ordering": {
+        "base": "pass"
+      },
+      "Removing an FK and the model it targets in the same change must remove": {
+        "base": "pass"
+      },
+      "test_identical_regex_doesnt_alter (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "Tests when model changes but db_table stays as-is, autodetector must not": {
+        "base": "pass"
+      },
+      "A dependency to an app with existing migrations uses the": {
+        "base": "pass"
+      },
+      "A model with a m2m field that specifies a \"through\" model cannot be": {
+        "base": "pass"
+      },
+      "test_managed_to_unmanaged (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "#23938 - Changing a ManyToManyField into a concrete field": {
+        "base": "pass"
+      },
+      "Removing a ManyToManyField and the \"through\" model in the same change": {
+        "base": "pass"
+      },
+      "Removing a model that contains a ManyToManyField and the \"through\" model": {
+        "base": "pass"
+      },
+      "test_mti_inheritance_model_removal (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "#23956 - Inheriting models doesn't move *_ptr fields into AddField operations.": {
+        "base": "pass"
+      },
+      "Nested deconstruction is applied recursively to the args/kwargs of": {
+        "base": "pass"
+      },
+      "Tests autodetection of new models.": {
+        "base": "pass"
+      },
+      "If two models with a ForeignKey from one to the other are removed at the": {
+        "base": "pass"
+      },
+      "Tests deletion of old models.": {
+        "base": "pass"
+      },
+      "Test change detection of reordering of fields in indexes.": {
+        "base": "pass"
+      },
+      "test_parse_number (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "test_partly_alter_foo_together (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "A relation used as the primary key is kept as part of CreateModel.": {
+        "base": "pass"
+      },
+      "The autodetector correctly deals with proxy models.": {
+        "base": "pass"
+      },
+      "Bases of proxies come first.": {
+        "base": "pass"
+      },
+      "#23415 - The autodetector must correctly deal with custom FK on proxy": {
+        "base": "pass"
+      },
+      "FK dependencies still work on proxy models.": {
+        "base": "pass"
+      },
+      "test_proxy_non_model_parent (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "test_proxy_to_mti_with_fk_to_proxy (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "test_proxy_to_mti_with_fk_to_proxy_proxy (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "Removing order_with_respect_to when removing the FK too does": {
+        "base": "pass"
+      },
+      "Test change detection of removed constraints.": {
+        "base": "pass"
+      },
+      "Tests autodetection of removed fields.": {
+        "base": "pass"
+      },
+      "Removed fields will be removed after updating index/unique_together.": {
+        "base": "pass"
+      },
+      "Test change detection of removed indexes.": {
+        "base": "pass"
+      },
+      "Tests autodetection of renamed fields.": {
+        "base": "pass"
+      },
+      "Fields are renamed before updating index/unique_together.": {
+        "base": "pass"
+      },
+      "test_rename_field_foreign_key_to_field (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "RenameField is used if a field is renamed and db_column equal to the": {
+        "base": "pass"
+      },
+      "test_rename_foreign_object_fields (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "Tests autodetection of renamed models that are used in M2M relations as": {
+        "base": "pass"
+      },
+      "Tests autodetection of renamed models.": {
+        "base": "pass"
+      },
+      "Model name is case-insensitive. Changing case doesn't lead to any": {
+        "base": "pass"
+      },
+      "The migration to rename a model pointed to by a foreign key in another": {
+        "base": "pass"
+      },
+      "#24537 - The order of fields in a model does not influence": {
+        "base": "pass"
+      },
+      "Tests autodetection of renamed models while simultaneously renaming one": {
+        "base": "pass"
+      },
+      "test_rename_referenced_primary_key (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "test_rename_related_field_preserved_db_column (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "test_renamed_referenced_m2m_model_case (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "#22300 - Adding an FK in the same \"spot\" as a deleted CharField should": {
+        "base": "pass"
+      },
+      "A migration with a FK between two models of the same app does": {
+        "base": "pass"
+      },
+      "#22275 - A migration with circular FK dependency does not try": {
+        "base": "pass"
+      },
+      "A migration with a FK between two models of the same app": {
+        "base": "pass"
+      },
+      "Setting order_with_respect_to adds a field.": {
+        "base": "pass"
+      },
+      "test_set_alter_order_with_respect_to_index_constraint_foo_together (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "test_supports_functools_partial (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "test_swappable (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "test_swappable_changed (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "test_swappable_circular_multi_mti (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "Swappable models get their CreateModel first.": {
+        "base": "pass"
+      },
+      "test_swappable_lowercase (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "Trim does not remove dependencies but does remove unwanted apps.": {
+        "base": "pass"
+      },
+      "The autodetector correctly deals with managed models.": {
+        "base": "pass"
+      },
+      "#23415 - The autodetector must correctly deal with custom FK on": {
+        "base": "pass"
+      },
+      "test_unmanaged_delete (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      },
+      "test_unmanaged_to_managed (migrations.test_autodetector.AutodetectorTests)": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "B2": {
+      "status": "validated",
+      "official_fix": "leaves"
+    }
+  }
+}

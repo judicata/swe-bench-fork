@@ -1,0 +1,66 @@
+{
+  "testing/logging/test_fixture.py::test_clear_for_call_stage": {
+    "category": "A",
+    "split_from": null
+  },
+  "testing/logging/test_fixture.py::test_change_level": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/logging/test_fixture.py::test_with_statement": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/logging/test_fixture.py::test_log_access": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/logging/test_fixture.py::test_messages": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/logging/test_fixture.py::test_record_tuples": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/logging/test_fixture.py::test_unicode": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/logging/test_fixture.py::test_clear": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/logging/test_fixture.py::test_caplog_captures_for_all_stages": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/logging/test_fixture.py::test_fixture_help": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/logging/test_fixture.py::test_change_level_undo": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/logging/test_fixture.py::test_change_level_undos_handler_level": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/logging/test_fixture.py::test_ini_controls_global_log_level": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/logging/test_fixture.py::test_caplog_can_override_global_log_level": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/logging/test_fixture.py::test_caplog_captures_despite_exception": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/logging/test_fixture.py::test_log_report_captures_according_to_config_option_upon_failure": {
+    "category": "P",
+    "split_from": null
+  }
+}

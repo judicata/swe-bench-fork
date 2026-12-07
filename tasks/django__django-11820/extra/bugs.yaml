@@ -1,0 +1,51 @@
+bugs:
+- id: B1
+  kind: original
+  title: The ordering check doesn't know the 'pk' alias inside a related lookup and reports 'parent__pk'
+    and the like as E015
+  tests:
+  - test_b1_fk_pk (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_fk_to_field_pk (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_fk_to_proxy_pk (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_generic_relation_pk (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_m2m_pk (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_o2o_pk (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_only_the_invalid_entry_reported (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_own_mti_pk_traversed (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_related_mti_pk_traversed (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_self_fk_pk (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_transform_after_own_pk (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_transform_after_related_pk (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_two_hops_pk (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+- id: B3
+  kind: original
+  title: After a non-relational part, the ordering check looks the next part up among the model's own
+    fields ('num__id' passes)
+  tests:
+  - test_b3_char_field_then_own_field (invalid_models_tests.test_zz_hidden_b3.HiddenB3Tests)
+  - test_b3_integer_field_then_own_field (invalid_models_tests.test_zz_hidden_b3.HiddenB3Tests)
+  - test_b3_related_char_field_then_field (invalid_models_tests.test_zz_hidden_b3.HiddenB3Tests)
+  - test_b3_transform_then_own_field (invalid_models_tests.test_zz_hidden_b3.HiddenB3Tests)
+- id: B2
+  kind: original
+  title: Ordering check crashes (no get_transform) instead of reporting E015 after a reverse relation
+    or a GenericForeignKey
+  tests:
+  - test_b2_field_of_gfk_model_after_generic_foreign_key (invalid_models_tests.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_missing_field_after_reverse_fk (invalid_models_tests.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_missing_field_after_reverse_m2m (invalid_models_tests.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_name_after_generic_foreign_key (invalid_models_tests.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_pk_after_generic_foreign_key (invalid_models_tests.test_zz_hidden_b2.HiddenB2Tests)
+- id: R1
+  kind: regression
+  title: The new 'pk' alias resolves on the previous model after a non-relational part, accepting or misreporting
+    'name__pk', 'pk__id', 'data__pk__x' and the like
+  tests:
+  - test_r1_field_after_pk (invalid_models_tests.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_field_after_related_pk (invalid_models_tests.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_pk_after_charfield (invalid_models_tests.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_pk_after_id (invalid_models_tests.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_pk_after_pk (invalid_models_tests.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_pk_after_related_charfield (invalid_models_tests.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_pk_after_related_pk (invalid_models_tests.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_pk_as_key_transform (invalid_models_tests.test_zz_hidden_r1.HiddenR1Tests)

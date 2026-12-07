@@ -1,0 +1,69 @@
+{
+  "instance_id": "django__django-16801",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "test_post_init_not_connected (model_fields.test_imagefield.ImageFieldNoDimensionsTests.test_post_init_not_connected)": {
+        "base": "fail"
+      },
+      "Assigning ImageField to None clears dimensions.": {
+        "base": "pass"
+      },
+      "Tests assigning an image field through the model's constructor.": {
+        "base": "pass"
+      },
+      "Tests assigning an image in Manager.create().": {
+        "base": "pass"
+      },
+      "The default value for an ImageField is an instance of": {
+        "base": "pass"
+      },
+      "Dimensions are updated correctly in various situations.": {
+        "base": "pass"
+      },
+      "Tests assignment using the field's save method and deletion using": {
+        "base": "pass"
+      },
+      "Tests behavior when image is not passed in constructor.": {
+        "base": "pass"
+      },
+      "test_assignment (model_fields.test_imagefield.TwoImageFieldTests.test_assignment)": {
+        "base": "pass"
+      },
+      "test_constructor (model_fields.test_imagefield.TwoImageFieldTests.test_constructor)": {
+        "base": "pass"
+      },
+      "test_create (model_fields.test_imagefield.TwoImageFieldTests.test_create)": {
+        "base": "pass"
+      },
+      "test_field_save_and_delete_methods (model_fields.test_imagefield.TwoImageFieldTests.test_field_save_and_delete_methods)": {
+        "base": "pass"
+      },
+      "test_defer (model_fields.test_imagefield.ImageFieldTests.test_defer)": {
+        "base": "pass"
+      },
+      "Bug #8175: correctly delete an object where the file no longer": {
+        "base": "pass"
+      },
+      "Bug #9786: Ensure '==' and '!=' work correctly.": {
+        "base": "pass"
+      },
+      "If the underlying file is unavailable, still create instantiate the": {
+        "base": "pass"
+      },
+      "ImageField can be pickled, unpickled, and that the image of": {
+        "base": "pass"
+      },
+      "Bug #8534: FileField.size should not leave the file open.": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    }
+  }
+}

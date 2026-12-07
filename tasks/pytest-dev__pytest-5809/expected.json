@@ -1,0 +1,35 @@
+{
+  "instance_id": "pytest-dev__pytest-5809",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "testing/test_pastebin.py::TestPaste::test_create_new_paste": {
+        "base": "fail"
+      },
+      "testing/test_pastebin.py::TestPasteCapture::test_failed": {
+        "base": "pass"
+      },
+      "testing/test_pastebin.py::TestPasteCapture::test_all": {
+        "base": "pass"
+      },
+      "testing/test_pastebin.py::TestPasteCapture::test_non_ascii_paste_text": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B2": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "R1": {
+      "status": "validated",
+      "proven": true
+    },
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    }
+  }
+}

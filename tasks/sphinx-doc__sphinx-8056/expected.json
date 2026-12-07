@@ -1,0 +1,158 @@
+{
+  "instance_id": "sphinx-doc__sphinx-8056",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_multiple_parameters": {
+        "base": "fail"
+      },
+      "tests/test_ext_napoleon_docstring.py::NamedtupleSubclassTest::test_attributes_docstring": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::InlineAttributeTest::test_class_data_member": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::InlineAttributeTest::test_class_data_member_inline": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::InlineAttributeTest::test_class_data_member_inline_no_type": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::InlineAttributeTest::test_class_data_member_inline_ref_in_type": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::GoogleDocstringTest::test_attributes_with_class_reference": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::GoogleDocstringTest::test_code_block_in_returns_section": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::GoogleDocstringTest::test_colon_in_return_type": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::GoogleDocstringTest::test_custom_generic_sections": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::GoogleDocstringTest::test_docstrings": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::GoogleDocstringTest::test_keywords_with_types": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::GoogleDocstringTest::test_kwargs_in_arguments": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::GoogleDocstringTest::test_list_in_parameter_description": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::GoogleDocstringTest::test_noindex": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::GoogleDocstringTest::test_parameters_with_class_reference": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::GoogleDocstringTest::test_raises_types": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::GoogleDocstringTest::test_section_header_formatting": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::GoogleDocstringTest::test_sphinx_admonitions": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::GoogleDocstringTest::test_xrefs_in_return_type": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_colon_in_return_type": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_convert_numpy_type_spec": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_docstrings": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_list_in_parameter_description": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_parameter_types": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_parameters_with_class_reference": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_parameters_without_class_reference": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_raises_types": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_recombine_set_tokens": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_recombine_set_tokens_invalid": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_section_header_underline_length": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_see_also_refs": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_sphinx_admonitions": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_token_type": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_tokenize_type_spec": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_underscore_in_attribute": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_underscore_in_attribute_strip_signature_backslash": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::NumpyDocstringTest::test_xrefs_in_return_type": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::TestNumpyDocstring::test_escape_args_and_kwargs[x,": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::TestNumpyDocstring::test_escape_args_and_kwargs[*args,": {
+        "base": "pass"
+      },
+      "tests/test_ext_napoleon_docstring.py::TestNumpyDocstring::test_escape_args_and_kwargs[*x,": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1a": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "B1b": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B2": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B3": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "R1": {
+      "status": "validated",
+      "proven": true
+    },
+    "R2": {
+      "status": "validated",
+      "proven": true
+    }
+  }
+}

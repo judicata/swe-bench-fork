@@ -1,0 +1,94 @@
+{
+  "astropy/timeseries/tests/test_sampled.py::test_required_columns__A": {
+    "category": "A",
+    "split_from": "astropy/timeseries/tests/test_sampled.py::test_required_columns"
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_required_columns__C": {
+    "category": "C",
+    "split_from": "astropy/timeseries/tests/test_sampled.py::test_required_columns"
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_required_columns__N": {
+    "category": "N",
+    "split_from": "astropy/timeseries/tests/test_sampled.py::test_required_columns"
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_empty_initialization": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_empty_initialization_invalid": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_initialize_only_time": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_initialization_with_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_initialize_only_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_initialization_with_table": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_initialization_missing_time_delta": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_initialization_invalid_time_and_time_start": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_initialization_invalid_time_delta": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_initialization_with_time_in_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_initialization_n_samples": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_initialization_length_mismatch": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_initialization_invalid_both_time_and_time_delta": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_fold": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_fold_invalid_options": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_read_time_missing": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_read_time_wrong": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_read": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_periodogram[BoxLeastSquares]": {
+    "category": "P",
+    "split_from": null
+  },
+  "astropy/timeseries/tests/test_sampled.py::test_periodogram[LombScargle]": {
+    "category": "P",
+    "split_from": null
+  }
+}

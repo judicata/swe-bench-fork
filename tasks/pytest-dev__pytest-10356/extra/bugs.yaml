@@ -1,0 +1,68 @@
+bugs:
+- id: B1a
+  kind: original
+  title: A test class loses the marks of every base after the first that defines pytestmark
+  tests:
+  - testing/test_zz_hidden_b1a.py::test_b1a_issue_example_without_metaclass
+  - testing/test_zz_hidden_b1a.py::test_b1a_three_bases_and_own_mark
+  - testing/test_zz_hidden_b1a.py::test_b1a_marks_through_intermediate_class
+  - testing/test_zz_hidden_b1a.py::test_b1a_diamond
+  - testing/test_zz_hidden_b1a.py::test_b1a_skip_from_second_base
+  - testing/test_zz_hidden_b1a.py::test_b1a_skipif_of_every_base_evaluated
+  - testing/test_zz_hidden_b1a.py::test_b1a_xfail_from_second_base
+  - testing/test_zz_hidden_b1a.py::test_b1a_usefixtures_from_second_base
+  - testing/test_zz_hidden_b1a.py::test_b1a_parametrize_from_second_base
+  - testing/test_zz_hidden_b1a.py::test_b1a_parametrize_from_both_bases
+  - testing/test_zz_hidden_b1a.py::test_b1a_selection_by_second_base_mark[m_second]
+  - testing/test_zz_hidden_b1a.py::test_b1a_selection_by_second_base_mark[m_both]
+  - testing/test_zz_hidden_b1a.py::test_b1a_selection_by_second_base_mark[k_second]
+  - testing/test_zz_hidden_b1a.py::test_b1a_unittest_class_marks
+  - testing/test_zz_hidden_b1a.py::test_b1a_unittest_skip_from_second_base
+  - testing/test_zz_hidden_b1a.py::test_b1a_nested_class
+  - testing/test_zz_hidden_b1a.py::test_b1a_inherited_method
+  - testing/test_zz_hidden_b1a.py::test_b1a_mark_args_from_second_base
+  - testing/test_zz_hidden_b1a.py::test_b1a_same_mark_name_on_two_bases
+  - testing/test_zz_hidden_b1a.py::test_b1a_unicode_mark_names
+  - testing/test_zz_hidden_b1a.py::test_b1a_many_bases
+  - testing/test_zz_hidden_b1a.py::test_b1a_stacked_class_decorators
+  - testing/test_zz_hidden_b1a.py::test_b1a_get_unpacked_marks_of_class
+  - testing/test_zz_hidden_b1a.py::test_b1a_base_decorated_after_subclass
+  - testing/test_zz_hidden_b1a.py::test_b1a_closest_mark_is_the_subclass_one
+  - testing/test_zz_hidden_b1a.py::test_b1a_generic_base
+  - testing/test_zz_hidden_b1a.py::test_b1a_filterwarnings_from_second_base
+  - testing/test_zz_hidden_b1a.py::test_b1a_method_marks_and_class_marks
+  - testing/test_zz_hidden_b1a.py::test_b1a_module_marks_and_class_marks
+  - testing/test_zz_hidden_b1a.py::test_b1a_pytestmark_attribute_forms
+- id: B1b
+  kind: original
+  title: Marks a metaclass serves on one base and marks of a plain decorated base are not both applied
+  tests:
+  - testing/test_zz_hidden_b1b.py::test_b1b_metaclass_served_marks_and_plain_base
+- id: R1
+  kind: regression
+  title: Marks served by a metaclass pytestmark property are dropped (only each class's own __dict__ is
+    read)
+  tests:
+  - testing/test_zz_hidden_r1.py::test_r1_issue_metaclass_applied
+  - testing/test_zz_hidden_r1.py::test_r1_issue_metaclass_plus_own_decorator
+  - testing/test_zz_hidden_r1.py::test_r1_issue_metaclass_through_sub_metaclass
+  - testing/test_zz_hidden_r1.py::test_r1_read_only_metaclass_property
+  - testing/test_zz_hidden_r1.py::test_r1_metaclass_property_on_test_class
+  - testing/test_zz_hidden_r1.py::test_r1_get_unpacked_marks_with_issue_metaclass
+- id: R2
+  kind: regression
+  title: Marks re-listed in a subclass's pytestmark are applied twice (duplicate parametrize)
+  tests:
+  - testing/test_zz_hidden_r2.py::test_r2_relisted_base_marks_plus_extra
+  - testing/test_zz_hidden_r2.py::test_r2_relisted_same_list
+  - testing/test_zz_hidden_r2.py::test_r2_relisted_through_middle_class
+- id: R3
+  kind: regression
+  title: A fresh mark served by a metaclass property is gathered once per MRO class (duplicate parametrize)
+  tests:
+  - testing/test_zz_hidden_r3.py::test_r3_fresh_metaclass_parametrize_applied_once
+- id: R4
+  kind: regression
+  title: Marks are gathered in reversed MRO order, so a farther base's mark wins get_closest_marker
+  tests:
+  - testing/test_zz_hidden_r4.py::test_r4_first_base_mark_is_closest

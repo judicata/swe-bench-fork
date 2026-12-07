@@ -1,0 +1,16 @@
+repo: pytest-dev/pytest
+base_commit: 8aba863a634f40560e25055d179220f0eefabe9a
+environment_setup_commit: d5843f89d3c008ddcb431adbc335b080a79e617e
+version: '4.6'
+created_at: '2019-09-01T04:40:09Z'
+difficulty: <15 min fix
+image: swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-5809:latest
+log_parser: parse_log_pytest
+eval_type: pass_and_fail
+instance_id: pytest-dev__pytest-5809
+image_digest: sha256:0185f5d9efb9cf1364122a7eff7fc5f02227698d01f7e4f2d593917816df42d3
+image_pinned: swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-5809@sha256:0185f5d9efb9cf1364122a7eff7fc5f02227698d01f7e4f2d593917816df42d3
+platform: linux/amd64
+datasets:
+- swebv-fork
+split: test

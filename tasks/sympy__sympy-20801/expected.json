@@ -1,0 +1,314 @@
+{
+  "instance_id": "sympy__sympy-20801",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "test_zero_not_false": {
+        "base": "fail"
+      },
+      "test_seterr": {
+        "base": "pass"
+      },
+      "test_mod": {
+        "base": "pass"
+      },
+      "test_divmod": {
+        "base": "pass"
+      },
+      "test_igcd": {
+        "base": "pass"
+      },
+      "test_igcd_lehmer": {
+        "base": "pass"
+      },
+      "test_igcd2": {
+        "base": "pass"
+      },
+      "test_ilcm": {
+        "base": "pass"
+      },
+      "test_igcdex": {
+        "base": "pass"
+      },
+      "test_Integer_new": {
+        "base": "pass"
+      },
+      "test_Rational_new": {
+        "base": "pass"
+      },
+      "test_Number_new": {
+        "base": "pass"
+      },
+      "test_Number_cmp": {
+        "base": "pass"
+      },
+      "test_Rational_cmp": {
+        "base": "pass"
+      },
+      "test_Float": {
+        "base": "pass"
+      },
+      "test_float_mpf": {
+        "base": "pass"
+      },
+      "test_Float_RealElement": {
+        "base": "pass"
+      },
+      "test_Float_default_to_highprec_from_str": {
+        "base": "pass"
+      },
+      "test_Float_eval": {
+        "base": "pass"
+      },
+      "test_Float_issue_2107": {
+        "base": "pass"
+      },
+      "test_issue_14289": {
+        "base": "pass"
+      },
+      "test_Float_from_tuple": {
+        "base": "pass"
+      },
+      "test_Infinity": {
+        "base": "pass"
+      },
+      "test_Infinity_2": {
+        "base": "pass"
+      },
+      "test_Mul_Infinity_Zero": {
+        "base": "pass"
+      },
+      "test_Div_By_Zero": {
+        "base": "pass"
+      },
+      "test_Infinity_inequations": {
+        "base": "pass"
+      },
+      "test_NaN": {
+        "base": "pass"
+      },
+      "test_special_numbers": {
+        "base": "pass"
+      },
+      "test_powers": {
+        "base": "pass"
+      },
+      "test_integer_nthroot_overflow": {
+        "base": "pass"
+      },
+      "test_integer_log": {
+        "base": "pass"
+      },
+      "test_isqrt": {
+        "base": "pass"
+      },
+      "test_powers_Integer": {
+        "base": "pass"
+      },
+      "test_powers_Rational": {
+        "base": "pass"
+      },
+      "test_powers_Float": {
+        "base": "pass"
+      },
+      "test_abs1": {
+        "base": "pass"
+      },
+      "test_accept_int": {
+        "base": "pass"
+      },
+      "test_dont_accept_str": {
+        "base": "pass"
+      },
+      "test_int": {
+        "base": "pass"
+      },
+      "test_real_bug": {
+        "base": "pass"
+      },
+      "test_bug_sqrt": {
+        "base": "pass"
+      },
+      "test_pi_Pi": {
+        "base": "pass"
+      },
+      "test_no_len": {
+        "base": "pass"
+      },
+      "test_issue_3321": {
+        "base": "pass"
+      },
+      "test_issue_3692": {
+        "base": "pass"
+      },
+      "test_issue_3423": {
+        "base": "pass"
+      },
+      "test_issue_3449": {
+        "base": "pass"
+      },
+      "test_issue_13890": {
+        "base": "pass"
+      },
+      "test_Integer_factors": {
+        "base": "pass"
+      },
+      "test_Rational_factors": {
+        "base": "pass"
+      },
+      "test_issue_4107": {
+        "base": "pass"
+      },
+      "test_IntegerInteger": {
+        "base": "pass"
+      },
+      "test_Rational_gcd_lcm_cofactors": {
+        "base": "pass"
+      },
+      "test_Float_gcd_lcm_cofactors": {
+        "base": "pass"
+      },
+      "test_issue_4611": {
+        "base": "pass"
+      },
+      "test_conversion_to_mpmath": {
+        "base": "pass"
+      },
+      "test_relational": {
+        "base": "pass"
+      },
+      "test_Integer_as_index": {
+        "base": "pass"
+      },
+      "test_Rational_int": {
+        "base": "pass"
+      },
+      "test_zoo": {
+        "base": "pass"
+      },
+      "test_issue_4122": {
+        "base": "pass"
+      },
+      "test_GoldenRatio_expand": {
+        "base": "pass"
+      },
+      "test_TribonacciConstant_expand": {
+        "base": "pass"
+      },
+      "test_as_content_primitive": {
+        "base": "pass"
+      },
+      "test_hashing_sympy_integers": {
+        "base": "pass"
+      },
+      "test_rounding_issue_4172": {
+        "base": "pass"
+      },
+      "test_Catalan_EulerGamma_prec": {
+        "base": "pass"
+      },
+      "test_Catalan_rewrite": {
+        "base": "pass"
+      },
+      "test_bool_eq": {
+        "base": "pass"
+      },
+      "test_Float_eq": {
+        "base": "pass"
+      },
+      "test_int_NumberSymbols": {
+        "base": "pass"
+      },
+      "test_issue_6640": {
+        "base": "pass"
+      },
+      "test_issue_6349": {
+        "base": "pass"
+      },
+      "test_mpf_norm": {
+        "base": "pass"
+      },
+      "test_latex": {
+        "base": "pass"
+      },
+      "test_issue_7742": {
+        "base": "pass"
+      },
+      "test_simplify_AlgebraicNumber": {
+        "base": "pass"
+      },
+      "test_Float_idempotence": {
+        "base": "pass"
+      },
+      "test_comp1": {
+        "base": "pass"
+      },
+      "test_issue_9491": {
+        "base": "pass"
+      },
+      "test_issue_10063": {
+        "base": "pass"
+      },
+      "test_issue_10020": {
+        "base": "pass"
+      },
+      "test_invert_numbers": {
+        "base": "pass"
+      },
+      "test_mod_inverse": {
+        "base": "pass"
+      },
+      "test_golden_ratio_rewrite_as_sqrt": {
+        "base": "pass"
+      },
+      "test_tribonacci_constant_rewrite_as_sqrt": {
+        "base": "pass"
+      },
+      "test_comparisons_with_unknown_type": {
+        "base": "pass"
+      },
+      "test_NumberSymbol_comparison": {
+        "base": "pass"
+      },
+      "test_Integer_precision": {
+        "base": "pass"
+      },
+      "test_Integer_ceiling_floor": {
+        "base": "pass"
+      },
+      "test_ComplexInfinity": {
+        "base": "pass"
+      },
+      "test_Infinity_floor_ceiling_power": {
+        "base": "pass"
+      },
+      "test_One_power": {
+        "base": "pass"
+      },
+      "test_NegativeInfinity": {
+        "base": "pass"
+      },
+      "test_issue_6133": {
+        "base": "pass"
+      },
+      "test_abc": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1a": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "B1b": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "R1": {
+      "status": "validated",
+      "proven": true
+    }
+  }
+}

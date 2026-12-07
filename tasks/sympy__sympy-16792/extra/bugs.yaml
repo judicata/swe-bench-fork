@@ -1,0 +1,43 @@
+bugs:
+- id: B2
+  kind: original
+  title: CythonCodeWrapper crashes (AttributeError get_datatype) or wraps a scalar for an array argument
+    whose symbolic dimension is not itself an argument
+  tests:
+  - test_b2_unused_array_shape_n
+  - test_b2_used_array_shape_n
+  - test_b2_indexedbase_shape_m
+- id: R1
+  kind: regression
+  title: A generator or iterator argument_sequence is read again after it was consumed, so the routine
+    gets no arguments (ValueError)
+  tests:
+  - test_r1_generator_sequence
+  - test_r1_iterator_sequence
+- id: B1
+  kind: original
+  title: An argument_sequence array (MatrixSymbol, or IndexedBase with a shape) that the expression does
+    not use becomes a plain scalar argument (double x in C, no dimension in Fortran, double in the Cython
+    wrapper)
+  tests:
+  - test_b1_c99_matrix
+  - test_b1_c89_matrix
+  - test_b1_c_header
+  - test_b1_c_array_then_scalar
+  - test_b1_c_scalar_then_array
+  - test_b1_c_cse
+  - test_b1_c_indexedbase
+  - test_b1_c_indexedbase_int
+  - test_b1_c_symbolic_shape
+  - test_b1_c_used_and_unused
+  - test_b1_c_output_arg
+  - test_b1_routine_dims
+  - test_b1_routine_symbolic_dims
+  - test_b1_f95_matrix
+  - test_b1_f95_indexedbase
+  - test_b1_f95_symbolic_shape
+  - test_b1_pyx_matrix
+  - test_b1_pyx_shape_inferred
+  - test_b1_pyx_indexedbase
+  - test_b1_pyx_int_array
+  - test_b1_pyx_output_arg

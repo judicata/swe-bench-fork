@@ -1,0 +1,99 @@
+{
+  "instance_id": "sphinx-doc__sphinx-7590",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "tests/test_domain_cpp.py::test_expressions__A": {
+        "base": "fail"
+      },
+      "tests/test_domain_cpp.py::test_expressions__B": {
+        "base": "fail"
+      },
+      "tests/test_domain_cpp.py::test_expressions__C": {
+        "base": "fail"
+      },
+      "tests/test_domain_cpp.py::test_expressions__N": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_fundamental_types": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_type_definitions": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_concept_definitions": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_member_definitions": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_function_definitions": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_operators": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_class_definitions": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_union_definitions": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_enum_definitions": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_anon_definitions": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_templates": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_template_args": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_initializers": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_attributes": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_xref_parsing": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_build_domain_cpp_multi_decl_lookup": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_build_domain_cpp_warn_template_param_qualified_name": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_build_domain_cpp_backslash_ok": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_build_domain_cpp_semicolon": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_build_domain_cpp_anon_dup_decl": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_build_domain_cpp_misuse_of_roles": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_build_domain_cpp_with_add_function_parentheses_is_True": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_build_domain_cpp_with_add_function_parentheses_is_False": {
+        "base": "pass"
+      },
+      "tests/test_domain_cpp.py::test_xref_consistency": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "tests/test_domain_py.py::test_info_field_list_var": {
+    "category": "A",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_function_signatures": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_domain_py_xrefs": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_domain_py_objects": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_resolve_xref_for_properties": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_domain_py_find_obj": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_get_full_qualified_name": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_parse_annotation": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pyfunction_signature": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pyfunction_signature_full": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pyfunction_signature_full_py38": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pyfunction_with_number_literals": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_optional_pyfunction_signature": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pyexception_signature": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_exceptions_module_is_ignored": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pydata_signature": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pydata_signature_old": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pyobject_prefix": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pydata": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pyfunction": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pyclass_options": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pymethod_options": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pyclassmethod": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pystaticmethod": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pyattribute": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pydecorator_signature": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_pydecoratormethod_signature": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_canonical": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_info_field_list": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_module_index": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_module_index_submodule": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_module_index_not_collapsed": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_modindex_common_prefix": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_noindexentry": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_domain_py.py::test_warn_missing_reference": {
+    "category": "P",
+    "split_from": null
+  }
+}

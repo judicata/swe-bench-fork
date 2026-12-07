@@ -1,0 +1,37 @@
+{
+  "instance_id": "sphinx-doc__sphinx-7889",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "tests/test_ext_autodoc_mock.py::test_MockObject": {
+        "base": "fail"
+      },
+      "tests/test_ext_autodoc_mock.py::test_MockModule": {
+        "base": "pass"
+      },
+      "tests/test_ext_autodoc_mock.py::test_mock": {
+        "base": "pass"
+      },
+      "tests/test_ext_autodoc_mock.py::test_mock_does_not_follow_upper_modules": {
+        "base": "pass"
+      },
+      "tests/test_ext_autodoc_mock.py::test_abc_MockObject": {
+        "base": "pass"
+      },
+      "tests/test_ext_autodoc_mock.py::test_mock_decorator": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B2": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    }
+  }
+}

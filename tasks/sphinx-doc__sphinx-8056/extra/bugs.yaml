@@ -1,0 +1,51 @@
+bugs:
+- id: B1a
+  kind: original
+  title: 'A Parameters line naming several parameters ("x1, x2 : type") renders as one garbled field'
+  tests:
+  - tests/test_zz_hidden_b1a.py::test_b1a_issue_example
+  - tests/test_zz_hidden_b1a.py::test_b1a_issue_example_optional
+  - tests/test_zz_hidden_b1a.py::test_b1a_three_names
+  - tests/test_zz_hidden_b1a.py::test_b1a_many_names
+  - tests/test_zz_hidden_b1a.py::test_b1a_names_without_type
+  - tests/test_zz_hidden_b1a.py::test_b1a_names_without_description
+  - tests/test_zz_hidden_b1a.py::test_b1a_spaces_around_comma
+  - tests/test_zz_hidden_b1a.py::test_b1a_unicode_names
+  - tests/test_zz_hidden_b1a.py::test_b1a_type_spec_with_default
+  - tests/test_zz_hidden_b1a.py::test_b1a_long_description
+  - tests/test_zz_hidden_b1a.py::test_b1a_type_aliases
+  - tests/test_zz_hidden_b1a.py::test_b1a_star_args
+  - tests/test_zz_hidden_b1a.py::test_b1a_mixed_single_and_combined_entries
+  - tests/test_zz_hidden_b1a.py::test_b1a_custom_section_aliased_to_parameters
+  - tests/test_zz_hidden_b1a.py::test_b1a_trailing_underscore_names
+  - tests/test_zz_hidden_b1a.py::test_b1a_full_numpy_docstring
+  - tests/test_zz_hidden_b1a.py::test_b1a_google_args
+  - tests/test_zz_hidden_b1a.py::test_b1a_google_args_without_type_or_description
+  - tests/test_zz_hidden_b1a.py::test_b1a_full_google_docstring
+  - tests/test_zz_hidden_b1a.py::test_b1a_html_build
+- id: B1b
+  kind: original
+  title: 'A Keyword Arguments line naming several keywords ("k1, k2 : int") renders as one garbled field'
+  tests:
+  - tests/test_zz_hidden_b1b.py::test_b1b_numpy_keyword_arguments
+  - tests/test_zz_hidden_b1b.py::test_b1b_google_keyword_args
+- id: B2
+  kind: original
+  title: 'Google "*args, **kwargs: desc" leaves the second name''s ** unescaped'
+  tests:
+  - tests/test_zz_hidden_b2.py::test_b2_google_combined_star_args
+- id: B3
+  kind: original
+  title: Numpy Methods entry "foo(*args, **kwargs)" gets backslash-escaped stars
+  tests:
+  - tests/test_zz_hidden_b3.py::test_b3_method_signature_keeps_star_args
+- id: R1
+  kind: regression
+  title: Numpy "*a,**b" is split after a ", "-only escape, leaving a bare **b field name
+  tests:
+  - tests/test_zz_hidden_r1.py::test_r1_star_args_without_space_stay_valid_rest
+- id: R2
+  kind: regression
+  title: Google Methods entry "foo(*args, **kwargs)" gets backslash-escaped stars
+  tests:
+  - tests/test_zz_hidden_r2.py::test_r2_method_signature_keeps_star_args

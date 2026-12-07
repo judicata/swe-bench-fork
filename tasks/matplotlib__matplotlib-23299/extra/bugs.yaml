@@ -1,0 +1,55 @@
+bugs:
+- id: B1
+  kind: original
+  title: rc_context restores the backend rcParam, so a backend resolved or switched inside it is re-selected
+    later and all figures are closed
+  tests:
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_issue_example_gcf_unchanged
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_figure_closable_after_get_backend
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_ion_variant
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_rcparams_backend_read
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_use_of_backend_in_use
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_rc_dict_other_params_still_restored
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_fname
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_exception_exit
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_decorator_form
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_nested_contexts
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_pyplot_imported_inside_context
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_backend_resolved_inside_figure_after
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_pyplot_rc_context_wrapper
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_style_context
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_style_context_after_reset
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_rc_backend_figure_inside_kept
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_rc_backend_figure_inside_names_backend
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_use_inside_context_names_backend
+  - lib/matplotlib/tests/test_zz_hidden_b1.py::test_b1_switch_backend_inside_context_names_backend
+- id: B2
+  kind: original
+  title: plt.xkcd() restores the backend rcParam, so a backend resolved or switched inside it is re-selected
+    later (figures closed, or the rcParam names a backend not in use)
+  tests:
+  - lib/matplotlib/tests/test_zz_hidden_b2.py::test_b2_xkcd_figure_kept
+  - lib/matplotlib/tests/test_zz_hidden_b2.py::test_b2_xkcd_switch_backend_names_backend
+- id: R1
+  kind: regression
+  title: rc_context no longer reverts a temporary backend rcParam (set by rc= or in the body) when no
+    backend was selected or switched
+  tests:
+  - lib/matplotlib/tests/test_zz_hidden_r1.py::test_r1_rc_backend_reverted_when_nothing_switched
+  - lib/matplotlib/tests/test_zz_hidden_r1.py::test_r1_rc_backend_reverted_with_figure_inside
+  - lib/matplotlib/tests/test_zz_hidden_r1.py::test_r1_nested_rc_backend_reverted
+  - lib/matplotlib/tests/test_zz_hidden_r1.py::test_r1_body_backend_assignment_reverted
+  - lib/matplotlib/tests/test_zz_hidden_r1.py::test_r1_use_after_temporary_rc_backend_switches
+  - lib/matplotlib/tests/test_zz_hidden_r1.py::test_r1_auto_backend_restored_without_pyplot
+  - lib/matplotlib/tests/test_zz_hidden_r1.py::test_r1_auto_backend_resolves_after_temporary_rc
+  - lib/matplotlib/tests/test_zz_hidden_r1.py::test_r1_explicit_backend_without_pyplot_restored
+- id: R2
+  kind: regression
+  title: Entering rc_context resolves the auto backend (and imports pyplot) because the saved copy reads
+    rcParams through __getitem__
+  tests:
+  - lib/matplotlib/tests/test_zz_hidden_r2.py::test_r2_empty_context_without_pyplot
+  - lib/matplotlib/tests/test_zz_hidden_r2.py::test_r2_empty_context_with_pyplot_imported
+  - lib/matplotlib/tests/test_zz_hidden_r2.py::test_r2_rc_dict_without_pyplot
+  - lib/matplotlib/tests/test_zz_hidden_r2.py::test_r2_rc_dict_with_pyplot_imported
+  - lib/matplotlib/tests/test_zz_hidden_r2.py::test_r2_invalid_key_leaves_state_unchanged

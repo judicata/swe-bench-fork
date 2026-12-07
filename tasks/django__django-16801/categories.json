@@ -1,0 +1,74 @@
+{
+  "test_post_init_not_connected (model_fields.test_imagefield.ImageFieldNoDimensionsTests.test_post_init_not_connected)": {
+    "category": "A",
+    "split_from": null
+  },
+  "Assigning ImageField to None clears dimensions.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests assigning an image field through the model's constructor.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests assigning an image in Manager.create().": {
+    "category": "P",
+    "split_from": null
+  },
+  "The default value for an ImageField is an instance of": {
+    "category": "P",
+    "split_from": null
+  },
+  "Dimensions are updated correctly in various situations.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests assignment using the field's save method and deletion using": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests behavior when image is not passed in constructor.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_assignment (model_fields.test_imagefield.TwoImageFieldTests.test_assignment)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_constructor (model_fields.test_imagefield.TwoImageFieldTests.test_constructor)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_create (model_fields.test_imagefield.TwoImageFieldTests.test_create)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_field_save_and_delete_methods (model_fields.test_imagefield.TwoImageFieldTests.test_field_save_and_delete_methods)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_defer (model_fields.test_imagefield.ImageFieldTests.test_defer)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Bug #8175: correctly delete an object where the file no longer": {
+    "category": "P",
+    "split_from": null
+  },
+  "Bug #9786: Ensure '==' and '!=' work correctly.": {
+    "category": "P",
+    "split_from": null
+  },
+  "If the underlying file is unavailable, still create instantiate the": {
+    "category": "P",
+    "split_from": null
+  },
+  "ImageField can be pickled, unpickled, and that the image of": {
+    "category": "P",
+    "split_from": null
+  },
+  "Bug #8534: FileField.size should not leave the file open.": {
+    "category": "P",
+    "split_from": null
+  }
+}

@@ -1,0 +1,29 @@
+bugs:
+- id: B1
+  kind: original
+  title: The name in a Python var/ivar/cvar info field is a py:obj cross-reference and links to any object
+    of the same name
+  tests:
+  - tests/test_zz_hidden_b1.py::test_b1_issue_ivar
+  - tests/test_zz_hidden_b1.py::test_b1_issue_cvar
+  - tests/test_zz_hidden_b1.py::test_b1_issue_var
+  - tests/test_zz_hidden_b1.py::test_b1_cross_subpackage
+  - tests/test_zz_hidden_b1.py::test_b1_ambiguous_targets
+  - tests/test_zz_hidden_b1.py::test_b1_nitpicky_unknown_name
+  - tests/test_zz_hidden_b1.py::test_b1_inline_type_still_linked
+  - tests/test_zz_hidden_b1.py::test_b1_vartype_still_linked
+  - tests/test_zz_hidden_b1.py::test_b1_vartype_none
+  - tests/test_zz_hidden_b1.py::test_b1_list_form
+  - tests/test_zz_hidden_b1.py::test_b1_many_vars
+  - tests/test_zz_hidden_b1.py::test_b1_function_var
+  - tests/test_zz_hidden_b1.py::test_b1_method_var
+  - tests/test_zz_hidden_b1.py::test_b1_dotted_name
+  - tests/test_zz_hidden_b1.py::test_b1_unicode_name
+  - tests/test_zz_hidden_b1.py::test_b1_explicit_role_in_description
+  - tests/test_zz_hidden_b1.py::test_b1_autodoc
+  - tests/test_zz_hidden_b1.py::test_b1_napoleon
+  - tests/test_zz_hidden_b1.py::test_b1_nested_attribute
+  - tests/test_zz_hidden_b1.py::test_b1_field_structure
+  - tests/test_zz_hidden_b1.py::test_b1_complex_vartype
+  - tests/test_zz_hidden_b1.py::test_b1_empty_body
+  - tests/test_zz_hidden_b1.py::test_b1_html_output

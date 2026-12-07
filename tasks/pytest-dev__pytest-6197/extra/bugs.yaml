@@ -1,0 +1,63 @@
+bugs:
+- id: B1
+  kind: original
+  title: Every directory with an __init__.py is imported during collection, even when it holds no test
+    module
+  tests:
+  - testing/test_zz_hidden_b1.py::test_b1_issue_example
+  - testing/test_zz_hidden_b1.py::test_b1_init_imports_missing_module
+  - testing/test_zz_hidden_b1.py::test_b1_init_with_syntax_error
+  - testing/test_zz_hidden_b1.py::test_b1_init_calls_sys_exit
+  - testing/test_zz_hidden_b1.py::test_b1_init_calls_importorskip
+  - testing/test_zz_hidden_b1.py::test_b1_init_side_effect_does_not_happen
+  - testing/test_zz_hidden_b1.py::test_b1_explicit_rootdir_argument
+  - testing/test_zz_hidden_b1.py::test_b1_import_mode_append
+  - testing/test_zz_hidden_b1.py::test_b1_collect_only
+  - testing/test_zz_hidden_b1.py::test_b1_many_broken_packages
+  - testing/test_zz_hidden_b1.py::test_b1_unicode_and_non_identifier_directory_names
+  - testing/test_zz_hidden_b1.py::test_b1_custom_python_files
+  - testing/test_zz_hidden_b1.py::test_b1_two_broken_packages_two_test_files
+  - testing/test_zz_hidden_b1.py::test_b1_src_layout_not_put_on_path
+  - testing/test_zz_hidden_b1.py::test_b1_nested_non_test_packages
+  - testing/test_zz_hidden_b1.py::test_b1_non_test_subpackage_of_test_package
+  - testing/test_zz_hidden_b1.py::test_b1_rootdir_is_a_package
+  - testing/test_zz_hidden_b1.py::test_b1_directory_argument_without_tests
+  - testing/test_zz_hidden_b1.py::test_b1_no_tests_at_all
+  - testing/test_zz_hidden_b1.py::test_b1_package_of_non_test_modules
+  - testing/test_zz_hidden_b1.py::test_b1_testless_subpackage_with_keep_duplicates
+  - testing/test_zz_hidden_b1.py::test_b1_testless_subpackage_directory_argument_with_keep_duplicates
+- id: B2
+  kind: original
+  title: A package's pytestmark misses tests selected by file or node id
+  tests:
+  - testing/test_zz_hidden_b2.py::test_b2_file_argument
+  - testing/test_zz_hidden_b2.py::test_b2_node_id_of_first_test
+  - testing/test_zz_hidden_b2.py::test_b2_file_argument_with_mark_selection
+- id: R1
+  kind: regression
+  title: A package's pytestmark is mounted only lazily, so it misses the first test (or every test for
+    -m/-k selection)
+  tests:
+  - testing/test_zz_hidden_r1.py::test_r1_root_package_skip
+  - testing/test_zz_hidden_r1.py::test_r1_sub_package_skip
+  - testing/test_zz_hidden_r1.py::test_r1_directory_argument
+  - testing/test_zz_hidden_r1.py::test_r1_skipif
+  - testing/test_zz_hidden_r1.py::test_r1_list_form
+  - testing/test_zz_hidden_r1.py::test_r1_single_test
+  - testing/test_zz_hidden_r1.py::test_r1_first_test_of_each_module
+  - testing/test_zz_hidden_r1.py::test_r1_class_methods
+  - testing/test_zz_hidden_r1.py::test_r1_mark_scoped_to_its_package
+  - testing/test_zz_hidden_r1.py::test_r1_inner_package_mark_only_on_inner_tests
+  - testing/test_zz_hidden_r1.py::test_r1_skipped_tests_do_not_run_package_setup
+  - testing/test_zz_hidden_r1.py::test_r1_tests_in_package_init
+  - testing/test_zz_hidden_r1.py::test_r1_mark_selection_not
+  - testing/test_zz_hidden_r1.py::test_r1_mark_selection
+  - testing/test_zz_hidden_r1.py::test_r1_mark_selection_negated_with_other_test
+  - testing/test_zz_hidden_r1.py::test_r1_keyword_selection
+  - testing/test_zz_hidden_r1.py::test_r1_usefixtures
+  - testing/test_zz_hidden_r1.py::test_r1_filterwarnings
+- id: R2
+  kind: regression
+  title: A test in a package __init__.py gets the package pytestmark twice
+  tests:
+  - testing/test_zz_hidden_r2.py::test_r2_init_test_gets_package_mark_once

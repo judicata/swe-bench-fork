@@ -1,0 +1,12 @@
+# One Claude Code agent fixes the issue on its own, inside the task's container.
+agent = "swebv_fork.harbor.agent:ClaudeCodeWithPatch"
+prompt = "single_agent.md"          # beside this file; {issue} is replaced by the issue text
+
+# passed to the agent as --ak key=value (Harbor's Claude Code options)
+[agent_kwargs]
+reasoning_effort = "medium"
+disallowed_tools = "WebFetch,WebSearch"
+
+# per task
+[limits]
+timeout_sec = 28800

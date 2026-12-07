@@ -1,0 +1,16 @@
+repo: pydata/xarray
+base_commit: 7c4e2ac83f7b4306296ff9b7b51aaf016e5ad614
+environment_setup_commit: 1c198a191127c601d091213c4b3292a8bb3054e1
+version: '0.12'
+created_at: '2019-04-17T21:52:37Z'
+difficulty: 15 min - 1 hour
+image: swebench/sweb.eval.x86_64.pydata_1776_xarray-2905:latest
+log_parser: parse_log_xarray
+eval_type: pass_and_fail
+instance_id: pydata__xarray-2905
+image_digest: sha256:23c72d6ce177631efc8094bf28418e3a960d96ca23e8ad727a18c644de257e9f
+image_pinned: swebench/sweb.eval.x86_64.pydata_1776_xarray-2905@sha256:23c72d6ce177631efc8094bf28418e3a960d96ca23e8ad727a18c644de257e9f
+platform: linux/amd64
+datasets:
+- swebv-fork
+split: test

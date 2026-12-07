@@ -1,0 +1,26 @@
+bugs:
+- id: B1
+  kind: original
+  title: DecimalField.to_python() lets TypeError/ValueError escape for values that aren't decimal numbers
+    (dict, set, list, ...)
+  tests:
+  - test_b1_clean (model_fields.test_zz_hidden_b1.HiddenB1ToPythonTests)
+  - test_b1_clean_nullable_blank_field (model_fields.test_zz_hidden_b1.HiddenB1ToPythonTests)
+  - test_b1_get_db_prep_save (model_fields.test_zz_hidden_b1.HiddenB1ToPythonTests)
+  - test_b1_get_prep_value (model_fields.test_zz_hidden_b1.HiddenB1ToPythonTests)
+  - test_b1_model_full_clean (model_fields.test_zz_hidden_b1.HiddenB1ModelTests)
+  - test_b1_model_save (model_fields.test_zz_hidden_b1.HiddenB1ModelTests)
+  - test_b1_queryset_filter (model_fields.test_zz_hidden_b1.HiddenB1ModelTests)
+  - test_b1_queryset_update (model_fields.test_zz_hidden_b1.HiddenB1ModelTests)
+  - test_b1_to_python_bytearray (model_fields.test_zz_hidden_b1.HiddenB1ToPythonTests)
+  - test_b1_to_python_bytes (model_fields.test_zz_hidden_b1.HiddenB1ToPythonTests)
+  - test_b1_to_python_complex (model_fields.test_zz_hidden_b1.HiddenB1ToPythonTests)
+  - test_b1_to_python_dict (model_fields.test_zz_hidden_b1.HiddenB1ToPythonTests)
+  - test_b1_to_python_empty_list (model_fields.test_zz_hidden_b1.HiddenB1ToPythonTests)
+  - test_b1_to_python_empty_tuple (model_fields.test_zz_hidden_b1.HiddenB1ToPythonTests)
+  - test_b1_to_python_error_message_and_params (model_fields.test_zz_hidden_b1.HiddenB1ToPythonTests)
+  - test_b1_to_python_float_like_object (model_fields.test_zz_hidden_b1.HiddenB1ToPythonTests)
+  - test_b1_to_python_fraction (model_fields.test_zz_hidden_b1.HiddenB1ToPythonTests)
+  - test_b1_to_python_malformed_decimal_tuple (model_fields.test_zz_hidden_b1.HiddenB1ToPythonTests)
+  - test_b1_to_python_object (model_fields.test_zz_hidden_b1.HiddenB1ToPythonTests)
+  - test_b1_to_python_set (model_fields.test_zz_hidden_b1.HiddenB1ToPythonTests)

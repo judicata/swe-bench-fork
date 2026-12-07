@@ -1,0 +1,1462 @@
+{
+  "xarray/tests/test_variable.py::TestAsCompatibleData::test_unsupported_type": {
+    "category": "A",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_properties": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_attrs": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_getitem_dict": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_getitem_1d": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_getitem_1d_fancy": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_getitem_with_mask": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_getitem_with_mask_size_zero": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_getitem_with_mask_nd_indexer": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_index_0d_int": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_index_0d_float": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_index_0d_string": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_index_0d_datetime": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_index_0d_timedelta64": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_index_0d_not_a_time": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_index_0d_object": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_0d_object_array_with_list": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_index_and_concat_datetime": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_0d_time_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_datetime64_conversion": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_timedelta64_conversion": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_object_conversion": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_datetime64_valid_range": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pandas_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pandas_period_index": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_1d_math": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_1d_reduce": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_array_interface": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test___array__": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_equals_all_dtypes": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_eq_all_dtypes": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_encoding_preserved": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_concat": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_concat_attrs": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_concat_fixed_len_str": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_concat_number_strings": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_concat_mixed_dtypes": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_copy[float-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_copy[float-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_copy[int-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_copy[int-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_copy[str-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_copy[str-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_copy_index": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_copy_with_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_copy_with_data_errors": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_copy_index_with_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_copy_index_with_data_errors": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_replace": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_real_and_imag": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_aggregate_complex": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pandas_cateogrical_dtype": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pandas_datetime64_with_tz": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_multiindex": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_load": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_getitem_advanced": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_getitem_uint_1d": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_getitem_uint": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_getitem_0d_array": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_getitem_fancy": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_getitem_error": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg0-np_arg0-mean]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg0-np_arg0-edge]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg0-np_arg0-maximum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg0-np_arg0-minimum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg0-np_arg0-symmetric]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg0-np_arg0-wrap]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg1-np_arg1-mean]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg1-np_arg1-edge]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg1-np_arg1-maximum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg1-np_arg1-minimum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg1-np_arg1-symmetric]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg1-np_arg1-wrap]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg2-np_arg2-mean]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg2-np_arg2-edge]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg2-np_arg2-maximum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg2-np_arg2-minimum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg2-np_arg2-symmetric]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg2-np_arg2-wrap]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg3-np_arg3-mean]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg3-np_arg3-edge]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg3-np_arg3-maximum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg3-np_arg3-minimum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg3-np_arg3-symmetric]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg3-np_arg3-wrap]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg4-np_arg4-mean]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg4-np_arg4-edge]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg4-np_arg4-maximum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg4-np_arg4-minimum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg4-np_arg4-symmetric]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad[xr_arg4-np_arg4-wrap]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad_constant_values[xr_arg0-np_arg0]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad_constant_values[xr_arg1-np_arg1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad_constant_values[xr_arg2-np_arg2]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad_constant_values[xr_arg3-np_arg3]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_pad_constant_values[xr_arg4-np_arg4]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_rolling_window": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_data_and_values": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_numpy_same_methods": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_datetime64_conversion_scalar": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_timedelta64_conversion_scalar": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_0d_str": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_0d_datetime": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_0d_timedelta": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_equals_and_identical": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_broadcast_equals": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_no_conflicts": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_as_variable": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_repr": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_repr_lazy_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_detect_indexer_type": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_indexer_type": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_items": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_getitem_basic": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_getitem_with_mask_2d_input": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_isel": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_index_0d_numpy_string": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_indexing_0d_unicode": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_shift[fill_value0]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_shift[2]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_shift[2.0]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_shift2d": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_roll": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_roll_consistency": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_transpose": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_transpose_0d": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_squeeze": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_get_axis_num": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_set_dims": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_set_dims_object_dtype": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_stack": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_stack_errors": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_unstack": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_unstack_errors": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_unstack_2d": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_stack_unstack_consistency": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_broadcasting_math": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_broadcasting_failures": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_inplace_math": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_reduce": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[None-None-0.25-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[None-None-0.25-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[None-None-q1-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[None-None-q1-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[None-None-q2-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[None-None-q2-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[0-x-0.25-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[0-x-0.25-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[0-x-q1-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[0-x-q1-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[0-x-q2-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[0-x-q2-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[axis2-dim2-0.25-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[axis2-dim2-0.25-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[axis2-dim2-q1-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[axis2-dim2-q1-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[axis2-dim2-q2-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[axis2-dim2-q2-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[axis3-dim3-0.25-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[axis3-dim3-0.25-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[axis3-dim3-q1-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[axis3-dim3-q1-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[axis3-dim3-q2-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile[axis3-dim3-q2-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile_dask[1-y-0.25]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile_dask[1-y-q1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile_dask[1-y-q2]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile_dask[axis1-dim1-0.25]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile_dask[axis1-dim1-q1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile_dask[axis1-dim1-q2]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile_chunked_dim_error": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile_out_of_bounds[-0.1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile_out_of_bounds[1.1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile_out_of_bounds[q2]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_quantile_out_of_bounds[q3]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_rank_dask_raises": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_rank": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_big_endian_reduce": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_reduce_funcs": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_reduce_keepdims": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_reduce_keepdims_dask": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_reduce_keep_attrs": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_binary_ops_keep_attrs": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_count": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_setitem": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_setitem_fancy": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_coarsen": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_coarsen_2d": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariable::test_coarsen_keep_attrs": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_properties": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_attrs": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_getitem_dict": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_getitem_1d": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_getitem_with_mask": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_getitem_with_mask_size_zero": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_index_0d_int": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_index_0d_float": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_index_0d_string": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_index_0d_datetime": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_index_0d_timedelta64": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_index_0d_not_a_time": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_index_0d_object": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_index_and_concat_datetime": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_0d_time_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_datetime64_conversion": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_timedelta64_conversion": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_object_conversion": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_datetime64_valid_range": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pandas_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pandas_period_index": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_1d_math": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_1d_reduce": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test___array__": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_equals_all_dtypes": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_encoding_preserved": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_concat": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_concat_attrs": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_concat_fixed_len_str": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_concat_number_strings": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_concat_mixed_dtypes": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_copy[float-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_copy[float-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_copy[int-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_copy[int-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_copy[str-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_copy[str-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_copy_with_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_copy_with_data_errors": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_copy_index_with_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_copy_index_with_data_errors": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_replace": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_real_and_imag": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_aggregate_complex": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pandas_cateogrical_dtype": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pandas_datetime64_with_tz": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_multiindex": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_load": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_getitem_advanced": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_getitem_uint_1d": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_getitem_uint": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_getitem_0d_array": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_getitem_error": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg0-np_arg0-mean]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg0-np_arg0-edge]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg0-np_arg0-maximum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg0-np_arg0-minimum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg0-np_arg0-symmetric]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg0-np_arg0-wrap]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg1-np_arg1-mean]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg1-np_arg1-edge]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg1-np_arg1-maximum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg1-np_arg1-minimum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg1-np_arg1-symmetric]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg1-np_arg1-wrap]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg2-np_arg2-mean]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg2-np_arg2-edge]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg2-np_arg2-maximum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg2-np_arg2-minimum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg2-np_arg2-symmetric]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg2-np_arg2-wrap]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg3-np_arg3-mean]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg3-np_arg3-edge]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg3-np_arg3-maximum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg3-np_arg3-minimum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg3-np_arg3-symmetric]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg3-np_arg3-wrap]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg4-np_arg4-mean]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg4-np_arg4-edge]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg4-np_arg4-maximum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg4-np_arg4-minimum]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg4-np_arg4-symmetric]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad[xr_arg4-np_arg4-wrap]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad_constant_values[xr_arg0-np_arg0]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad_constant_values[xr_arg1-np_arg1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad_constant_values[xr_arg2-np_arg2]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad_constant_values[xr_arg3-np_arg3]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_pad_constant_values[xr_arg4-np_arg4]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_rolling_window": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_getitem_fancy": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_getitem_1d_fancy": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithDask::test_getitem_with_mask_nd_indexer": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestVariableWithSparse::test_as_sparse": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_properties": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_attrs": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_getitem_dict": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_getitem_1d": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_getitem_1d_fancy": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_getitem_with_mask": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_getitem_with_mask_size_zero": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_getitem_with_mask_nd_indexer": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_index_0d_int": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_index_0d_float": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_index_0d_string": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_index_0d_datetime": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_index_0d_timedelta64": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_index_0d_not_a_time": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_index_0d_object": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_0d_object_array_with_list": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_index_and_concat_datetime": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_0d_time_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_datetime64_conversion": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_timedelta64_conversion": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_object_conversion": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_datetime64_valid_range": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_pandas_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_pandas_period_index": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_1d_math": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_1d_reduce": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_array_interface": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test___array__": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_equals_all_dtypes": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_eq_all_dtypes": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_encoding_preserved": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_concat": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_concat_attrs": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_concat_fixed_len_str": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_concat_number_strings": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_concat_mixed_dtypes": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_copy[float-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_copy[float-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_copy[int-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_copy[int-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_copy[str-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_copy[str-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_copy_index": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_copy_with_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_copy_with_data_errors": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_copy_index_with_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_copy_index_with_data_errors": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_replace": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_real_and_imag": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_aggregate_complex": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_pandas_cateogrical_dtype": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_pandas_datetime64_with_tz": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_multiindex": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_load": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_getitem_uint_1d": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_getitem_0d_array": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_init": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_to_index": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_multiindex_default_level_names": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_data": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_name": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_level_names": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_get_level_variable": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_concat_periods": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_concat_multiindex": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_concat_str_dtype[str]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_concat_str_dtype[bytes]": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_coordinate_alias": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestIndexVariable::test_datetime64": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestAsCompatibleData::test_unchanged_types": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestAsCompatibleData::test_converted_types": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestAsCompatibleData::test_masked_array": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestAsCompatibleData::test_datetime": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestAsCompatibleData::test_full_like": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestAsCompatibleData::test_full_like_dask": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestAsCompatibleData::test_zeros_like": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestAsCompatibleData::test_ones_like": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::test_raise_no_warning_for_nan_in_binary_ops": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestBackendIndexing::test_NumpyIndexingAdapter": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestBackendIndexing::test_LazilyOuterIndexedArray": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestBackendIndexing::test_CopyOnWriteArray": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestBackendIndexing::test_MemoryCachedArray": {
+    "category": "P",
+    "split_from": null
+  },
+  "xarray/tests/test_variable.py::TestBackendIndexing::test_DaskIndexingAdapter": {
+    "category": "P",
+    "split_from": null
+  }
+}

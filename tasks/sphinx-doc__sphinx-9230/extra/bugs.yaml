@@ -1,0 +1,52 @@
+bugs:
+- id: B3
+  kind: original
+  title: With autodoc_typehints="description", ":param <spaced type> <name>:" is not seen as documented,
+    so a duplicate entry and the annotation type are added
+  tests:
+  - tests/test_zz_hidden_b3.py::test_b3_issue_example
+  - tests/test_zz_hidden_b3.py::test_b3_issue_example_with_default
+  - tests/test_zz_hidden_b3.py::test_b3_documented_type_wins_over_annotation
+  - tests/test_zz_hidden_b3.py::test_b3_typehints_both
+  - tests/test_zz_hidden_b3.py::test_b3_bracket_generic_type
+  - tests/test_zz_hidden_b3.py::test_b3_nested_generic_type
+  - tests/test_zz_hidden_b3.py::test_b3_documented_and_undocumented_parameters
+- id: R1
+  kind: regression
+  title: ':param int x, y: (one-word type, name list) is split at the last space, giving type "int x,"
+    and name "y"'
+  tests:
+  - tests/test_zz_hidden_r1.py::test_r1_typed_name_list_keeps_one_word_type
+- id: B1
+  kind: original
+  title: A typed field ':param TYPE NAME:' is split at the first space, so a type with spaces (dict(str,
+    str), unsigned long) is cut and its tail glued onto the name
+  tests:
+  - tests/test_zz_hidden_b1.py::test_b1_field[issue]
+  - tests/test_zz_hidden_b1.py::test_b1_field[bracket_generic]
+  - tests/test_zz_hidden_b1.py::test_b1_field[or_none]
+  - tests/test_zz_hidden_b1.py::test_b1_field[english]
+  - tests/test_zz_hidden_b1.py::test_b1_field[nested]
+  - tests/test_zz_hidden_b1.py::test_b1_field[deep_nesting]
+  - tests/test_zz_hidden_b1.py::test_b1_field[ellipsis]
+  - tests/test_zz_hidden_b1.py::test_b1_field[comma_optional]
+  - tests/test_zz_hidden_b1.py::test_b1_field[callable]
+  - tests/test_zz_hidden_b1.py::test_b1_field[extra_whitespace]
+  - tests/test_zz_hidden_b1.py::test_b1_field[unicode]
+  - tests/test_zz_hidden_b1.py::test_b1_field[unicode_name]
+  - tests/test_zz_hidden_b1.py::test_b1_field[empty_body]
+  - tests/test_zz_hidden_b1.py::test_b1_field[mixed_list]
+  - tests/test_zz_hidden_b1.py::test_b1_field[aliases]
+  - tests/test_zz_hidden_b1.py::test_b1_field[ivar]
+  - tests/test_zz_hidden_b1.py::test_b1_field[method]
+  - tests/test_zz_hidden_b1.py::test_b1_field[c_domain]
+  - tests/test_zz_hidden_b1.py::test_b1_field[js_domain]
+  - tests/test_zz_hidden_b1.py::test_b1_field[tilde_type]
+  - tests/test_zz_hidden_b1.py::test_b1_type_parts_are_xrefs[issue]
+  - tests/test_zz_hidden_b1.py::test_b1_type_parts_are_xrefs[class_in_type]
+  - tests/test_zz_hidden_b1.py::test_b1_type_parts_are_xrefs[tilde_type]
+  - tests/test_zz_hidden_b1.py::test_b1_autodoc[signature_mode]
+  - tests/test_zz_hidden_b1.py::test_b1_autodoc[description_no_annotation]
+  - tests/test_zz_hidden_b1.py::test_b1_autodoc[description_documented]
+  - tests/test_zz_hidden_b1.py::test_b1_autodoc[description_documented_default]
+  - tests/test_zz_hidden_b1.py::test_b1_autodoc[description_documented_mixed]

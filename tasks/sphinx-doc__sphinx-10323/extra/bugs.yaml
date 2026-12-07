@@ -1,0 +1,42 @@
+bugs:
+- id: B2
+  kind: original
+  title: literalinclude's emphasize-lines counts a multi-line prepend/append as one line
+  tests:
+  - tests/test_zz_hidden_b2.py::test_b2_emphasize_last_line_after_two_line_prepend
+  - tests/test_zz_hidden_b2.py::test_b2_emphasize_two_line_append_with_dedent
+  - tests/test_zz_hidden_b2.py::test_b2_open_range_reaches_last_displayed_line
+- id: B1
+  kind: original
+  title: 'literalinclude''s :dedent: also strips (or cuts, with a warning) the :prepend: and :append:
+    lines'
+  tests:
+  - tests/test_zz_hidden_b1.py::test_b1_reader[issue_prepend]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[issue_workaround]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[prepend_and_append]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[append]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[indented_prepend_kept]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[unicode_prepend_kept]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[short_prepend_not_cut]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[multiline_prepend]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[single_block]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[single_line]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[large_dedent_keeps_prepend]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[auto_dedent_prepend_append]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[auto_dedent_append]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[auto_dedent_indented_prepend]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[auto_dedent_deep_prepend]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[auto_dedent_issue]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[pyobject]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[tab_width]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[tab_width_prepend]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[start_after_end_before_append]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[empty_file]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[empty_file_auto]
+  - tests/test_zz_hidden_b1.py::test_b1_reader[lines_out_of_range]
+  - tests/test_zz_hidden_b1.py::test_b1_reader_line_count
+  - tests/test_zz_hidden_b1.py::test_b1_directive[issue]
+  - tests/test_zz_hidden_b1.py::test_b1_directive[issue_workaround]
+  - tests/test_zz_hidden_b1.py::test_b1_directive[prepend_append]
+  - tests/test_zz_hidden_b1.py::test_b1_directive[emphasize_lines]
+  - tests/test_zz_hidden_b1.py::test_b1_directive[auto_dedent]

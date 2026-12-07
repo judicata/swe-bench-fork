@@ -1,0 +1,74 @@
+bugs:
+- id: B1
+  kind: original
+  title: modelform_factory passes formfield_callback=None as a class attribute, overriding the callback
+    of the given form's Meta
+  tests:
+  - test_b1_issue_required_flags (model_forms.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_issue_bound_form_errors (model_forms.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_callback_call_count (model_forms.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_explicit_none_argument (model_forms.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_fields_overridden (model_forms.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_chained_factory_argument_callback (model_forms.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_chained_factory_meta_callback (model_forms.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_explicit_callback_does_not_leak (model_forms.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_modelformset_factory (model_forms.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_inlineformset_factory (model_forms.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_generic_inlineformset_factory (model_forms.test_zz_hidden_b1.HiddenB1Tests)
+- id: B2
+  kind: original
+  title: A ModelForm's own effective Meta.formfield_callback is ignored (callback taken from the bases'
+    Meta instead)
+  tests:
+  - test_b2_meta_callback_used (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_meta_falsy_callable_used (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_meta_callback_returning_none_drops_field (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_meta_callback_receives_meta_kwargs (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_meta_callback_with_exclude (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_meta_staticmethod_callback (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_meta_function_defined_in_meta (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_meta_callable_instance (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_meta_partial_callback (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_meta_callback_with_declared_field (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_meta_callback_widget_rendered (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_child_own_meta_without_callback (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_first_base_meta_is_used (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_meta_subclass_clears_callback (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_meta_subclass_overrides_callback (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_meta_callback_call_count_with_factory (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_meta_non_callable_raises (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_meta_falsy_non_callable_raises (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_meta_callback_exception_propagates (model_forms.test_zz_hidden_b2.HiddenB2Tests)
+- id: B3
+  kind: original
+  title: modelform_factory stores a falsy callable callback in Meta only if truthy, so subclasses of the
+    factory form lose it
+  tests:
+  - test_b3_falsy_factory_callback_inherited_by_subclass (model_forms.test_zz_hidden_b3.HiddenB3Tests)
+- id: R1
+  kind: regression
+  title: A falsy formfield_callback argument to modelform_factory (falsy callable or falsy non-callable)
+    is dropped for the factory form itself
+  tests:
+  - test_r1_falsy_callable_argument_used (model_forms.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_falsy_callable_argument_overrides_form_meta (model_forms.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_empty_string_argument_raises (model_forms.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_zero_argument_raises (model_forms.test_zz_hidden_r1.HiddenR1Tests)
+- id: R2
+  kind: regression
+  title: An explicit modelform_factory callback loses to a formfield_callback class attribute the form's
+    metaclass supplies
+  tests:
+  - test_r2_factory_argument_beats_metaclass_default (model_forms.test_zz_hidden_r2.HiddenR2Tests)
+- id: R3
+  kind: regression
+  title: modelform_factory passes the form's already-resolved callback back in as a class attribute, so
+    a transforming metaclass applies itself twice
+  tests:
+  - test_r3_metaclass_callback_not_applied_twice (model_forms.test_zz_hidden_r3.HiddenR3Tests)
+- id: R4
+  kind: regression
+  title: A falsy callable formfield_callback class attribute is discarded in favour of Meta's (or no)
+    callback
+  tests:
+  - test_r4_falsy_class_attribute_callback_used (model_forms.test_zz_hidden_r4.HiddenR4Tests)

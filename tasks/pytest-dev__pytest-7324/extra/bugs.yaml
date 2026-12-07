@@ -1,0 +1,48 @@
+bugs:
+- id: B2
+  kind: original
+  title: A long or/and chain in a match expression builds a deeply nested AST and raises RecursionError
+  tests:
+  - testing/test_zz_hidden_b2.py::test_b2_thousand_term_or_chain
+- id: B1
+  kind: original
+  title: True, False, None and __debug__ in a -k/-m match expression are compiled as Python names (ValueError,
+    or answered by Python instead of the matcher)
+  tests:
+  - testing/test_zz_hidden_b1.py::test_b1_compiles[False]
+  - testing/test_zz_hidden_b1.py::test_b1_compiles[True]
+  - testing/test_zz_hidden_b1.py::test_b1_compiles[None]
+  - testing/test_zz_hidden_b1.py::test_b1_single_identifier[False_true]
+  - testing/test_zz_hidden_b1.py::test_b1_single_identifier[False_false]
+  - testing/test_zz_hidden_b1.py::test_b1_single_identifier[True_false]
+  - testing/test_zz_hidden_b1.py::test_b1_single_identifier[True_true]
+  - testing/test_zz_hidden_b1.py::test_b1_single_identifier[None_true]
+  - testing/test_zz_hidden_b1.py::test_b1_single_identifier[None_false]
+  - testing/test_zz_hidden_b1.py::test_b1_dunder_debug[false]
+  - testing/test_zz_hidden_b1.py::test_b1_dunder_debug[true]
+  - testing/test_zz_hidden_b1.py::test_b1_dunder_debug[not]
+  - testing/test_zz_hidden_b1.py::test_b1_operators[and]
+  - testing/test_zz_hidden_b1.py::test_b1_operators[and_all_true]
+  - testing/test_zz_hidden_b1.py::test_b1_operators[or]
+  - testing/test_zz_hidden_b1.py::test_b1_operators[or_name]
+  - testing/test_zz_hidden_b1.py::test_b1_operators[notimplemented_or]
+  - testing/test_zz_hidden_b1.py::test_b1_operators[and_or]
+  - testing/test_zz_hidden_b1.py::test_b1_operators[precedence]
+  - testing/test_zz_hidden_b1.py::test_b1_operators[not_False]
+  - testing/test_zz_hidden_b1.py::test_b1_operators[not_True]
+  - testing/test_zz_hidden_b1.py::test_b1_operators[not_None]
+  - testing/test_zz_hidden_b1.py::test_b1_operators[not_not_None]
+  - testing/test_zz_hidden_b1.py::test_b1_operators[parens]
+  - testing/test_zz_hidden_b1.py::test_b1_operators[nested_parens]
+  - testing/test_zz_hidden_b1.py::test_b1_operators[fifty_parens]
+  - testing/test_zz_hidden_b1.py::test_b1_operators[ninety_terms]
+  - testing/test_zz_hidden_b1.py::test_b1_compiled_expression_reused
+  - testing/test_zz_hidden_b1.py::test_b1_matcher_error_propagates
+  - testing/test_zz_hidden_b1.py::test_b1_selection[k_True]
+  - testing/test_zz_hidden_b1.py::test_b1_selection[k_not_False]
+  - testing/test_zz_hidden_b1.py::test_b1_selection[k_None]
+  - testing/test_zz_hidden_b1.py::test_b1_selection[k_debug]
+  - testing/test_zz_hidden_b1.py::test_b1_selection[m_None]
+  - testing/test_zz_hidden_b1.py::test_b1_selection[m_not_None]
+  - testing/test_zz_hidden_b1.py::test_b1_selection[m_False]
+  - testing/test_zz_hidden_b1.py::test_b1_selection[m_slow_not_None]

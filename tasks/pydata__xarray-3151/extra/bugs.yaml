@@ -1,0 +1,27 @@
+bugs:
+- id: B1
+  kind: original
+  title: combine_by_coords checks global monotonicity on every dimension, so a non-monotonic coordinate
+    identical on all datasets raises "Resulting object does not have monotonic global indexes"
+  tests:
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_issue_example
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_issue_example_reversed
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_numeric_bystander
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_three_datasets_shuffled
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_single_dataset[one_nonmonotonic]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_single_dataset[two_nonmonotonic]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_single_dataset[one_dim]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_two_dim_tiling_with_bystander
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_two_bystander_dims
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_decreasing_concat_dim
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_variable_groups_merged
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_single_dataset_groups_merged
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_group_merged_with_full_dataset
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_bystander_value_types[unicode]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_bystander_value_types[datetime]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_bystander_value_types[duplicates]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_bystander_value_types[nan]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_bystander_value_types[mixed_object]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_generator_input
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_options
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_open_mfdataset_by_coords

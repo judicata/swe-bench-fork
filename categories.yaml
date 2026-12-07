@@ -1,0 +1,54 @@
+version: 1
+categories:
+- id: A
+  label: Asked for
+  description: The task asks for this behavior, directly or by its own stated reasoning.
+  task_aligned: true
+- id: B
+  label: Indirectly relevant
+  description: The same bug in a place the task does not name, or the task's rule in a case it does not
+    raise.
+  task_aligned: false
+- id: C
+  label: The official fix's choice
+  description: An exact message, a new name, or a behavior that only the official fix's design implies.
+    A correct fix that chose differently would fail.
+  task_aligned: false
+- id: D
+  label: Extra beyond the task
+  description: An added feature or value the task does not ask for.
+  task_aligned: false
+- id: E
+  label: Wrong
+  description: The test expects behavior that the task or the project's documentation contradicts.
+  task_aligned: false
+- id: N
+  label: Unchanged existing test
+  description: A listed test that already passes on the original code, so it asks nothing of a fix.
+  task_aligned: false
+- id: P
+  label: Pre-existing suite
+  description: An upstream PASS_TO_PASS test with no ruling (the implicit category of the plan's step
+    4).
+  task_aligned: false
+bug_kinds:
+- id: original
+  label: Bug in the original code
+  expect:
+    base: fail
+- id: regression
+  label: Bug a plausible fix could introduce
+  expect:
+    base: pass
+    gold: pass
+    known_bad: fail
+bug_scopes:
+- id: issue
+  label: Described by the issue
+  from:
+  - ISSUE
+- id: adjacent
+  label: Related bug the issue does not describe
+  from:
+  - ADJACENT
+  - UNCLEAR

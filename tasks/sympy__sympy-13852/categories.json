@@ -1,0 +1,26 @@
+{
+  "test_polylog_values__A": {
+    "category": "A",
+    "split_from": "test_polylog_values"
+  },
+  "test_polylog_values__D": {
+    "category": "D",
+    "split_from": "test_polylog_values"
+  },
+  "test_zeta_eval": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_dirichlet_eta_eval": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_stieltjes": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_stieltjes_evalf": {
+    "category": "P",
+    "split_from": null
+  }
+}

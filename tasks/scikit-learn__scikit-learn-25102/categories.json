@@ -1,0 +1,250 @@
+{
+  "sklearn/feature_selection/tests/test_base.py::test_output_dataframe__C": {
+    "category": "C",
+    "split_from": "sklearn/feature_selection/tests/test_base.py::test_output_dataframe"
+  },
+  "sklearn/feature_selection/tests/test_base.py::test_output_dataframe__D": {
+    "category": "D",
+    "split_from": "sklearn/feature_selection/tests/test_base.py::test_output_dataframe"
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_dataframe_output_dtypes": {
+    "category": "C",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_base.py::test_transform_dense": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_base.py::test_transform_sparse": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_base.py::test_inverse_transform_dense": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_base.py::test_inverse_transform_sparse": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_base.py::test_get_support": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_f_oneway_vs_scipy_stats": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_f_oneway_ints": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_f_classif": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_r_regression[True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_r_regression[False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_f_regression": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_f_regression_input_dtype": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_f_regression_center": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_r_regression_force_finite[X0-y0-expected_corr_coef0-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_r_regression_force_finite[X1-y1-expected_corr_coef1-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_r_regression_force_finite[X2-y2-expected_corr_coef2-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_r_regression_force_finite[X3-y3-expected_corr_coef3-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_f_regression_corner_case[X0-y0-expected_f_statistic0-expected_p_values0-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_f_regression_corner_case[X1-y1-expected_f_statistic1-expected_p_values1-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_f_regression_corner_case[X2-y2-expected_f_statistic2-expected_p_values2-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_f_regression_corner_case[X3-y3-expected_f_statistic3-expected_p_values3-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_f_regression_corner_case[X4-y4-expected_f_statistic4-expected_p_values4-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_f_regression_corner_case[X5-y5-expected_f_statistic5-expected_p_values5-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_f_regression_corner_case[X6-y6-expected_f_statistic6-expected_p_values6-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_f_regression_corner_case[X7-y7-expected_f_statistic7-expected_p_values7-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_f_classif_multi_class": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_percentile_classif": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_percentile_classif_sparse": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_kbest_classif": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_kbest_all": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_kbest_zero[float32]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_kbest_zero[float64]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_heuristics_classif": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_percentile_regression": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_percentile_regression_full": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_kbest_regression": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_heuristics_regression": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_boundary_case_ch2": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_fdr_regression[1-0.001]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_fdr_regression[1-0.01]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_fdr_regression[1-0.1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_fdr_regression[5-0.001]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_fdr_regression[5-0.01]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_fdr_regression[5-0.1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_fdr_regression[10-0.001]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_fdr_regression[10-0.01]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_fdr_regression[10-0.1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_select_fwe_regression": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_selectkbest_tiebreaking": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_selectpercentile_tiebreaking": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_tied_pvalues": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_scorefunc_multilabel": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_tied_scores": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_nans": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_invalid_k": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_f_classif_constant_feature": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_no_feature_selected": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_mutual_info_classif": {
+    "category": "P",
+    "split_from": null
+  },
+  "sklearn/feature_selection/tests/test_feature_select.py::test_mutual_info_regression": {
+    "category": "P",
+    "split_from": null
+  }
+}

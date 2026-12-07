@@ -1,0 +1,590 @@
+{
+  "testing/test_collection.py::test_does_not_eagerly_collect_packages": {
+    "category": "A",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_does_not_put_src_on_path": {
+    "category": "A",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollector::test_collect_versus_item": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_importorskip": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollector::test_check_equality": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollector::test_getparent": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollector::test_getcustomfile_roundtrip": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollector::test_can_skip_class_with_test_attr": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test_ignored_certain_directories": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs[activate]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs[activate.csh]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs[activate.fish]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs[Activate]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs[Activate.bat]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs[Activate.ps1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs_norecursedirs_precedence[activate]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs_norecursedirs_precedence[activate.csh]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs_norecursedirs_precedence[activate.fish]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs_norecursedirs_precedence[Activate]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs_norecursedirs_precedence[Activate.bat]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs_norecursedirs_precedence[Activate.ps1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test__in_venv[activate]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test__in_venv[activate.csh]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test__in_venv[activate.fish]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test__in_venv[Activate]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test__in_venv[Activate.bat]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test__in_venv[Activate.ps1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test_custom_norecursedirs": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectFS::test_testpaths_ini": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectPluginHookRelay::test_pytest_collect_file": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCollectPluginHookRelay::test_pytest_collect_directory": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestPrunetraceback::test_custom_repr_failure": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCustomConftests::test_ignore_collect_path": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCustomConftests::test_ignore_collect_not_called_on_argument": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCustomConftests::test_collectignore_exclude_on_option": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCustomConftests::test_collectignoreglob_exclude_on_option": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCustomConftests::test_pytest_fs_collect_hooks_are_seen": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestCustomConftests::test_pytest_collect_file_from_sister_dir": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestSession::test_parsearg": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestSession::test_collect_topdir": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestSession::test_collect_protocol_single_function": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestSession::test_collect_protocol_method": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestSession::test_collect_custom_nodes_multi_id": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestSession::test_collect_subdir_event_ordering": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestSession::test_collect_two_commandline_args": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestSession::test_serialization_byid": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestSession::test_find_byid_without_instance_parents": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::Test_getinitialnodes::test_global_file": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::Test_getinitialnodes::test_pkgfile": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::Test_genitems::test_check_collect_hashes": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::Test_genitems::test_example_items1": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::Test_genitems::test_class_and_functions_discovery_using_glob": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_matchnodes_two_collections_same_file": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestNodekeywords::test_no_under": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::TestNodekeywords::test_issue345": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_exit_on_collection_error": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_exit_on_collection_with_maxfail_smaller_than_n_errors": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_exit_on_collection_with_maxfail_bigger_than_n_errors": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_continue_on_collection_errors": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_continue_on_collection_errors_maxfail": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_fixture_scope_sibling_conftests": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_collect_init_tests": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_collect_invalid_signature_message": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_collect_handles_raising_on_dunder_class": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_collect_with_chdir_during_import": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_collect_pyargs_with_testpaths": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_collect_symlink_file_arg": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_collect_symlink_out_of_tree": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_collectignore_via_conftest": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_collect_pkg_init_and_file_in_args": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_collect_pkg_init_only": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_collect_sub_with_symlinks[True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_collect_sub_with_symlinks[False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_collection.py::test_collector_respects_tbstyle": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestEvaluator::test_no_marker": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestEvaluator::test_marked_no_args": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestEvaluator::test_marked_one_arg": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestEvaluator::test_marked_one_arg_with_reason": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestEvaluator::test_marked_one_arg_twice": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestEvaluator::test_marked_one_arg_twice2": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestEvaluator::test_marked_skip_with_not_string": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestEvaluator::test_skipif_class": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_simple[True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_simple[False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_xpassed": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_using_platform": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_xpassed_strict": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_run_anyway": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_evalfalse_but_fails": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_not_report_default": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_not_run_xfail_reporting": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_not_run_no_setup_run": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_xpass": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_imperative": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_imperative_in_setup_function": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_dynamic_xfail_no_run": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_dynamic_xfail_set_during_funcarg_setup": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_raises[TypeError-TypeError-*1": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_raises[(AttributeError,": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_raises[TypeError-IndexError-*1": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_strict_sanity": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_strict_xfail[True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_strict_xfail[False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_strict_xfail_condition[True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_strict_xfail_condition[False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_condition_keyword[True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_xfail_condition_keyword[False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_strict_xfail_default_from_file[true]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFail::test_strict_xfail_default_from_file[false]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFailwithSetupTeardown::test_failing_setup_issue9": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestXFailwithSetupTeardown::test_failing_teardown_issue9": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestSkip::test_skip_class": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestSkip::test_skips_on_false_string": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestSkip::test_arg_as_reason": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestSkip::test_skip_no_reason": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestSkip::test_skip_with_reason": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestSkip::test_only_skips_marked_test": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestSkip::test_strict_and_skip": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestSkipif::test_skipif_conditional": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestSkipif::test_skipif_reporting[\"hasattr(sys,": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestSkipif::test_skipif_reporting[True,": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestSkipif::test_skipif_using_platform": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestSkipif::test_skipif_reporting_multiple[skipif-SKIP-skipped]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestSkipif::test_skipif_reporting_multiple[xfail-XPASS-xpassed]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_skip_not_report_default": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_skipif_class": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_skipped_reasons_functional": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_skipped_folding": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_reportchars": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_reportchars_error": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_reportchars_all": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_reportchars_all_error": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_errors_in_xfail_skip_expressions": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_xfail_skipif_with_globals": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_direct_gives_error": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_default_markers": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_xfail_test_setup_exception": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_imperativeskip_on_xfail_test": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestBooleanCondition::test_skipif": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestBooleanCondition::test_skipif_noreason": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::TestBooleanCondition::test_xfail": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_xfail_item": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_module_level_skip_error": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_module_level_skip_with_allow_module_level": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_invalid_skip_keyword_parameter": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_mark_xfail_item": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_skipping.py::test_summary_list_after_errors": {
+    "category": "P",
+    "split_from": null
+  }
+}

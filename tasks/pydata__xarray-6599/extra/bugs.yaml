@@ -1,0 +1,46 @@
+bugs:
+- id: B1a
+  kind: original
+  title: polyval treats timedelta64 coordinates like datetime64 and crashes subtracting the 1970 epoch
+    (part the official fix fixes)
+  tests:
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_issue_timedelta_coord
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_issue_result_keeps_coords
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_nanoseconds
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_seconds_with_offset
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_negative_quadratic
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_days_unit
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_large_values
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_zero_dim
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_empty
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_constant_polynomial
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_sparse_degrees
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_2d_coord_broadcast
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_shared_dim_with_coeffs
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_complex_coeffs
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_dataset_coeffs
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_dataset_coord_mixed_kinds
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_dataset_coord_and_coeffs
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_dataset_timedelta_and_datetime
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_non_index_coord
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_python_timedelta_objects
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_timedelta_values_datetime_index
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_polyfit_roundtrip
+  - xarray/tests/test_zz_hidden_b1a.py::test_b1a_dask_lazy
+- id: B1b
+  kind: original
+  title: polyval of timedelta64 coordinates turns NaT into -9.22e18 instead of NaN and evaluates a dask
+    timedelta64[s] array in seconds, not nanoseconds
+  tests:
+  - xarray/tests/test_zz_hidden_b1b.py::test_b1b_nat
+  - xarray/tests/test_zz_hidden_b1b.py::test_b1b_all_nat
+  - xarray/tests/test_zz_hidden_b1b.py::test_b1b_dataset_nat
+  - xarray/tests/test_zz_hidden_b1b.py::test_b1b_dataset_nat_and_datetime
+  - xarray/tests/test_zz_hidden_b1b.py::test_b1b_dask_nat
+  - xarray/tests/test_zz_hidden_b1b.py::test_b1b_dask_seconds_unit
+- id: B2
+  kind: original
+  title: polyval updates its result in place, so coeffs sharing a dimension with coord but labelled in
+    another order raise MergeError instead of aligning by label
+  tests:
+  - xarray/tests/test_zz_hidden_b2.py::test_b2_coeffs_aligned_by_label

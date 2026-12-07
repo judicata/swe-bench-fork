@@ -1,0 +1,22 @@
+bugs:
+- id: B1
+  kind: original
+  title: partitions() yields its single working dict (mutated in place) instead of a copy, so collected
+    or held partitions show the generator's latest state and mutating a yielded dict corrupts later output
+  tests:
+  - test_b1_list_k2
+  - test_b1_list_size_k2
+  - test_b1_list_all_5
+  - test_b1_list_m2_return_path
+  - test_b1_list_k4_m3
+  - test_b1_sympy_integer
+  - test_b1_distinct_ids
+  - test_b1_held_after_next
+  - test_b1_mutate_then_continue
+  - test_b1_mutate_size_mode
+  - test_b1_mutate_retained_list
+  - test_b1_uniq
+  - test_b1_zip_two_gens
+  - test_b1_rst_size_filter
+  - test_b1_size_consistent
+  - test_b1_brute_all

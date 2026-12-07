@@ -1,0 +1,479 @@
+{
+  "instance_id": "sympy__sympy-18698",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "test_factor_terms": {
+        "base": "fail"
+      },
+      "test_Poly_mixed_operations": {
+        "base": "pass"
+      },
+      "test_Poly_from_dict": {
+        "base": "pass"
+      },
+      "test_Poly_from_list": {
+        "base": "pass"
+      },
+      "test_Poly_from_poly": {
+        "base": "pass"
+      },
+      "test_Poly_from_expr": {
+        "base": "pass"
+      },
+      "test_Poly__new__": {
+        "base": "pass"
+      },
+      "test_Poly__args": {
+        "base": "pass"
+      },
+      "test_Poly__gens": {
+        "base": "pass"
+      },
+      "test_Poly_zero": {
+        "base": "pass"
+      },
+      "test_Poly_one": {
+        "base": "pass"
+      },
+      "test_Poly__unify": {
+        "base": "pass"
+      },
+      "test_Poly_free_symbols": {
+        "base": "pass"
+      },
+      "test_PurePoly_free_symbols": {
+        "base": "pass"
+      },
+      "test_Poly__eq__": {
+        "base": "pass"
+      },
+      "test_PurePoly__eq__": {
+        "base": "pass"
+      },
+      "test_PurePoly_Poly": {
+        "base": "pass"
+      },
+      "test_Poly_get_domain": {
+        "base": "pass"
+      },
+      "test_Poly_set_domain": {
+        "base": "pass"
+      },
+      "test_Poly_get_modulus": {
+        "base": "pass"
+      },
+      "test_Poly_set_modulus": {
+        "base": "pass"
+      },
+      "test_Poly_add_ground": {
+        "base": "pass"
+      },
+      "test_Poly_sub_ground": {
+        "base": "pass"
+      },
+      "test_Poly_mul_ground": {
+        "base": "pass"
+      },
+      "test_Poly_quo_ground": {
+        "base": "pass"
+      },
+      "test_Poly_exquo_ground": {
+        "base": "pass"
+      },
+      "test_Poly_abs": {
+        "base": "pass"
+      },
+      "test_Poly_neg": {
+        "base": "pass"
+      },
+      "test_Poly_add": {
+        "base": "pass"
+      },
+      "test_Poly_sub": {
+        "base": "pass"
+      },
+      "test_Poly_mul": {
+        "base": "pass"
+      },
+      "test_issue_13079": {
+        "base": "pass"
+      },
+      "test_Poly_sqr": {
+        "base": "pass"
+      },
+      "test_Poly_pow": {
+        "base": "pass"
+      },
+      "test_Poly_divmod": {
+        "base": "pass"
+      },
+      "test_Poly_eq_ne": {
+        "base": "pass"
+      },
+      "test_Poly_nonzero": {
+        "base": "pass"
+      },
+      "test_Poly_properties": {
+        "base": "pass"
+      },
+      "test_Poly_is_irreducible": {
+        "base": "pass"
+      },
+      "test_Poly_subs": {
+        "base": "pass"
+      },
+      "test_Poly_replace": {
+        "base": "pass"
+      },
+      "test_Poly_reorder": {
+        "base": "pass"
+      },
+      "test_Poly_ltrim": {
+        "base": "pass"
+      },
+      "test_Poly_has_only_gens": {
+        "base": "pass"
+      },
+      "test_Poly_to_ring": {
+        "base": "pass"
+      },
+      "test_Poly_to_field": {
+        "base": "pass"
+      },
+      "test_Poly_to_exact": {
+        "base": "pass"
+      },
+      "test_Poly_retract": {
+        "base": "pass"
+      },
+      "test_Poly_slice": {
+        "base": "pass"
+      },
+      "test_Poly_coeffs": {
+        "base": "pass"
+      },
+      "test_Poly_monoms": {
+        "base": "pass"
+      },
+      "test_Poly_terms": {
+        "base": "pass"
+      },
+      "test_Poly_all_coeffs": {
+        "base": "pass"
+      },
+      "test_Poly_all_monoms": {
+        "base": "pass"
+      },
+      "test_Poly_all_terms": {
+        "base": "pass"
+      },
+      "test_Poly_termwise": {
+        "base": "pass"
+      },
+      "test_Poly_length": {
+        "base": "pass"
+      },
+      "test_Poly_as_dict": {
+        "base": "pass"
+      },
+      "test_Poly_as_expr": {
+        "base": "pass"
+      },
+      "test_Poly_lift": {
+        "base": "pass"
+      },
+      "test_Poly_deflate": {
+        "base": "pass"
+      },
+      "test_Poly_inject": {
+        "base": "pass"
+      },
+      "test_Poly_eject": {
+        "base": "pass"
+      },
+      "test_Poly_exclude": {
+        "base": "pass"
+      },
+      "test_Poly__gen_to_level": {
+        "base": "pass"
+      },
+      "test_Poly_degree": {
+        "base": "pass"
+      },
+      "test_Poly_degree_list": {
+        "base": "pass"
+      },
+      "test_Poly_total_degree": {
+        "base": "pass"
+      },
+      "test_Poly_homogenize": {
+        "base": "pass"
+      },
+      "test_Poly_homogeneous_order": {
+        "base": "pass"
+      },
+      "test_Poly_LC": {
+        "base": "pass"
+      },
+      "test_Poly_TC": {
+        "base": "pass"
+      },
+      "test_Poly_EC": {
+        "base": "pass"
+      },
+      "test_Poly_coeff": {
+        "base": "pass"
+      },
+      "test_Poly_nth": {
+        "base": "pass"
+      },
+      "test_Poly_LM": {
+        "base": "pass"
+      },
+      "test_Poly_LM_custom_order": {
+        "base": "pass"
+      },
+      "test_Poly_EM": {
+        "base": "pass"
+      },
+      "test_Poly_LT": {
+        "base": "pass"
+      },
+      "test_Poly_ET": {
+        "base": "pass"
+      },
+      "test_Poly_max_norm": {
+        "base": "pass"
+      },
+      "test_Poly_l1_norm": {
+        "base": "pass"
+      },
+      "test_Poly_clear_denoms": {
+        "base": "pass"
+      },
+      "test_Poly_rat_clear_denoms": {
+        "base": "pass"
+      },
+      "test_Poly_integrate": {
+        "base": "pass"
+      },
+      "test_Poly_diff": {
+        "base": "pass"
+      },
+      "test_issue_9585": {
+        "base": "pass"
+      },
+      "test_Poly_eval": {
+        "base": "pass"
+      },
+      "test_Poly___call__": {
+        "base": "pass"
+      },
+      "test_parallel_poly_from_expr": {
+        "base": "pass"
+      },
+      "test_pdiv": {
+        "base": "pass"
+      },
+      "test_div": {
+        "base": "pass"
+      },
+      "test_issue_7864": {
+        "base": "pass"
+      },
+      "test_gcdex": {
+        "base": "pass"
+      },
+      "test_revert": {
+        "base": "pass"
+      },
+      "test_subresultants": {
+        "base": "pass"
+      },
+      "test_resultant": {
+        "base": "pass"
+      },
+      "test_discriminant": {
+        "base": "pass"
+      },
+      "test_dispersion": {
+        "base": "pass"
+      },
+      "test_gcd_list": {
+        "base": "pass"
+      },
+      "test_lcm_list": {
+        "base": "pass"
+      },
+      "test_gcd": {
+        "base": "pass"
+      },
+      "test_gcd_numbers_vs_polys": {
+        "base": "pass"
+      },
+      "test_terms_gcd": {
+        "base": "pass"
+      },
+      "test_trunc": {
+        "base": "pass"
+      },
+      "test_monic": {
+        "base": "pass"
+      },
+      "test_content": {
+        "base": "pass"
+      },
+      "test_primitive": {
+        "base": "pass"
+      },
+      "test_compose": {
+        "base": "pass"
+      },
+      "test_shift": {
+        "base": "pass"
+      },
+      "test_transform": {
+        "base": "pass"
+      },
+      "test_sturm": {
+        "base": "pass"
+      },
+      "test_gff": {
+        "base": "pass"
+      },
+      "test_norm": {
+        "base": "pass"
+      },
+      "test_sqf_norm": {
+        "base": "pass"
+      },
+      "test_sqf": {
+        "base": "pass"
+      },
+      "test_factor": {
+        "base": "pass"
+      },
+      "test_factor_large": {
+        "base": "pass"
+      },
+      "test_factor_noeval": {
+        "base": "pass"
+      },
+      "test_intervals": {
+        "base": "pass"
+      },
+      "test_refine_root": {
+        "base": "pass"
+      },
+      "test_count_roots": {
+        "base": "pass"
+      },
+      "test_Poly_root": {
+        "base": "pass"
+      },
+      "test_real_roots": {
+        "base": "pass"
+      },
+      "test_all_roots": {
+        "base": "pass"
+      },
+      "test_nroots": {
+        "base": "pass"
+      },
+      "test_ground_roots": {
+        "base": "pass"
+      },
+      "test_nth_power_roots_poly": {
+        "base": "pass"
+      },
+      "test_torational_factor_list": {
+        "base": "pass"
+      },
+      "test_cancel": {
+        "base": "pass"
+      },
+      "test_reduced": {
+        "base": "pass"
+      },
+      "test_groebner": {
+        "base": "pass"
+      },
+      "test_fglm": {
+        "base": "pass"
+      },
+      "test_is_zero_dimensional": {
+        "base": "pass"
+      },
+      "test_GroebnerBasis": {
+        "base": "pass"
+      },
+      "test_poly": {
+        "base": "pass"
+      },
+      "test_keep_coeff": {
+        "base": "pass"
+      },
+      "test_poly_matching_consistency": {
+        "base": "pass"
+      },
+      "test_noncommutative": {
+        "base": "pass"
+      },
+      "test_to_rational_coeffs": {
+        "base": "pass"
+      },
+      "test_as_list": {
+        "base": "pass"
+      },
+      "test_issue_11198": {
+        "base": "pass"
+      },
+      "test_Poly_precision": {
+        "base": "pass"
+      },
+      "test_issue_12400": {
+        "base": "pass"
+      },
+      "test_issue_14364": {
+        "base": "pass"
+      },
+      "test_issue_15669": {
+        "base": "pass"
+      },
+      "test_issue_17988": {
+        "base": "pass"
+      },
+      "test_issue_18205": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "B2": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B3": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "B4": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "R1": {
+      "status": "validated",
+      "proven": true
+    },
+    "R2": {
+      "status": "validated",
+      "proven": true
+    }
+  }
+}

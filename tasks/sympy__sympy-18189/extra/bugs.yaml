@@ -1,0 +1,60 @@
+bugs:
+- id: B2
+  kind: original
+  title: diophantine(eq, syms=...) applies the inverse permutation, so any reorder that is not its own
+    inverse (3- and 4-cycles) puts values at the wrong positions
+  tests:
+  - test_b2_cycle_yzx
+  - test_b2_cycle_zxy
+  - test_b2_canonical_yzx
+  - test_b2_four_var_cycle
+  - test_b2_four_var_order4
+  - test_b2_factored_product
+  - test_b2_eq_input
+  - test_b2_param_s
+  - test_b2_numbered_symbols
+  - test_b2_sum_of_squares
+  - test_b2_factored_three_cycle
+  - test_b2_ternary_quadratic
+- id: B3
+  kind: original
+  title: diophantine of a rational equation drops permute and param when it solves the numerator
+  tests:
+  - test_b3_permute_denominator
+  - test_b3_permute_denom_syms
+  - test_b3_param_denominator
+  - test_b3_permute_then_filter
+  - test_b3_filter_syms
+- id: B4
+  kind: original
+  title: diophantine of a rational equation returns tuples without entries for denominator-only variables
+    (short tuples; IndexError with syms)
+  tests:
+  - test_b4_denominator_only_var
+  - test_b4_denom_var_syms
+  - test_b4_four_vars
+- id: B6
+  kind: original
+  title: cornacchia(1, b, 1) misses (1, 0), so x**2 + 2*y**2 = 9 loses the solutions (+-3, 0)
+  tests:
+  - test_b6_permute_syms_xy
+  - test_b6_permute_syms_yx
+- id: B1
+  kind: original
+  title: diophantine(eq, syms=..., permute=True) ignores permute whenever syms is not in the default order
+    (the reorder branch recurses without permute)
+  tests:
+  - test_b1_issue_syms_nm
+  - test_b1_integer_symbols
+  - test_b1_syms_list
+  - test_b1_eq_input
+  - test_b1_extra_symbol
+  - test_b1_three_var_squares
+  - test_b1_three_var_fourth
+  - test_b1_four_var_squares
+- id: B5
+  kind: original
+  title: diophantine(x**2 + y**2 + 3*x - 5, permute=True) adds sign permutations of x that are not solutions
+    (the permute heuristic ANDs the linear coefficients)
+  tests:
+  - test_b5_one_linear_term

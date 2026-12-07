@@ -1,0 +1,64 @@
+bugs:
+- id: B1a
+  kind: original
+  title: A required mutually exclusive group satisfied by a keyword option is reported as missing
+  tests:
+  - test_b1a_append_member (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_empty_string_value (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_group_with_required_option (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_int_member_by_dest (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_last_of_three_members (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_list_member_without_type (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_member_with_short_and_long_option (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_missing_args_message_with_args (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_missing_args_message_without_args (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_option_member_of_group_with_positional (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_other_member_by_dest (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_parser_not_changed_by_a_call (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_plain_member_of_flag_group (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_positional_args_and_group_keyword (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_two_groups_both_by_keyword (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_two_groups_one_by_args_one_by_keyword (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_two_groups_second_unsatisfied (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_unknown_option_still_rejected (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_value_passed_as_is (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_value_starting_with_dash (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_value_with_equals_and_space (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_zero_value (user_commands.test_zz_hidden_b1a.HiddenB1aTests)
+- id: B1b
+  kind: original
+  title: A required mutually exclusive group whose member is a positional, or which belongs to a sub-command,
+    is not satisfied by a keyword option
+  tests:
+  - test_b1b_group_in_nested_subcommand (user_commands.test_zz_hidden_b1b.HiddenB1bTests)
+  - test_b1b_group_in_subcommand (user_commands.test_zz_hidden_b1b.HiddenB1bTests)
+  - test_b1b_positional_member (user_commands.test_zz_hidden_b1b.HiddenB1bTests)
+- id: B2
+  kind: original
+  title: A required option (or required group member) given by option name instead of dest is not passed
+    to the parser
+  tests:
+  - test_b2_group_member_by_option_name (user_commands.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_required_option_by_option_name (user_commands.test_zz_hidden_b2.HiddenB2Tests)
+- id: B3
+  kind: original
+  title: A required no-value option (store_true, count, store_const) given by keyword is passed as '--opt=value'
+    and rejected
+  tests:
+  - test_b3_count_group_member (user_commands.test_zz_hidden_b3.HiddenB3Tests)
+  - test_b3_required_store_true_option (user_commands.test_zz_hidden_b3.HiddenB3Tests)
+  - test_b3_store_const_group_members_sharing_dest (user_commands.test_zz_hidden_b3.HiddenB3Tests)
+  - test_b3_store_true_group_member (user_commands.test_zz_hidden_b3.HiddenB3Tests)
+- id: B4
+  kind: original
+  title: A required multi-value option given a list by keyword is passed as one string such as '[1, 2]'
+    and rejected
+  tests:
+  - test_b4_int_list_group_member (user_commands.test_zz_hidden_b4.HiddenB4Tests)
+  - test_b4_required_int_list_option (user_commands.test_zz_hidden_b4.HiddenB4Tests)
+- id: B5
+  kind: original
+  title: A required top-level option given by keyword with a sub-command in args is parsed by the sub-command
+  tests:
+  - test_b5_top_level_group_member_with_subcommand (user_commands.test_zz_hidden_b5.HiddenB5Tests)
+  - test_b5_top_level_required_option_with_subcommand (user_commands.test_zz_hidden_b5.HiddenB5Tests)

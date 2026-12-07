@@ -1,0 +1,17 @@
+bugs:
+- id: B1
+  kind: original
+  title: A middleware raising MiddlewareNotUsed leaves the handler adapted to its mode, breaking the rest
+    of the chain
+  tests:
+  - test_b1_asgi_handler (middleware_exceptions.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_async_middleware_after_async_unused_sync_request (middleware_exceptions.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_async_only_middleware_after_sync_unused (middleware_exceptions.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_debug_logs_and_responds (middleware_exceptions.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_mixin_middleware_after_sync_unused (middleware_exceptions.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_only_async_unused_sync_request (middleware_exceptions.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_only_sync_unused_async_request (middleware_exceptions.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_sync_and_async_middleware_after_sync_unused (middleware_exceptions.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_sync_middleware_after_async_unused (middleware_exceptions.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_sync_middleware_after_sync_unused (middleware_exceptions.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_view_error_gives_500_after_sync_unused (middleware_exceptions.test_zz_hidden_b1.HiddenB1Tests)

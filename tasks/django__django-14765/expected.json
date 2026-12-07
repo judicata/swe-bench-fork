@@ -1,0 +1,210 @@
+{
+  "instance_id": "django__django-14765",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "test_real_apps_non_set (migrations.test_state.StateTests)": {
+        "base": "fail"
+      },
+      "test_abstract_model_children_inherit_indexes (migrations.test_state.ModelStateTests)": {
+        "base": "pass"
+      },
+      "test_bound_field_sanity_check (migrations.test_state.ModelStateTests)": {
+        "base": "pass"
+      },
+      "Tests making a ProjectState from an Apps with a swappable model": {
+        "base": "pass"
+      },
+      "A swappable model inheriting from a hierarchy:": {
+        "base": "pass"
+      },
+      "Tests making a ProjectState from unused models with custom managers": {
+        "base": "pass"
+      },
+      "test_custom_model_base (migrations.test_state.ModelStateTests)": {
+        "base": "pass"
+      },
+      "test_explicit_index_name (migrations.test_state.ModelStateTests)": {
+        "base": "pass"
+      },
+      "Rendering a model state doesn't alter its internal fields.": {
+        "base": "pass"
+      },
+      "test_fields_ordering_equality (migrations.test_state.ModelStateTests)": {
+        "base": "pass"
+      },
+      "test_from_model_constraints (migrations.test_state.ModelStateTests)": {
+        "base": "pass"
+      },
+      "test_order_with_respect_to_private_field (migrations.test_state.ModelStateTests)": {
+        "base": "pass"
+      },
+      "test_repr (migrations.test_state.ModelStateTests)": {
+        "base": "pass"
+      },
+      "test_sanity_check_through (migrations.test_state.ModelStateTests)": {
+        "base": "pass"
+      },
+      "test_sanity_check_to (migrations.test_state.ModelStateTests)": {
+        "base": "pass"
+      },
+      "test_sanity_index_name (migrations.test_state.ModelStateTests)": {
+        "base": "pass"
+      },
+      "#24573 - Adding relations to existing models should reload the": {
+        "base": "pass"
+      },
+      "StateApps.bulk_update() should update apps.ready to False and reset": {
+        "base": "pass"
+      },
+      "#24483 - ProjectState.from_apps should not destructively consume": {
+        "base": "pass"
+      },
+      "Tests making a ProjectState from an Apps": {
+        "base": "pass"
+      },
+      "test_custom_base_manager (migrations.test_state.StateTests)": {
+        "base": "pass"
+      },
+      "test_custom_default_manager (migrations.test_state.StateTests)": {
+        "base": "pass"
+      },
+      "When the default manager of the model is a custom manager,": {
+        "base": "pass"
+      },
+      "When a manager is added with a name of 'objects' but it does not": {
+        "base": "pass"
+      },
+      "test_dangling_references_throw_error (migrations.test_state.StateTests)": {
+        "base": "pass"
+      },
+      "== and != are implemented correctly.": {
+        "base": "pass"
+      },
+      "Makes sure ProjectState doesn't include OrderWrt fields when": {
+        "base": "pass"
+      },
+      "#24147 - Managers refer to the correct version of a": {
+        "base": "pass"
+      },
+      "When a manager is added with `use_in_migrations = True` and a parent": {
+        "base": "pass"
+      },
+      "Including real apps can resolve dangling FK errors.": {
+        "base": "pass"
+      },
+      "test_reference_mixed_case_app_label (migrations.test_state.StateTests)": {
+        "base": "pass"
+      },
+      "test_reload_model_relationship_consistency (migrations.test_state.StateTests)": {
+        "base": "pass"
+      },
+      "The model is reloaded even on changes that are not involved in": {
+        "base": "pass"
+      },
+      "#24225 - Relations between models are updated while": {
+        "base": "pass"
+      },
+      "Tests rendering a ProjectState into an Apps.": {
+        "base": "pass"
+      },
+      "test_render_model_inheritance (migrations.test_state.StateTests)": {
+        "base": "pass"
+      },
+      "test_render_model_with_multiple_inheritance (migrations.test_state.StateTests)": {
+        "base": "pass"
+      },
+      "The ProjectState render method correctly renders models": {
+        "base": "pass"
+      },
+      "The ProjectState render method doesn't raise an": {
+        "base": "pass"
+      },
+      "#24513 - Modifying an object pointing to itself would cause it to be": {
+        "base": "pass"
+      },
+      "test_abstract_base (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_base (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_base_to_base_fk (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_base_to_subclass_fk (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_circle (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_direct_fk (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_direct_hidden_fk (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_direct_m2m (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_direct_m2m_self (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_fk_through_proxy (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_generic_fk (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_intermediate_m2m (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_intermediate_m2m_base (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_intermediate_m2m_extern_fk (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_intermediate_m2m_self (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_multiple_bases (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_multiple_mixed_bases (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_multiple_nested_bases (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_nested_abstract_base (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_nested_base (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_nested_fk (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_nested_proxy_base (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_proxy_base (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_two_sided (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      },
+      "test_unrelated (migrations.test_state.RelatedModelsTests)": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "testing/test_mark_expression.py::test_valid_idents[True]": {
+    "category": "A",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[False]": {
+    "category": "A",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[None]": {
+    "category": "B",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_empty_is_false": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_basic[true-True0]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_basic[true-True1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_basic[false-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_basic[not": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_basic[true": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_basic[false": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_basic[(not": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_syntax_oddeties[": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_syntax_oddeties[(": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_syntax_oddeties[not": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_syntax_errors[(-2-expected": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_syntax_errors[": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_syntax_errors[)-1-expected": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_syntax_errors[)": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_syntax_errors[not-4-expected": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_syntax_errors[not": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_syntax_errors[(not)-5-expected": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_syntax_errors[and-1-expected": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_syntax_errors[ident": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[.]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[...]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[:::]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[a:::c]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[a+-b]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[\\u05d0\\u05d1\\u05d2\\u05d3]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[aa\\u05d0\\u05d1\\u05d2\\u05d3cc]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[a[bcd]]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[1234]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[1234abcd]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[1234and]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[notandor]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[not_and_or]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[not[and]or]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[1234+5678]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[123.232]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[if]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[else]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_valid_idents[while]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[/]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[\\\\]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[^]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[*]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[=]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[&]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[%]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[$]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[#]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[@]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[!]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[~]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[{]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[}]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[\"]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[']": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[|]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[;]": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_mark_expression.py::test_invalid_idents[\\u2190]": {
+    "category": "P",
+    "split_from": null
+  }
+}

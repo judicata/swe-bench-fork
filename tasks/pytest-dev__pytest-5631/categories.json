@@ -1,0 +1,66 @@
+{
+  "testing/python/integration.py::TestMockDecoration::test_mock_sentinel_check_against_numpy_like": {
+    "category": "A",
+    "split_from": null
+  },
+  "testing/python/integration.py::test_wrapped_getfslineno": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/python/integration.py::TestMockDecoration::test_wrapped_getfuncargnames": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/python/integration.py::TestMockDecoration::test_getfuncargnames_patching": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/python/integration.py::test_pytestconfig_is_session_scoped": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/python/integration.py::TestOEJSKITSpecials::test_funcarg_non_pycollectobj": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/python/integration.py::TestOEJSKITSpecials::test_autouse_fixture": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/python/integration.py::TestMockDecoration::test_unittest_mock": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/python/integration.py::TestMockDecoration::test_unittest_mock_and_fixture": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/python/integration.py::TestReRunTests::test_rerun": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/python/integration.py::TestNoselikeTestAttribute::test_module_with_global_test": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/python/integration.py::TestNoselikeTestAttribute::test_class_and_method": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/python/integration.py::TestNoselikeTestAttribute::test_unittest_class": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/python/integration.py::TestNoselikeTestAttribute::test_class_with_nasty_getattr": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/python/integration.py::TestParameterize::test_idfn_marker": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/python/integration.py::TestParameterize::test_idfn_fixture": {
+    "category": "P",
+    "split_from": null
+  }
+}

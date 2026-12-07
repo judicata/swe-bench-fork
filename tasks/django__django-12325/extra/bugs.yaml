@@ -1,0 +1,36 @@
+bugs:
+- id: B1
+  kind: original
+  title: The last-declared OneToOneField to a parent becomes the parent link even when an earlier one
+    has parent_link=True
+  tests:
+  - test_b1_marked_link_between_unmarked_o2os (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_marked_link_from_abstract_mixin (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_marked_link_then_unmarked_o2o (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_marked_link_then_unmarked_primary_key_o2o (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_marked_primary_key_link_then_unmarked_o2o (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_migration_state_renders (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_multiple_inheritance (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_second_level_child (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_string_references (invalid_models_tests.test_zz_hidden_b1.HiddenB1Tests)
+- id: B2
+  kind: original
+  title: A child's own parent_link=True field is ignored when it inherits from an abstract model that
+    subclasses a concrete one
+  tests:
+  - test_b2_child_parent_link_beats_abstract_base_o2o (invalid_models_tests.test_zz_hidden_b2.HiddenB2Tests)
+- id: R1
+  kind: regression
+  title: Only parent_link=True O2Os are collected as parent links, so an unmarked O2O the original used
+    as the link is replaced by an extra auto <parent>_ptr
+  tests:
+  - test_r1_migration_state_without_parent_link_renders (invalid_models_tests.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_unmarked_primary_key_o2o_passes_checks (invalid_models_tests.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_unmarked_primary_key_o2o_stays_parent_link (invalid_models_tests.test_zz_hidden_r1.HiddenR1Tests)
+  - test_r1_unmarked_ptr_named_o2o_stays_parent_link (invalid_models_tests.test_zz_hidden_r1.HiddenR1Tests)
+- id: R2
+  kind: regression
+  title: A model whose parent link is an unmarked O2O is accepted silently instead of raising 'Add parent_link=True
+    to ...'
+  tests:
+  - test_r2_unmarked_ptr_named_o2o_from_abstract_base (invalid_models_tests.test_zz_hidden_r2.HiddenR2Tests)

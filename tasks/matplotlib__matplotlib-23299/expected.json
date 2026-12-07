@@ -1,0 +1,606 @@
+{
+  "instance_id": "matplotlib__matplotlib-23299",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "lib/matplotlib/tests/test_rcparams.py::test_no_backend_reset_rccontext": {
+        "base": "fail"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_rcparams": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_RcParams_class": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_Bug_2543": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_legend_colors[same": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_legend_colors[inherited": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_legend_colors[different": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_mfc_rcparams": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_mec_rcparams": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_axes_titlecolor_rcparams": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_Issue_1713": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_animation_frame_formats": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-t-True]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-y-True]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-yes-True]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-on-True]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-true-True]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-1-True0]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-1-True1]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-True-True]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-f-False]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-n-False]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-no-False]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-off-False]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-false-False]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-0-False0]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-0-False1]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-False-False]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_strlist--target16]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_strlist-a,b-target17]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_strlist-aardvark-target18]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_strlist-aardvark,": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_strlist-arg21-target21]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_strlist-arg22-target22]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_strlist-arg23-target23]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_strlist-arg24-target24]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_intlist-1,": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_intlist-arg26-target26]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_intlist-arg27-target27]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_intlist-arg28-target28]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_intlist-arg29-target29]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_floatlist-1.5,": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_floatlist-arg31-target31]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_floatlist-arg32-target32]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_floatlist-arg33-target33]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_floatlist-arg34-target34]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_cycler-cycler(\"color\",": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_cycler-arg36-target36]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_cycler-(cycler(\"color\",": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_cycler-cycler(c='rgb',": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_cycler-cycler('c',": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_cycler-arg40-target40]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_cycler-arg41-target41]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hatch---|---|]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hatch-\\\\oO-\\\\oO]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hatch-/+*/.x-/+*/.x]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hatch--]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_colorlist-r,g,b-target46]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_colorlist-arg47-target47]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_colorlist-r,": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_colorlist-arg49-target49]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_colorlist-arg50-target50]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_colorlist-arg51-target51]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-None-none]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-none-none]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-AABBCC-#AABBCC]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-AABBCC00-#AABBCC00]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-tab:blue-tab:blue]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-C12-C12]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-(0,": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-arg59-target59]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-arg61-target61]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_color_or_linecolor-linecolor-linecolor]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_color_or_linecolor-markerfacecolor-markerfacecolor]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_color_or_linecolor-mfc-markerfacecolor]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_color_or_linecolor-markeredgecolor-markeredgecolor]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_color_or_linecolor-mec-markeredgecolor]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hist_bins-auto-auto]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hist_bins-fd-fd]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hist_bins-10-10]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hist_bins-1,": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hist_bins-arg71-target71]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hist_bins-arg72-target72]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_markevery-None-None]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_markevery-1-1]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_markevery-0.1-0.1]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_markevery-arg76-target76]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_markevery-arg77-target77]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_markevery-arg78-target78]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_markevery-arg79-target79]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_markevery-arg80-target80]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle----]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-solid-solid]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle------]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-dashed-dashed]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle--.--.]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-dashdot-dashdot]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-:-:]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-dotted-dotted]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle--]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-None-none]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-none-none]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-DoTtEd-dotted]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-1,": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-arg95-target95]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-arg96-target96]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-arg97-target97]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-arg98-target98]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_bool-aardvark-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_bool-2-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_bool--1-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_bool-arg3-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_strlist-arg4-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_strlist-1-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_strlist-arg6-MatplotlibDeprecationWarning]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_strlist-arg7-MatplotlibDeprecationWarning]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_intlist-aardvark-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_intlist-arg9-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_intlist-arg10-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_floatlist-aardvark-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_floatlist-arg12-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_floatlist-arg13-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_floatlist-arg14-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_floatlist-None-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-4-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-cycler(\"bleh,": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-Cycler(\"linewidth\",": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-cycler('c',": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-1": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-os.system(\"echo": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-import": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-def": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-cycler(\"waka\",": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-cycler(c=[1,": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-cycler(lw=['a',": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-arg31-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-arg32-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_hatch---_-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_hatch-8-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_hatch-X-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_colorlist-fish-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_color-tab:veryblue-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_color-(0,": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_color_or_linecolor-line-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_color_or_linecolor-marker-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_hist_bins-aardvark-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg45-TypeError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg46-TypeError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg47-TypeError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg48-TypeError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg49-TypeError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg50-TypeError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg51-TypeError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg52-TypeError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg53-TypeError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-abc-TypeError0]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg55-TypeError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg56-TypeError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg57-TypeError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg58-TypeError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-abc-TypeError1]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-a-TypeError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg61-TypeError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-aardvark-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-dotted-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-\\xff\\xfed\\x00o\\x00t\\x00t\\x00e\\x00d\\x00-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-arg65-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-1.23-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-arg67-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-arg68-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-arg69-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-arg70-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validate_fontweight[bold-bold]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validate_fontweight[BOLD-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validate_fontweight[100-100_0]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validate_fontweight[100-100_1]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validate_fontweight[weight4-100]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validate_fontweight[20.6-20]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validate_fontweight[20.6-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validate_fontweight[weight7-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validate_fontstretch[expanded-expanded]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validate_fontstretch[EXPANDED-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validate_fontstretch[100-100_0]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validate_fontstretch[100-100_1]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validate_fontstretch[stretch4-100]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validate_fontstretch[20.6-20]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validate_fontstretch[20.6-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_validate_fontstretch[stretch7-ValueError]": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_keymaps": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_rcparams_reset_after_fail": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_backend_fallback_headless": {
+        "base": "pass"
+      },
+      "lib/matplotlib/tests/test_rcparams.py::test_deprecation": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "B2": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "R1": {
+      "status": "validated",
+      "proven": true
+    },
+    "R2": {
+      "status": "validated",
+      "proven": true
+    }
+  }
+}

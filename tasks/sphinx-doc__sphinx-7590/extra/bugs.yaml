@@ -1,0 +1,45 @@
+bugs:
+- id: B1
+  kind: original
+  title: User-defined literals (a ud-suffix after a number, character or string literal) are not parsed
+  tests:
+  - tests/test_zz_hidden_b1.py::test_b1_issue_literals
+  - tests/test_zz_hidden_b1.py::test_b1_issue_declaration
+  - tests/test_zz_hidden_b1.py::test_b1_integer_udls
+  - tests/test_zz_hidden_b1.py::test_b1_float_udls
+  - tests/test_zz_hidden_b1.py::test_b1_character_udls
+  - tests/test_zz_hidden_b1.py::test_b1_string_udls
+  - tests/test_zz_hidden_b1.py::test_b1_standard_library_suffixes
+  - tests/test_zz_hidden_b1.py::test_b1_suffix_starting_with_builtin_suffix_letters
+  - tests/test_zz_hidden_b1.py::test_b1_builtin_suffix_letters_belong_to_the_ud_suffix
+  - tests/test_zz_hidden_b1.py::test_b1_udls_in_expressions
+  - tests/test_zz_hidden_b1.py::test_b1_udls_in_declarations[default_arg]
+  - tests/test_zz_hidden_b1.py::test_b1_udls_in_declarations[string_default_arg]
+  - tests/test_zz_hidden_b1.py::test_b1_udls_in_declarations[enumerator]
+  - tests/test_zz_hidden_b1.py::test_b1_udls_in_declarations[array_bound]
+  - tests/test_zz_hidden_b1.py::test_b1_udls_in_declarations[template_default]
+  - tests/test_zz_hidden_b1.py::test_b1_udls_in_declarations[braced_list_init]
+  - tests/test_zz_hidden_b1.py::test_b1_udls_in_declarations[direct_braced_init]
+  - tests/test_zz_hidden_b1.py::test_b1_udls_in_declarations[bitfield_width]
+  - tests/test_zz_hidden_b1.py::test_b1_udls_in_declarations[noexcept]
+  - tests/test_zz_hidden_b1.py::test_b1_udls_in_declarations[decltype_member]
+  - tests/test_zz_hidden_b1.py::test_b1_udls_in_declarations[decltype_alias]
+  - tests/test_zz_hidden_b1.py::test_b1_udls_in_declarations[template_arg]
+  - tests/test_zz_hidden_b1.py::test_b1_udls_in_declarations[identifier_next_to_udl]
+  - tests/test_zz_hidden_b1.py::test_b1_udls_in_declarations[string_init]
+  - tests/test_zz_hidden_b1.py::test_b1_udls_in_declarations[two_udls_init]
+  - tests/test_zz_hidden_b1.py::test_b1_ids_distinguish_udls[suffix]
+  - tests/test_zz_hidden_b1.py::test_b1_ids_distinguish_udls[value]
+  - tests/test_zz_hidden_b1.py::test_b1_ids_distinguish_udls[int_vs_plain]
+  - tests/test_zz_hidden_b1.py::test_b1_ids_distinguish_udls[char_vs_plain]
+  - tests/test_zz_hidden_b1.py::test_b1_ids_distinguish_udls[float_vs_plain]
+  - tests/test_zz_hidden_b1.py::test_b1_ids_distinguish_udls[float_vs_plain_2]
+  - tests/test_zz_hidden_b1.py::test_b1_ids_distinguish_udls[string_vs_plain]
+  - tests/test_zz_hidden_b1.py::test_b1_ids_distinguish_udls[string_suffix]
+  - tests/test_zz_hidden_b1.py::test_b1_ids_distinguish_udls[int_vs_float]
+  - tests/test_zz_hidden_b1.py::test_b1_ids_distinguish_udls[builtin_u_vs_udl_u]
+  - tests/test_zz_hidden_b1.py::test_b1_ids_distinguish_udls[udl_u_x_vs_builtin_u]
+  - tests/test_zz_hidden_b1.py::test_b1_member_id_ignores_udl_initializer
+  - tests/test_zz_hidden_b1.py::test_b1_build_without_warnings[issue_directive]
+  - tests/test_zz_hidden_b1.py::test_b1_build_without_warnings[specializations]
+  - tests/test_zz_hidden_b1.py::test_b1_build_without_warnings[expr_role]

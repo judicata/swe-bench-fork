@@ -1,0 +1,18 @@
+{
+  "testing/test_pastebin.py::TestPaste::test_create_new_paste": {
+    "category": "A",
+    "split_from": null
+  },
+  "testing/test_pastebin.py::TestPasteCapture::test_failed": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_pastebin.py::TestPasteCapture::test_all": {
+    "category": "P",
+    "split_from": null
+  },
+  "testing/test_pastebin.py::TestPasteCapture::test_non_ascii_paste_text": {
+    "category": "P",
+    "split_from": null
+  }
+}

@@ -1,0 +1,36 @@
+bugs:
+- id: B2
+  kind: original
+  title: An unrelated module registered as 'mock' (without DEFAULT) makes mock.patch argument detection
+    raise AttributeError
+  tests:
+  - testing/python/test_zz_hidden_b2.py::test_b2_plain_patch_argument
+  - testing/python/test_zz_hidden_b2.py::test_b2_named_patch_argument
+  - testing/python/test_zz_hidden_b2.py::test_b2_collection_with_unrelated_mock_module
+- id: B1
+  kind: original
+  title: mock.patch argument detection compares new with DEFAULT by equality (a new whose __eq__ raises
+    or returns an array crashes collection; mock.ANY swallows an argument)
+  tests:
+  - testing/python/test_zz_hidden_b1.py::test_b1_array_new
+  - testing/python/test_zz_hidden_b1.py::test_b1_eq_raises_value_error
+  - testing/python/test_zz_hidden_b1.py::test_b1_eq_raises_type_error
+  - testing/python/test_zz_hidden_b1.py::test_b1_patch_object_array_new
+  - testing/python/test_zz_hidden_b1.py::test_b1_array_new_with_pypi_mock_module
+  - testing/python/test_zz_hidden_b1.py::test_b1_unicode_argnames
+  - testing/python/test_zz_hidden_b1.py::test_b1_method_with_cls
+  - testing/python/test_zz_hidden_b1.py::test_b1_method_is_method
+  - testing/python/test_zz_hidden_b1.py::test_b1_no_arguments
+  - testing/python/test_zz_hidden_b1.py::test_b1_stacked_mixed
+  - testing/python/test_zz_hidden_b1.py::test_b1_many_stacked
+  - testing/python/test_zz_hidden_b1.py::test_b1_any_is_not_default
+  - testing/python/test_zz_hidden_b1.py::test_b1_always_equal_new
+  - testing/python/test_zz_hidden_b1.py::test_b1_truthy_non_bool_eq
+  - testing/python/test_zz_hidden_b1.py::test_b1_run_issue_example
+  - testing/python/test_zz_hidden_b1.py::test_b1_run_array_new_with_fixture
+  - testing/python/test_zz_hidden_b1.py::test_b1_run_class_method
+  - testing/python/test_zz_hidden_b1.py::test_b1_run_eq_raises
+  - testing/python/test_zz_hidden_b1.py::test_b1_run_any_with_fixture
+  - testing/python/test_zz_hidden_b1.py::test_b1_run_stacked_mixed
+  - testing/python/test_zz_hidden_b1.py::test_b1_run_patched_fixture_function
+  - testing/python/test_zz_hidden_b1.py::test_b1_run_parametrized

@@ -1,0 +1,153 @@
+{
+  "instance_id": "sympy__sympy-13480",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "test_coth__A": {
+        "base": "error"
+      },
+      "test_coth__B": {
+        "base": "error"
+      },
+      "test_coth__N": {
+        "base": "pass"
+      },
+      "test_sinh": {
+        "base": "pass"
+      },
+      "test_sinh_series": {
+        "base": "pass"
+      },
+      "test_cosh": {
+        "base": "pass"
+      },
+      "test_cosh_series": {
+        "base": "pass"
+      },
+      "test_tanh": {
+        "base": "pass"
+      },
+      "test_tanh_series": {
+        "base": "pass"
+      },
+      "test_coth_series": {
+        "base": "pass"
+      },
+      "test_csch": {
+        "base": "pass"
+      },
+      "test_csch_series": {
+        "base": "pass"
+      },
+      "test_sech": {
+        "base": "pass"
+      },
+      "test_sech_series": {
+        "base": "pass"
+      },
+      "test_asinh": {
+        "base": "pass"
+      },
+      "test_asinh_rewrite": {
+        "base": "pass"
+      },
+      "test_asinh_series": {
+        "base": "pass"
+      },
+      "test_acosh": {
+        "base": "pass"
+      },
+      "test_acosh_rewrite": {
+        "base": "pass"
+      },
+      "test_acosh_series": {
+        "base": "pass"
+      },
+      "test_asech": {
+        "base": "pass"
+      },
+      "test_asech_series": {
+        "base": "pass"
+      },
+      "test_asech_rewrite": {
+        "base": "pass"
+      },
+      "test_acsch": {
+        "base": "pass"
+      },
+      "test_acsch_infinities": {
+        "base": "pass"
+      },
+      "test_acsch_rewrite": {
+        "base": "pass"
+      },
+      "test_atanh": {
+        "base": "pass"
+      },
+      "test_atanh_rewrite": {
+        "base": "pass"
+      },
+      "test_atanh_series": {
+        "base": "pass"
+      },
+      "test_acoth": {
+        "base": "pass"
+      },
+      "test_acoth_rewrite": {
+        "base": "pass"
+      },
+      "test_acoth_series": {
+        "base": "pass"
+      },
+      "test_inverses": {
+        "base": "pass"
+      },
+      "test_leading_term": {
+        "base": "pass"
+      },
+      "test_complex": {
+        "base": "pass"
+      },
+      "test_complex_2899": {
+        "base": "pass"
+      },
+      "test_simplifications": {
+        "base": "pass"
+      },
+      "test_issue_4136": {
+        "base": "pass"
+      },
+      "test_sinh_rewrite": {
+        "base": "pass"
+      },
+      "test_cosh_rewrite": {
+        "base": "pass"
+      },
+      "test_tanh_rewrite": {
+        "base": "pass"
+      },
+      "test_coth_rewrite": {
+        "base": "pass"
+      },
+      "test_csch_rewrite": {
+        "base": "pass"
+      },
+      "test_sech_rewrite": {
+        "base": "pass"
+      },
+      "test_derivs": {
+        "base": "pass"
+      },
+      "test_sinh_expansion": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    }
+  }
+}

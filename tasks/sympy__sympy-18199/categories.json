@@ -1,0 +1,458 @@
+{
+  "test_solve_modular": {
+    "category": "D",
+    "split_from": null
+  },
+  "test_invert_real": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_invert_complex": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_domain_check": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_11536": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_17479": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_is_function_class_equation": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_garbage_input": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solve_mul": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solve_invert": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_errorinverses": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solve_polynomial": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_return_root_of": {
+    "category": "P",
+    "split_from": null
+  },
+  "test__has_rational_power": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solveset_sqrt_1": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solveset_sqrt_2": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solve_polynomial_symbolic_param": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solve_rational": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solveset_real_gen_is_pow": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_no_sol": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sol_zero_real": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_no_sol_rational_extragenous": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solve_polynomial_cv_1a": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solveset_real_rational": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solveset_real_log": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_poly_gens": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solve_abs": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_9565": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_10069": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_real_imag_splitting": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_units": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solve_only_exp_1": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_atan2": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_piecewise_solveset": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solveset_complex_polynomial": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sol_zero_complex": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solveset_complex_rational": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solveset_complex_exp": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solveset_real_exp": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solve_complex_log": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solve_complex_sqrt": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solveset_complex_tan": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solve_invalid_sol": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solveset": {
+    "category": "P",
+    "split_from": null
+  },
+  "test__solveset_multi": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_conditionset": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solveset_domain": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_improve_coverage": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_9522": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solvify": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_abs_invert_solvify": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_linear_eq_to_matrix": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_16577": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_linsolve": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_linsolve_immutable": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solve_decomposition": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_nonlinsolve_basic": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_nonlinsolve_abs": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_raise_exception_nonlinsolve": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_trig_system": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_nonlinsolve_positive_dimensional": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_nonlinsolve_polysys": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_nonlinsolve_using_substitution": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_nonlinsolve_complex": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_5132_1": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_5132_2": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_6752": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_2777": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_8828": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_nonlinsolve_conditionset": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_substitution_basic": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_5132_substitution": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_raises_substitution": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_9556": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_9611": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_9557": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_9778": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_10214": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_9849": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_9953": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_9913": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_10397": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_14987": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_simplification": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_10555": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_8715": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_11174": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_11534": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_10477": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_10671": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_11064": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_12478": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_12429": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solveset_arg": {
+    "category": "P",
+    "split_from": null
+  },
+  "test__is_finite_with_finite_vars": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_13550": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_13849": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_14223": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_10158": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_14300": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_14454": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_term_factors": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_transolve": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_exponential_real": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_expo_conditionset": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_exponential_symbols": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_is_exponential": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solve_exponential": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_logarithmic": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_is_logarithmic": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_solve_logarithm": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_linear_coeffs": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_is_modular": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_invert_modular": {
+    "category": "P",
+    "split_from": null
+  }
+}

@@ -1,0 +1,19 @@
+bugs:
+- id: B1
+  kind: original
+  title: PostgreSQL settings_to_cmd_args_env returns an empty dict instead of None when no environment
+    variable is needed
+  tests:
+  - test_b1_name_only_env_none (dbshell.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_user_host_port_env_none (dbshell.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_empty_settings_env_none (dbshell.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_parameters_env_none (dbshell.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_empty_password_env_none (dbshell.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_falsy_int_password_env_none (dbshell.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_empty_option_env_none (dbshell.test_zz_hidden_b1.HiddenB1Tests)
+- id: B2
+  kind: original
+  title: BaseDatabaseClient.runshell passes an empty env dict to subprocess.run, wiping the child's environment
+  tests:
+  - test_b2_empty_env_inherits_environ (backends.base.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_empty_env_real_child_sees_environ (backends.base.test_zz_hidden_b2.HiddenB2Tests)

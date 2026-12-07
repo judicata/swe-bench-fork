@@ -1,0 +1,47 @@
+{
+  "instance_id": "sympy__sympy-16766",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "test_PythonCodePrinter": {
+        "base": "fail"
+      },
+      "test_MpmathPrinter": {
+        "base": "pass"
+      },
+      "test_NumPyPrinter": {
+        "base": "pass"
+      },
+      "test_SciPyPrinter": {
+        "base": "pass"
+      },
+      "test_pycode_reserved_words": {
+        "base": "pass"
+      },
+      "test_printmethod": {
+        "base": "pass"
+      },
+      "test_codegen_ast_nodes": {
+        "base": "pass"
+      },
+      "test_issue_14283": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1a": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "B1b": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B2": {
+      "status": "validated",
+      "official_fix": "leaves"
+    }
+  }
+}

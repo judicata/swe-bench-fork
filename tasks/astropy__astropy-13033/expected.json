@@ -1,0 +1,84 @@
+{
+  "instance_id": "astropy__astropy-13033",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "astropy/timeseries/tests/test_sampled.py::test_required_columns__A": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_required_columns__C": {
+        "base": "fail"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_required_columns__N": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_empty_initialization": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_empty_initialization_invalid": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_initialize_only_time": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_initialization_with_data": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_initialize_only_data": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_initialization_with_table": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_initialization_missing_time_delta": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_initialization_invalid_time_and_time_start": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_initialization_invalid_time_delta": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_initialization_with_time_in_data": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_initialization_n_samples": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_initialization_length_mismatch": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_initialization_invalid_both_time_and_time_delta": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_fold": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_fold_invalid_options": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_read_time_missing": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_read_time_wrong": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_read": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_periodogram[BoxLeastSquares]": {
+        "base": "pass"
+      },
+      "astropy/timeseries/tests/test_sampled.py::test_periodogram[LombScargle]": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    }
+  }
+}

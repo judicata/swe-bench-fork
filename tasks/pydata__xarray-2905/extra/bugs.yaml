@@ -1,0 +1,45 @@
+bugs:
+- id: B1
+  kind: original
+  title: as_compatible_data unwraps any object with a values attribute, so such objects (and dicts, Datasets,
+    __array__/sequence types) are replaced by their values
+  tests:
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_dataarray_setitem[loc_dict]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_dataarray_setitem[loc_dict_second]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_dataarray_setitem[loc_scalar]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_dataarray_setitem[positional]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_dataarray_setitem[positional_dict]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_dataarray_loc_over_axis
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_dataarray_vectorized_setitem
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_variable_setitem[int]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_variable_setitem[slice]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_variable_setitem[list]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_variable_setitem[bool]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_variable_vectorized_setitem
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_variable_vectorized_setitem_moved_axes
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_values_attribute_kinds[HasArrayValues]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_values_attribute_kinds[RaisingValues]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_values_attribute_kinds[Nested]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_values_attribute_kinds[UniValues]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_values_attribute_kinds[NoneValues]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_values_attribute_kinds[ZeroValues]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_values_attribute_kinds[BigValues]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_dict_value
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_numeric_array_rejects_object[int]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_numeric_array_rejects_object[float]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_float_conversion
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_variable_array_protocol
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_dataarray_array_protocol
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_variable_sequence_protocol
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_variable_constructor
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_dataarray_constructor[HasValues]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_dataarray_constructor[HasArrayValues]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_dataset_variable[scalar]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_dataset_variable[tuple]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_dataset_variable[setitem]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_variable_data_setters[data]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_variable_data_setters[values]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_variable_data_setters[copy]
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_apply_ufunc_output
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_dataset_setitem_value
+  - xarray/tests/test_zz_hidden_b1.py::test_b1_dataset_as_variable_data

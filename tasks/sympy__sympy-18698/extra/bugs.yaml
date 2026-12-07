@@ -1,0 +1,85 @@
+bugs:
+- id: B1
+  kind: original
+  title: sqf_list/sqf of a factored input leave factors of equal multiplicity apart instead of multiplying
+    them together
+  tests:
+  - test_b1_issue_example
+  - test_b1_issue_explicit_gen
+  - test_b1_issue_polys_flag
+  - test_b1_issue_sqf
+  - test_b1_issue_second_example
+  - test_b1_two_groups
+  - test_b1_three_factors
+  - test_b1_many_factors
+  - test_b1_pow_of_mul
+  - test_b1_docs_example_together
+  - test_b1_monomial_factor
+  - test_b1_multiplicity_one
+  - test_b1_multiplicity_one_sqf
+  - test_b1_nonlinear_bases
+  - test_b1_integer_coefficient
+  - test_b1_negative_coefficient
+  - test_b1_rational_content
+  - test_b1_content_inside_power
+  - test_b1_sign_to_coefficient
+  - test_b1_negative_leading
+  - test_b1_sqf_with_coefficient
+  - test_b1_float_coefficients
+  - test_b1_gaussian_coefficients
+  - test_b1_algebraic_coefficients
+  - test_b1_mixed_algebraic
+  - test_b1_extension_option
+  - test_b1_extension_true
+  - test_b1_function_gen
+  - test_b1_function_gen_monomial
+  - test_b1_exp_factor_alone
+  - test_b1_exp_factor_sqf
+  - test_b1_positive_symbol
+  - test_b1_frac_num_and_denom
+  - test_b1_frac_denominator_only
+  - test_b1_sqf_rational_function
+  - test_b1_modulus
+  - test_b1_gen_x_over_zz_y
+  - test_b1_gen_x_mult_one
+  - test_b1_float_coefficient_over_zz_y
+- id: B2
+  kind: original
+  title: sqf_list/sqf never make the factors of different product terms coprime, so overlapping factors
+    keep wrong multiplicities
+  tests:
+  - test_b2_overlap_mult_one
+  - test_b2_overlap_needs_merge_too
+  - test_b2_three_way_overlap
+  - test_b2_overlap_power
+  - test_b2_overlap_power_other
+  - test_b2_overlap_larger_base
+  - test_b2_same_factor_up_to_sign
+  - test_b2_overlap_sqf
+  - test_b2_equal_only_modulo_p
+  - test_b2_multivariate_overlap
+  - test_b2_float_overlap
+- id: B3
+  kind: original
+  title: sqf_list of positive bases raised to the same non-integer power raises PolificationFailed (a
+    constant 1 is left as a factor)
+  tests:
+  - test_b3_positive_rational_exp
+- id: B4
+  kind: original
+  title: factor_list(..., extension=True) crashes sorting factors from different algebraic fields (UnificationFailed)
+  tests:
+  - test_b4_two_algebraic_fields
+- id: R1
+  kind: regression
+  title: Merged ZZ[y] factor ties with a Float-exponent ZZ factor in _sorted_factors and the rep comparison
+    raises TypeError
+  tests:
+  - test_r1_float_exponent
+- id: R2
+  kind: regression
+  title: A new gcd between factors over ZZ[y] and RR[y] raises PolynomialDivisionFailed (inexact RR[y]
+    gcd)
+  tests:
+  - test_r2_factor_list_rr_y
+  - test_r2_sqf_list_rr_y

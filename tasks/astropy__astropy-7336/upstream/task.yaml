@@ -1,0 +1,16 @@
+repo: astropy/astropy
+base_commit: 732d89c2940156bdc0e200bb36dc38b5e424bcba
+environment_setup_commit: 848c8fa21332abd66b44efe3cb48b72377fb32cc
+version: '1.3'
+created_at: '2018-03-28T15:31:32Z'
+difficulty: <15 min fix
+image: swebench/sweb.eval.x86_64.astropy_1776_astropy-7336:latest
+log_parser: parse_log_astropy
+eval_type: pass_and_fail
+instance_id: astropy__astropy-7336
+image_digest: sha256:7cc2c89f47d69a8dae0b20eb543336b8f25917ca8d54c77c3e625543238cfcc6
+image_pinned: swebench/sweb.eval.x86_64.astropy_1776_astropy-7336@sha256:7cc2c89f47d69a8dae0b20eb543336b8f25917ca8d54c77c3e625543238cfcc6
+platform: linux/amd64
+datasets:
+- swebv-fork
+split: test

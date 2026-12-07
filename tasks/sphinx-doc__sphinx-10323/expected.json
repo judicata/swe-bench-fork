@@ -1,0 +1,142 @@
+{
+  "instance_id": "sphinx-doc__sphinx-10323",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "tests/test_directive_code.py::test_LiteralIncludeReader_dedent_and_append_and_prepend": {
+        "base": "fail"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_lineno_start": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_pyobject1": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_pyobject2": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_pyobject3": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_pyobject_and_lines": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_lines1": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_lines2": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_lines_and_lineno_match1": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_lines_and_lineno_match2": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_lines_and_lineno_match3": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_start_at": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_start_after": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_start_after_and_lines": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_start_at_and_lines": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_missing_start_and_end": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_end_before": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_prepend": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_dedent": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_tabwidth": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_tabwidth_dedent": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_LiteralIncludeReader_diff": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_code_block": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_force_option": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_code_block_caption_html": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_code_block_caption_latex": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_code_block_namedlink_latex": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_code_block_emphasize_latex": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_literal_include": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_literal_include_block_start_with_comment_or_brank": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_literal_include_linenos": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_literalinclude_file_whole_of_emptyline": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_literalinclude_caption_html": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_literalinclude_caption_latex": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_literalinclude_namedlink_latex": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_literalinclude_classes": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_literalinclude_pydecorators": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_code_block_highlighted": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_linenothreshold": {
+        "base": "pass"
+      },
+      "tests/test_directive_code.py::test_code_block_dedent": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B2": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    }
+  }
+}

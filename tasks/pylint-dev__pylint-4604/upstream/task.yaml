@@ -1,0 +1,16 @@
+repo: pylint-dev/pylint
+base_commit: 1e55ae64624d28c5fe8b63ad7979880ee2e6ef3f
+environment_setup_commit: c04f92ef68e5ea779a60bfddb91dc677c5470fd0
+version: '2.9'
+created_at: '2021-06-22T10:44:14Z'
+difficulty: 15 min - 1 hour
+image: swebench/sweb.eval.x86_64.pylint-dev_1776_pylint-4604:latest
+log_parser: parse_log_pylint
+eval_type: pass_and_fail
+instance_id: pylint-dev__pylint-4604
+image_digest: sha256:df6eb48f445388d0e228108c635625a0cc9f0cf5ed87303e89f75ab6fc3c2b39
+image_pinned: swebench/sweb.eval.x86_64.pylint-dev_1776_pylint-4604@sha256:df6eb48f445388d0e228108c635625a0cc9f0cf5ed87303e89f75ab6fc3c2b39
+platform: linux/amd64
+datasets:
+- swebv-fork
+split: test

@@ -1,0 +1,61 @@
+bugs:
+- id: B2
+  kind: original
+  title: A class derived from a mocked generic (class Foo(missing_mod.Class[T])) is not subscriptable
+  tests:
+  - tests/test_zz_hidden_b2.py::test_b2_subscript_subclass_of_mocked_generic
+  - tests/test_zz_hidden_b2.py::test_b2_derive_from_parametrized_subclass
+  - tests/test_zz_hidden_b2.py::test_b2_autodoc_build_with_parametrized_subclass
+- id: B1
+  kind: original
+  title: Subscripting an autodoc mock with a non-string key (TypeVar, type, tuple, int, ...) raises TypeError
+  tests:
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[typevar]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[int_type]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[typevar_tuple]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[mixed_tuple]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[typing_list]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[nested_typing]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[optional]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[union]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[typing_callable]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[ellipsis]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[mock_key]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[nested_mock_key]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[none]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[zero]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[negative]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[huge_int]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[nan]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[float]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[bool]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[empty_tuple]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[one_tuple]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[slice]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[bytes]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[empty_bytes]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[unicode_typevar]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[class]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[function]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[module]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[unhashable]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[annotated]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[any]
+  - tests/test_zz_hidden_b1.py::test_b1_subscript_key[str_type]
+  - tests/test_zz_hidden_b1.py::test_b1_callable_style_subscript[ellipsis_first]
+  - tests/test_zz_hidden_b1.py::test_b1_callable_style_subscript[list_inside]
+  - tests/test_zz_hidden_b1.py::test_b1_issue_example
+  - tests/test_zz_hidden_b1.py::test_b1_generic_pattern
+  - tests/test_zz_hidden_b1.py::test_b1_multi_param_base
+  - tests/test_zz_hidden_b1.py::test_b1_subclass_behaves_like_mocked_subclass
+  - tests/test_zz_hidden_b1.py::test_b1_chained_subscripts
+  - tests/test_zz_hidden_b1.py::test_b1_attribute_and_call_after_subscript
+  - tests/test_zz_hidden_b1.py::test_b1_container_behaviour_after_subscript
+  - tests/test_zz_hidden_b1.py::test_b1_bare_mock_object
+  - tests/test_zz_hidden_b1.py::test_b1_mock_context[module]
+  - tests/test_zz_hidden_b1.py::test_b1_mock_context[nested_module]
+  - tests/test_zz_hidden_b1.py::test_b1_autodoc_build[issue]
+  - tests/test_zz_hidden_b1.py::test_b1_autodoc_build[generic]
+  - tests/test_zz_hidden_b1.py::test_b1_autodoc_build[two_params]
+  - tests/test_zz_hidden_b1.py::test_b1_autodoc_build[annotations]
+  - tests/test_zz_hidden_b1.py::test_b1_autodoc_build[module_alias]

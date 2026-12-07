@@ -1,0 +1,774 @@
+{
+  "lib/matplotlib/tests/test_rcparams.py::test_no_backend_reset_rccontext": {
+    "category": "C",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_rcparams": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_RcParams_class": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_Bug_2543": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_legend_colors[same": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_legend_colors[inherited": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_legend_colors[different": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_mfc_rcparams": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_mec_rcparams": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_axes_titlecolor_rcparams": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_Issue_1713": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_animation_frame_formats": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-t-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-y-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-yes-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-on-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-true-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-1-True0]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-1-True1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-True-True]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-f-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-n-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-no-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-off-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-false-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-0-False0]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-0-False1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_bool-False-False]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_strlist--target16]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_strlist-a,b-target17]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_strlist-aardvark-target18]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_strlist-aardvark,": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_strlist-arg21-target21]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_strlist-arg22-target22]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_strlist-arg23-target23]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_strlist-arg24-target24]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_intlist-1,": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_intlist-arg26-target26]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_intlist-arg27-target27]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_intlist-arg28-target28]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_intlist-arg29-target29]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_floatlist-1.5,": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_floatlist-arg31-target31]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_floatlist-arg32-target32]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_floatlist-arg33-target33]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_floatlist-arg34-target34]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_cycler-cycler(\"color\",": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_cycler-arg36-target36]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_cycler-(cycler(\"color\",": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_cycler-cycler(c='rgb',": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_cycler-cycler('c',": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_cycler-arg40-target40]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_cycler-arg41-target41]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hatch---|---|]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hatch-\\\\oO-\\\\oO]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hatch-/+*/.x-/+*/.x]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hatch--]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_colorlist-r,g,b-target46]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_colorlist-arg47-target47]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_colorlist-r,": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_colorlist-arg49-target49]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_colorlist-arg50-target50]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_colorlist-arg51-target51]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-None-none]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-none-none]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-AABBCC-#AABBCC]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-AABBCC00-#AABBCC00]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-tab:blue-tab:blue]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-C12-C12]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-(0,": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-arg59-target59]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_color-arg61-target61]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_color_or_linecolor-linecolor-linecolor]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_color_or_linecolor-markerfacecolor-markerfacecolor]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_color_or_linecolor-mfc-markerfacecolor]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_color_or_linecolor-markeredgecolor-markeredgecolor]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_color_or_linecolor-mec-markeredgecolor]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hist_bins-auto-auto]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hist_bins-fd-fd]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hist_bins-10-10]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hist_bins-1,": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hist_bins-arg71-target71]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_hist_bins-arg72-target72]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_markevery-None-None]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_markevery-1-1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_markevery-0.1-0.1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_markevery-arg76-target76]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_markevery-arg77-target77]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_markevery-arg78-target78]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_markevery-arg79-target79]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[validate_markevery-arg80-target80]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle----]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-solid-solid]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle------]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-dashed-dashed]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle--.--.]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-dashdot-dashdot]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-:-:]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-dotted-dotted]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle--]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-None-none]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-none-none]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-DoTtEd-dotted]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-1,": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-arg95-target95]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-arg96-target96]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-arg97-target97]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_valid[_validate_linestyle-arg98-target98]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_bool-aardvark-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_bool-2-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_bool--1-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_bool-arg3-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_strlist-arg4-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_strlist-1-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_strlist-arg6-MatplotlibDeprecationWarning]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_strlist-arg7-MatplotlibDeprecationWarning]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_intlist-aardvark-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_intlist-arg9-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_intlist-arg10-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_floatlist-aardvark-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_floatlist-arg12-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_floatlist-arg13-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_floatlist-arg14-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_floatlist-None-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-4-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-cycler(\"bleh,": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-Cycler(\"linewidth\",": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-cycler('c',": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-1": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-os.system(\"echo": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-import": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-def": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-cycler(\"waka\",": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-cycler(c=[1,": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-cycler(lw=['a',": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-arg31-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_cycler-arg32-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_hatch---_-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_hatch-8-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_hatch-X-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_colorlist-fish-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_color-tab:veryblue-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_color-(0,": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_color_or_linecolor-line-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_color_or_linecolor-marker-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_hist_bins-aardvark-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg45-TypeError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg46-TypeError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg47-TypeError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg48-TypeError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg49-TypeError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg50-TypeError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg51-TypeError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg52-TypeError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg53-TypeError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-abc-TypeError0]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg55-TypeError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg56-TypeError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg57-TypeError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg58-TypeError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-abc-TypeError1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-a-TypeError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[validate_markevery-arg61-TypeError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-aardvark-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-dotted-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-\\xff\\xfed\\x00o\\x00t\\x00t\\x00e\\x00d\\x00-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-arg65-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-1.23-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-arg67-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-arg68-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-arg69-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validator_invalid[_validate_linestyle-arg70-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validate_fontweight[bold-bold]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validate_fontweight[BOLD-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validate_fontweight[100-100_0]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validate_fontweight[100-100_1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validate_fontweight[weight4-100]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validate_fontweight[20.6-20]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validate_fontweight[20.6-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validate_fontweight[weight7-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validate_fontstretch[expanded-expanded]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validate_fontstretch[EXPANDED-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validate_fontstretch[100-100_0]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validate_fontstretch[100-100_1]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validate_fontstretch[stretch4-100]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validate_fontstretch[20.6-20]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validate_fontstretch[20.6-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_validate_fontstretch[stretch7-ValueError]": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_keymaps": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_rcparams_reset_after_fail": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_backend_fallback_headless": {
+    "category": "P",
+    "split_from": null
+  },
+  "lib/matplotlib/tests/test_rcparams.py::test_deprecation": {
+    "category": "P",
+    "split_from": null
+  }
+}

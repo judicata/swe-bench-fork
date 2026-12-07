@@ -1,0 +1,166 @@
+{
+  "tests/test_directive_code.py::test_LiteralIncludeReader_dedent_and_append_and_prepend": {
+    "category": "A",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_lineno_start": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_pyobject1": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_pyobject2": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_pyobject3": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_pyobject_and_lines": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_lines1": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_lines2": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_lines_and_lineno_match1": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_lines_and_lineno_match2": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_lines_and_lineno_match3": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_start_at": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_start_after": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_start_after_and_lines": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_start_at_and_lines": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_missing_start_and_end": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_end_before": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_prepend": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_dedent": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_tabwidth": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_tabwidth_dedent": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_LiteralIncludeReader_diff": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_code_block": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_force_option": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_code_block_caption_html": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_code_block_caption_latex": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_code_block_namedlink_latex": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_code_block_emphasize_latex": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_literal_include": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_literal_include_block_start_with_comment_or_brank": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_literal_include_linenos": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_literalinclude_file_whole_of_emptyline": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_literalinclude_caption_html": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_literalinclude_caption_latex": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_literalinclude_namedlink_latex": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_literalinclude_classes": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_literalinclude_pydecorators": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_code_block_highlighted": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_linenothreshold": {
+    "category": "P",
+    "split_from": null
+  },
+  "tests/test_directive_code.py::test_code_block_dedent": {
+    "category": "P",
+    "split_from": null
+  }
+}

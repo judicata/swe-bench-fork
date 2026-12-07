@@ -1,0 +1,16 @@
+repo: sphinx-doc/sphinx
+base_commit: 567ff22716ac258b9edd2c1711d766b440ac0b11
+environment_setup_commit: 9a2c3c4a1559e37e95fdee88c128bb116642c897
+version: '4.1'
+created_at: '2021-05-15T11:33:05Z'
+difficulty: <15 min fix
+image: swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-9230:latest
+log_parser: parse_log_sphinx
+eval_type: pass_and_fail
+instance_id: sphinx-doc__sphinx-9230
+image_digest: sha256:2a18fa57b69c646bf0e1916f1df157a62de80ca8b55325738f9c9eeff9c38c86
+image_pinned: swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-9230@sha256:2a18fa57b69c646bf0e1916f1df157a62de80ca8b55325738f9c9eeff9c38c86
+platform: linux/amd64
+datasets:
+- swebv-fork
+split: test

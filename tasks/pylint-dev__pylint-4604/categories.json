@@ -1,0 +1,86 @@
+{
+  "tests/checkers/unittest_variables.py::TestVariablesChecker::test_bitbucket_issue_78": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesChecker::test_no_name_in_module_skipped": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesChecker::test_all_elements_without_parent": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesChecker::test_redefined_builtin_ignored": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesChecker::test_redefined_builtin_custom_modules": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesChecker::test_redefined_builtin_modname_not_ignored": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesChecker::test_redefined_builtin_in_function": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesChecker::test_unassigned_global": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesChecker::test_listcomp_in_decorator": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesChecker::test_listcomp_in_ancestors": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesChecker::test_return_type_annotation": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesChecker::test_attribute_in_type_comment": {
+    "category": "A",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesCheckerWithTearDown::test_custom_callback_string": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesCheckerWithTearDown::test_redefined_builtin_modname_not_ignored": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesCheckerWithTearDown::test_redefined_builtin_in_function": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesCheckerWithTearDown::test_import_as_underscore": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesCheckerWithTearDown::test_lambda_in_classdef": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesCheckerWithTearDown::test_nested_lambda": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesCheckerWithTearDown::test_ignored_argument_names_no_message": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestVariablesCheckerWithTearDown::test_ignored_argument_names_starred_args": {
+    "category": "N",
+    "split_from": null
+  },
+  "tests/checkers/unittest_variables.py::TestMissingSubmodule::test_package_all": {
+    "category": "N",
+    "split_from": null
+  }
+}

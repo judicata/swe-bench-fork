@@ -1,0 +1,170 @@
+{
+  "test_diophantine": {
+    "category": "A",
+    "split_from": null
+  },
+  "test_input_format": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_univariate": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_classify_diop": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_linear": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_quadratic_simple_hyperbolic_case": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_quadratic_elliptical_case": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_quadratic_parabolic_case": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_quadratic_perfect_square": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_quadratic_non_perfect_square": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_9106": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_18138": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_DN": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_bf_pell": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_length": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_transformation_to_pell": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_find_DN": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_ldescent": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_diop_ternary_quadratic_normal": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_transformation_to_normal": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_diop_ternary_quadratic": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_square_factor": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_parametrize_ternary_quadratic": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_no_square_ternary_quadratic": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_descent": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_general_pythagorean": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_diop_general_sum_of_squares_quick": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_diop_partition": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_prime_as_sum_of_two_squares": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sum_of_three_squares": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sum_of_four_squares": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_power_representation": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_assumptions": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_diopcoverage": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_holzer": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_9539": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_8943": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_diop_sum_of_even_powers": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sum_of_squares_powers": {
+    "category": "P",
+    "split_from": null
+  },
+  "test__can_do_sum_of_squares": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_diophantine_permute_sign": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_9538": {
+    "category": "P",
+    "split_from": null
+  }
+}

@@ -1,0 +1,16 @@
+repo: matplotlib/matplotlib
+base_commit: 3eadeacc06c9f2ddcdac6ae39819faa9fbee9e39
+environment_setup_commit: de98877e3dc45de8dd441d008f23d88738dc015d
+version: '3.5'
+created_at: '2022-06-18T01:34:39Z'
+difficulty: 15 min - 1 hour
+image: swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-23299:latest
+log_parser: parse_log_matplotlib
+eval_type: pass_and_fail
+instance_id: matplotlib__matplotlib-23299
+image_digest: sha256:1f27ebe052c091ba64a9ac0dcafe15ff402a1e5eddf3b41d429b284385e7028f
+image_pinned: swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-23299@sha256:1f27ebe052c091ba64a9ac0dcafe15ff402a1e5eddf3b41d429b284385e7028f
+platform: linux/amd64
+datasets:
+- swebv-fork
+split: test

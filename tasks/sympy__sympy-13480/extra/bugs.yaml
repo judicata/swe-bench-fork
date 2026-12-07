@@ -1,0 +1,14 @@
+bugs:
+- id: B1
+  kind: original
+  title: coth.eval's I*pi-peeling branch tests the undefined name cotm, so coth(z + I*pi), coth(z + I*pi/2)
+    and the issue's coth(log(tan(x))).subs(x, 2) raise NameError
+  tests:
+  - test_b1_issue_int
+  - test_b1_issue_float
+  - test_b1_log_negative
+  - test_b1_period_ipi
+  - test_b1_half_period
+  - test_b1_partial_peel
+  - test_b1_numeric_rest
+  - test_b1_string_arg

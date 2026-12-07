@@ -1,0 +1,16 @@
+repo: django/django
+base_commit: e245046bb6e8b32360aa48b8a41fb7050f0fc730
+environment_setup_commit: 419a78300f7cd27611196e1e464d50fd0385ff27
+version: '3.0'
+created_at: '2019-03-30T18:14:35Z'
+difficulty: 15 min - 1 hour
+image: swebench/sweb.eval.x86_64.django_1776_django-11149:latest
+log_parser: parse_log_django
+eval_type: pass_and_fail
+instance_id: django__django-11149
+image_digest: sha256:275c2ed9e322b52aea53ce7045403c7bf0f851a6455c5747b224f6f4040340f2
+image_pinned: swebench/sweb.eval.x86_64.django_1776_django-11149@sha256:275c2ed9e322b52aea53ce7045403c7bf0f851a6455c5747b224f6f4040340f2
+platform: linux/amd64
+datasets:
+- swebv-fork
+split: test

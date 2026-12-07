@@ -1,0 +1,16 @@
+repo: sphinx-doc/sphinx
+base_commit: ec9af606c6cfa515f946d74da9b51574f2f9b16f
+environment_setup_commit: f92fa6443fe6f457ab0c26d41eb229e825fda5e1
+version: '3.2'
+created_at: '2020-06-29T16:20:55Z'
+difficulty: <15 min fix
+image: swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-7889:latest
+log_parser: parse_log_sphinx
+eval_type: pass_and_fail
+instance_id: sphinx-doc__sphinx-7889
+image_digest: sha256:57a4cf422e77ed0fa7993c550ce5f7e36e40b455ca8842baa9974ae0b9aeeed3
+image_pinned: swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-7889@sha256:57a4cf422e77ed0fa7993c550ce5f7e36e40b455ca8842baa9974ae0b9aeeed3
+platform: linux/amd64
+datasets:
+- swebv-fork
+split: test

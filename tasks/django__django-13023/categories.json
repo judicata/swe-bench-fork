@@ -1,0 +1,54 @@
+{
+  "test_invalid_value__A (model_fields.test_decimalfield.DecimalFieldTests)": {
+    "category": "A",
+    "split_from": "test_invalid_value (model_fields.test_decimalfield.DecimalFieldTests)"
+  },
+  "test_invalid_value__B (model_fields.test_decimalfield.DecimalFieldTests)": {
+    "category": "B",
+    "split_from": "test_invalid_value (model_fields.test_decimalfield.DecimalFieldTests)"
+  },
+  "test_invalid_value__N (model_fields.test_decimalfield.DecimalFieldTests)": {
+    "category": "N",
+    "split_from": "test_invalid_value (model_fields.test_decimalfield.DecimalFieldTests)"
+  },
+  "test_lookup_really_big_value (model_fields.test_decimalfield.DecimalFieldTests)": {
+    "category": "N",
+    "split_from": null
+  },
+  "test_default (model_fields.test_decimalfield.DecimalFieldTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_filter_with_strings (model_fields.test_decimalfield.DecimalFieldTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_get_prep_value (model_fields.test_decimalfield.DecimalFieldTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_max_decimal_places_validation (model_fields.test_decimalfield.DecimalFieldTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_max_digits_validation (model_fields.test_decimalfield.DecimalFieldTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_max_whole_digits_validation (model_fields.test_decimalfield.DecimalFieldTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Trailing zeros in the fractional part aren't truncated.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_save_without_float_conversion (model_fields.test_decimalfield.DecimalFieldTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_to_python (model_fields.test_decimalfield.DecimalFieldTests)": {
+    "category": "P",
+    "split_from": null
+  }
+}

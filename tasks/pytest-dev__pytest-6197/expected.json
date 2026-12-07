@@ -1,0 +1,468 @@
+{
+  "instance_id": "pytest-dev__pytest-6197",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "testing/test_collection.py::test_does_not_eagerly_collect_packages": {
+        "base": "fail"
+      },
+      "testing/test_collection.py::test_does_not_put_src_on_path": {
+        "base": "fail"
+      },
+      "testing/test_collection.py::TestCollector::test_collect_versus_item": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_importorskip": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollector::test_check_equality": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollector::test_getparent": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollector::test_getcustomfile_roundtrip": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollector::test_can_skip_class_with_test_attr": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test_ignored_certain_directories": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs[activate]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs[activate.csh]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs[activate.fish]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs[Activate]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs[Activate.bat]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs[Activate.ps1]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs_norecursedirs_precedence[activate]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs_norecursedirs_precedence[activate.csh]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs_norecursedirs_precedence[activate.fish]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs_norecursedirs_precedence[Activate]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs_norecursedirs_precedence[Activate.bat]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test_ignored_virtualenvs_norecursedirs_precedence[Activate.ps1]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test__in_venv[activate]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test__in_venv[activate.csh]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test__in_venv[activate.fish]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test__in_venv[Activate]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test__in_venv[Activate.bat]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test__in_venv[Activate.ps1]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test_custom_norecursedirs": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectFS::test_testpaths_ini": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectPluginHookRelay::test_pytest_collect_file": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCollectPluginHookRelay::test_pytest_collect_directory": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestPrunetraceback::test_custom_repr_failure": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCustomConftests::test_ignore_collect_path": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCustomConftests::test_ignore_collect_not_called_on_argument": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCustomConftests::test_collectignore_exclude_on_option": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCustomConftests::test_collectignoreglob_exclude_on_option": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCustomConftests::test_pytest_fs_collect_hooks_are_seen": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestCustomConftests::test_pytest_collect_file_from_sister_dir": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestSession::test_parsearg": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestSession::test_collect_topdir": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestSession::test_collect_protocol_single_function": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestSession::test_collect_protocol_method": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestSession::test_collect_custom_nodes_multi_id": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestSession::test_collect_subdir_event_ordering": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestSession::test_collect_two_commandline_args": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestSession::test_serialization_byid": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestSession::test_find_byid_without_instance_parents": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::Test_getinitialnodes::test_global_file": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::Test_getinitialnodes::test_pkgfile": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::Test_genitems::test_check_collect_hashes": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::Test_genitems::test_example_items1": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::Test_genitems::test_class_and_functions_discovery_using_glob": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_matchnodes_two_collections_same_file": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestNodekeywords::test_no_under": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::TestNodekeywords::test_issue345": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_exit_on_collection_error": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_exit_on_collection_with_maxfail_smaller_than_n_errors": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_exit_on_collection_with_maxfail_bigger_than_n_errors": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_continue_on_collection_errors": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_continue_on_collection_errors_maxfail": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_fixture_scope_sibling_conftests": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_collect_init_tests": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_collect_invalid_signature_message": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_collect_handles_raising_on_dunder_class": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_collect_with_chdir_during_import": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_collect_pyargs_with_testpaths": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_collect_symlink_file_arg": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_collect_symlink_out_of_tree": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_collectignore_via_conftest": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_collect_pkg_init_and_file_in_args": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_collect_pkg_init_only": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_collect_sub_with_symlinks[True]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_collect_sub_with_symlinks[False]": {
+        "base": "pass"
+      },
+      "testing/test_collection.py::test_collector_respects_tbstyle": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestEvaluator::test_no_marker": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestEvaluator::test_marked_no_args": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestEvaluator::test_marked_one_arg": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestEvaluator::test_marked_one_arg_with_reason": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestEvaluator::test_marked_one_arg_twice": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestEvaluator::test_marked_one_arg_twice2": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestEvaluator::test_marked_skip_with_not_string": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestEvaluator::test_skipif_class": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_simple[True]": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_simple[False]": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_xpassed": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_using_platform": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_xpassed_strict": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_run_anyway": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_evalfalse_but_fails": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_not_report_default": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_not_run_xfail_reporting": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_not_run_no_setup_run": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_xpass": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_imperative": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_imperative_in_setup_function": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_dynamic_xfail_no_run": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_dynamic_xfail_set_during_funcarg_setup": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_raises[TypeError-TypeError-*1": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_raises[(AttributeError,": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_raises[TypeError-IndexError-*1": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_strict_sanity": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_strict_xfail[True]": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_strict_xfail[False]": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_strict_xfail_condition[True]": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_strict_xfail_condition[False]": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_condition_keyword[True]": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_xfail_condition_keyword[False]": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_strict_xfail_default_from_file[true]": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFail::test_strict_xfail_default_from_file[false]": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFailwithSetupTeardown::test_failing_setup_issue9": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestXFailwithSetupTeardown::test_failing_teardown_issue9": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestSkip::test_skip_class": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestSkip::test_skips_on_false_string": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestSkip::test_arg_as_reason": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestSkip::test_skip_no_reason": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestSkip::test_skip_with_reason": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestSkip::test_only_skips_marked_test": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestSkip::test_strict_and_skip": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestSkipif::test_skipif_conditional": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestSkipif::test_skipif_reporting[\"hasattr(sys,": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestSkipif::test_skipif_reporting[True,": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestSkipif::test_skipif_using_platform": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestSkipif::test_skipif_reporting_multiple[skipif-SKIP-skipped]": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestSkipif::test_skipif_reporting_multiple[xfail-XPASS-xpassed]": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_skip_not_report_default": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_skipif_class": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_skipped_reasons_functional": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_skipped_folding": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_reportchars": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_reportchars_error": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_reportchars_all": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_reportchars_all_error": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_errors_in_xfail_skip_expressions": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_xfail_skipif_with_globals": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_direct_gives_error": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_default_markers": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_xfail_test_setup_exception": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_imperativeskip_on_xfail_test": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestBooleanCondition::test_skipif": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestBooleanCondition::test_skipif_noreason": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::TestBooleanCondition::test_xfail": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_xfail_item": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_module_level_skip_error": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_module_level_skip_with_allow_module_level": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_invalid_skip_keyword_parameter": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_mark_xfail_item": {
+        "base": "pass"
+      },
+      "testing/test_skipping.py::test_summary_list_after_errors": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "B2": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "R1": {
+      "status": "validated",
+      "proven": true
+    },
+    "R2": {
+      "status": "validated",
+      "proven": true
+    }
+  }
+}

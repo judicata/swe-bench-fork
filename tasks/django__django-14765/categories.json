@@ -1,0 +1,262 @@
+{
+  "test_real_apps_non_set (migrations.test_state.StateTests)": {
+    "category": "A",
+    "split_from": null
+  },
+  "test_abstract_model_children_inherit_indexes (migrations.test_state.ModelStateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_bound_field_sanity_check (migrations.test_state.ModelStateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests making a ProjectState from an Apps with a swappable model": {
+    "category": "P",
+    "split_from": null
+  },
+  "A swappable model inheriting from a hierarchy:": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests making a ProjectState from unused models with custom managers": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_custom_model_base (migrations.test_state.ModelStateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_explicit_index_name (migrations.test_state.ModelStateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "Rendering a model state doesn't alter its internal fields.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_fields_ordering_equality (migrations.test_state.ModelStateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_from_model_constraints (migrations.test_state.ModelStateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_order_with_respect_to_private_field (migrations.test_state.ModelStateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_repr (migrations.test_state.ModelStateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sanity_check_through (migrations.test_state.ModelStateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sanity_check_to (migrations.test_state.ModelStateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sanity_index_name (migrations.test_state.ModelStateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "#24573 - Adding relations to existing models should reload the": {
+    "category": "P",
+    "split_from": null
+  },
+  "StateApps.bulk_update() should update apps.ready to False and reset": {
+    "category": "P",
+    "split_from": null
+  },
+  "#24483 - ProjectState.from_apps should not destructively consume": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests making a ProjectState from an Apps": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_custom_base_manager (migrations.test_state.StateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_custom_default_manager (migrations.test_state.StateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "When the default manager of the model is a custom manager,": {
+    "category": "P",
+    "split_from": null
+  },
+  "When a manager is added with a name of 'objects' but it does not": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_dangling_references_throw_error (migrations.test_state.StateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "== and != are implemented correctly.": {
+    "category": "P",
+    "split_from": null
+  },
+  "Makes sure ProjectState doesn't include OrderWrt fields when": {
+    "category": "P",
+    "split_from": null
+  },
+  "#24147 - Managers refer to the correct version of a": {
+    "category": "P",
+    "split_from": null
+  },
+  "When a manager is added with `use_in_migrations = True` and a parent": {
+    "category": "P",
+    "split_from": null
+  },
+  "Including real apps can resolve dangling FK errors.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_reference_mixed_case_app_label (migrations.test_state.StateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_reload_model_relationship_consistency (migrations.test_state.StateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "The model is reloaded even on changes that are not involved in": {
+    "category": "P",
+    "split_from": null
+  },
+  "#24225 - Relations between models are updated while": {
+    "category": "P",
+    "split_from": null
+  },
+  "Tests rendering a ProjectState into an Apps.": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_render_model_inheritance (migrations.test_state.StateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_render_model_with_multiple_inheritance (migrations.test_state.StateTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "The ProjectState render method correctly renders models": {
+    "category": "P",
+    "split_from": null
+  },
+  "The ProjectState render method doesn't raise an": {
+    "category": "P",
+    "split_from": null
+  },
+  "#24513 - Modifying an object pointing to itself would cause it to be": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_abstract_base (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_base (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_base_to_base_fk (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_base_to_subclass_fk (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_circle (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_direct_fk (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_direct_hidden_fk (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_direct_m2m (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_direct_m2m_self (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_fk_through_proxy (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_generic_fk (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_intermediate_m2m (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_intermediate_m2m_base (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_intermediate_m2m_extern_fk (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_intermediate_m2m_self (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_multiple_bases (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_multiple_mixed_bases (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_multiple_nested_bases (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_nested_abstract_base (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_nested_base (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_nested_fk (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_nested_proxy_base (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_proxy_base (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_two_sided (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_unrelated (migrations.test_state.RelatedModelsTests)": {
+    "category": "P",
+    "split_from": null
+  }
+}

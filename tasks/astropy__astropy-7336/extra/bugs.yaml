@@ -1,0 +1,43 @@
+bugs:
+- id: B1a
+  kind: original
+  title: quantity_input converts the return value of callables annotated -> None, so calling them raises
+    AttributeError ('NoneType' has no attribute 'to')
+  tests:
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_issue_constructor
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_constructor_stores_input
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_constructor_equivalent_unit_not_converted
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_constructor_keyword_call
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_constructor_string_unit_annotation
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_subclass_calls_decorated_super_init
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_method
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_staticmethod
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_classmethod
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_function
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_function_array_input
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_physical_type_annotation
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_decorator_kwargs
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_decorator_equivalencies
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_default_none_argument
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_none_in_targets
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_no_parameters
+  - astropy/units/tests/test_zz_hidden_b1a.py::test_b1a_var_args
+- id: B1b
+  kind: original
+  title: quantity_input converts the return value of callables annotated -> type(None) (the official fix
+    only skips the literal None annotation)
+  tests:
+  - astropy/units/tests/test_zz_hidden_b1b.py::test_b1b_function_type_none
+  - astropy/units/tests/test_zz_hidden_b1b.py::test_b1b_constructor_type_none
+- id: B2
+  kind: original
+  title: quantity_input's generated wrapper signature turns a defaulted positional parameter before *args
+    into keyword-only, so extra positional arguments raise 'multiple values for argument'
+  tests:
+  - astropy/units/tests/test_zz_hidden_b2.py::test_b2_defaulted_positional_then_varargs
+- id: B3
+  kind: original
+  title: quantity_input (through wraps) fails at decoration time on keyword-only parameters without defaults
+    (kwonlydefaults is None)
+  tests:
+  - astropy/units/tests/test_zz_hidden_b3.py::test_b3_keyword_only_parameter

@@ -1,0 +1,188 @@
+{
+  "instance_id": "sympy__sympy-16792",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "test_ccode_unused_array_arg": {
+        "base": "fail"
+      },
+      "test_Routine_argument_order": {
+        "base": "pass"
+      },
+      "test_empty_c_code": {
+        "base": "pass"
+      },
+      "test_empty_c_code_with_comment": {
+        "base": "pass"
+      },
+      "test_empty_c_header": {
+        "base": "pass"
+      },
+      "test_simple_c_code": {
+        "base": "pass"
+      },
+      "test_c_code_reserved_words": {
+        "base": "pass"
+      },
+      "test_numbersymbol_c_code": {
+        "base": "pass"
+      },
+      "test_c_code_argument_order": {
+        "base": "pass"
+      },
+      "test_simple_c_header": {
+        "base": "pass"
+      },
+      "test_simple_c_codegen": {
+        "base": "pass"
+      },
+      "test_multiple_results_c": {
+        "base": "pass"
+      },
+      "test_no_results_c": {
+        "base": "pass"
+      },
+      "test_ansi_math1_codegen": {
+        "base": "pass"
+      },
+      "test_ansi_math2_codegen": {
+        "base": "pass"
+      },
+      "test_complicated_codegen": {
+        "base": "pass"
+      },
+      "test_loops_c": {
+        "base": "pass"
+      },
+      "test_dummy_loops_c": {
+        "base": "pass"
+      },
+      "test_partial_loops_c": {
+        "base": "pass"
+      },
+      "test_output_arg_c": {
+        "base": "pass"
+      },
+      "test_output_arg_c_reserved_words": {
+        "base": "pass"
+      },
+      "test_ccode_results_named_ordered": {
+        "base": "pass"
+      },
+      "test_ccode_matrixsymbol_slice": {
+        "base": "pass"
+      },
+      "test_ccode_cse": {
+        "base": "pass"
+      },
+      "test_empty_f_code": {
+        "base": "pass"
+      },
+      "test_empty_f_code_with_header": {
+        "base": "pass"
+      },
+      "test_empty_f_header": {
+        "base": "pass"
+      },
+      "test_simple_f_code": {
+        "base": "pass"
+      },
+      "test_numbersymbol_f_code": {
+        "base": "pass"
+      },
+      "test_erf_f_code": {
+        "base": "pass"
+      },
+      "test_f_code_argument_order": {
+        "base": "pass"
+      },
+      "test_simple_f_header": {
+        "base": "pass"
+      },
+      "test_simple_f_codegen": {
+        "base": "pass"
+      },
+      "test_multiple_results_f": {
+        "base": "pass"
+      },
+      "test_no_results_f": {
+        "base": "pass"
+      },
+      "test_intrinsic_math_codegen": {
+        "base": "pass"
+      },
+      "test_intrinsic_math2_codegen": {
+        "base": "pass"
+      },
+      "test_complicated_codegen_f95": {
+        "base": "pass"
+      },
+      "test_loops": {
+        "base": "pass"
+      },
+      "test_dummy_loops_f95": {
+        "base": "pass"
+      },
+      "test_loops_InOut": {
+        "base": "pass"
+      },
+      "test_partial_loops_f": {
+        "base": "pass"
+      },
+      "test_output_arg_f": {
+        "base": "pass"
+      },
+      "test_inline_function": {
+        "base": "pass"
+      },
+      "test_f_code_call_signature_wrap": {
+        "base": "pass"
+      },
+      "test_check_case": {
+        "base": "pass"
+      },
+      "test_check_case_false_positive": {
+        "base": "pass"
+      },
+      "test_c_fortran_omit_routine_name": {
+        "base": "pass"
+      },
+      "test_fcode_matrix_output": {
+        "base": "pass"
+      },
+      "test_fcode_results_named_ordered": {
+        "base": "pass"
+      },
+      "test_fcode_matrixsymbol_slice": {
+        "base": "pass"
+      },
+      "test_fcode_matrixsymbol_slice_autoname": {
+        "base": "pass"
+      },
+      "test_global_vars": {
+        "base": "pass"
+      },
+      "test_custom_codegen": {
+        "base": "pass"
+      },
+      "test_c_with_printer": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B2": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "R1": {
+      "status": "validated",
+      "proven": true
+    },
+    "B1": {
+      "status": "validated",
+      "official_fix": "partly"
+    }
+  }
+}

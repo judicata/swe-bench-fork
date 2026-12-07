@@ -1,0 +1,514 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparison: single_agent</title><style>
+:root{--fg:#1d2330;--mut:#5b6474;--bg:#fff;--line:#dfe2e7;--acc:#3a6ea5}
+@media (prefers-color-scheme: dark){:root{--fg:#e6e8ec;--mut:#9aa3b2;--bg:#15181d;--line:#323943;--acc:#7aa7d9}}
+body{font:14px/1.45 system-ui,sans-serif;color:var(--fg);background:var(--bg);padding:24px 16px;max-width:1100px;margin:0 auto}
+table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left}.mut{color:var(--mut)}a{color:var(--acc)}.scroll{overflow-x:auto}
+details{border-bottom:1px solid var(--line);padding:6px 0}summary{cursor:pointer}.chg{color:#b5651d}
+table.det td{vertical-align:top;font-size:13px}table.det td.lbl{max-width:22em}table.det ul{margin:2px 0 0;padding-left:1.1em;font-size:12px;color:var(--mut)}
+td.ok{color:#2e7d32}td.bad{color:#c62828}td.part{color:#b5651d}@media (prefers-color-scheme: dark){td.ok{color:#7bc47f}td.bad{color:#ef8a80}td.part{color:#e0a060}}
+td.win{color:#2e7d32;font-weight:700}td.lose{color:#c62828;font-weight:700}@media (prefers-color-scheme: dark){td.win{color:#7bc47f}td.lose{color:#ef8a80}}
+.info{display:inline-flex;align-items:center;justify-content:center;width:1.15em;height:1.15em;margin-left:4px;border:1px solid var(--mut);border-radius:50%;color:var(--mut);font:600 10px/1 system-ui,sans-serif;cursor:help;vertical-align:1px}
+.info:hover,.info:focus{color:var(--acc);border-color:var(--acc);outline:none}
+#tip{position:fixed;z-index:10;max-width:min(24em,calc(100vw - 24px));padding:7px 9px;border-radius:6px;background:var(--fg);color:var(--bg);font-size:12.5px;line-height:1.4;box-shadow:0 2px 8px rgba(0,0,0,.2);pointer-events:none}
+</style></head><body><h1>Comparison: single_agent</h1>
+<p class="mut">fork 1.0.0-dev · over the same 50 instances. <a href="#details">Instance details</a> below.</p>
+<div class="scroll"><table><tr><th>Metric</th><th>single_agent<br><span class="mut">single_agent</span></th></tr>
+<tr><td>Official resolved<span class="info" tabindex="0" role="img" aria-label="The official SWE-bench score: tasks where every official hidden test passes." data-tip="The official SWE-bench score: tasks where every official hidden test passes.">i</span></td><td class="">43/50</td></tr><tr><td>Official resolved, repaired setup<span class="info" tabindex="0" role="img" aria-label="The official score with three tasks&#39; broken official test setups repaired (a test file that imports a name only the official fix adds, and test files the grading script can&#39;t reset), and Django&#39;s test output read correctly." data-tip="The official score with three tasks&#39; broken official test setups repaired (a test file that imports a name only the official fix adds, and test files the grading script can&#39;t reset), and Django&#39;s test output read correctly.">i</span></td><td class="">45/50</td></tr><tr><td>Task-aligned resolved<span class="info" tabindex="0" role="img" aria-label="Tasks where every official test that checks what the task asks for passes, and no existing test broke. Tasks with no such test are left out." data-tip="Tasks where every official test that checks what the task asks for passes, and no existing test broke. Tasks with no such test are left out.">i</span></td><td class="">43/43</td></tr><tr><td>Introduced a regression<span class="info" tabindex="0" role="img" aria-label="Tasks where the fix broke something the original code got right, as the fork&#39;s extra tests check. Lower is better." data-tip="Tasks where the fix broke something the original code got right, as the fork&#39;s extra tests check. Lower is better.">i</span></td><td class="">18/50</td></tr><tr><td>Checks for what the task asks for<span class="info" tabindex="0" role="img" aria-label="Official hidden tests passed, counting only tests that check what the task asks for." data-tip="Official hidden tests passed, counting only tests that check what the task asks for.">i</span></td><td class="">54/54</td></tr><tr><td>Checks for something else<span class="info" tabindex="0" role="img" aria-label="Official hidden tests passed, counting only tests that check something the task doesn&#39;t ask for: an exact message, a name only the official fix uses, an extra feature, or behaviour the task contradicts. A correct fix can fail these, so no run is marked best or worst here." data-tip="Official hidden tests passed, counting only tests that check something the task doesn&#39;t ask for: an exact message, a name only the official fix uses, an extra feature, or behaviour the task contradicts. A correct fix can fail these, so no run is marked best or worst here.">i</span></td><td class="">26/32</td></tr><tr><td>Issue bugs: fixed / partly / not fixed<span class="info" tabindex="0" role="img" aria-label="Bugs the issue describes, checked by the fork&#39;s extra tests. Fixed: all the bug&#39;s tests pass. Partly: some pass. Not fixed: none pass. Best and worst go by bugs fully fixed." data-tip="Bugs the issue describes, checked by the fork&#39;s extra tests. Fixed: all the bug&#39;s tests pass. Partly: some pass. Not fixed: none pass. Best and worst go by bugs fully fixed.">i</span></td><td class="">41 / 13 / 10 (of 64)</td></tr><tr><td>… backed by an official test<span class="info" tabindex="0" role="img" aria-label="The issue bugs that an official test checking what the task asks for also catches." data-tip="The issue bugs that an official test checking what the task asks for also catches.">i</span></td><td class="">34 / 11 / 0 (of 45)</td></tr><tr><td>… not backed by an official test<span class="info" tabindex="0" role="img" aria-label="The issue bugs that no official test checking what the task asks for catches: the official score can&#39;t tell whether they were fixed." data-tip="The issue bugs that no official test checking what the task asks for catches: the official score can&#39;t tell whether they were fixed.">i</span></td><td class="">7 / 2 / 10 (of 19)</td></tr><tr><td>Adjacent bugs: fixed / partly / not fixed<span class="info" tabindex="0" role="img" aria-label="Bugs next to the issue&#39;s that the issue doesn&#39;t describe, checked by the fork&#39;s extra tests; counted like the issue bugs." data-tip="Bugs next to the issue&#39;s that the issue doesn&#39;t describe, checked by the fork&#39;s extra tests; counted like the issue bugs.">i</span></td><td class="">2 / 0 / 53 (of 55)</td></tr><tr><td>Regressions introduced<span class="info" tabindex="0" role="img" aria-label="Distinct regressions the fixes introduced across all tasks: bugs the original code didn&#39;t have. Lower is better." data-tip="Distinct regressions the fixes introduced across all tasks: bugs the original code didn&#39;t have. Lower is better.">i</span></td><td class="">35</td></tr>
+</table></div>
+<p class="mut">Hover over or tap <span class="info" aria-hidden="true" style="cursor:default">i</span> for what a row counts.</p>
+
+
+<h2 id="details">Instance details</h2>
+<p class="mut">How each run handled each instance. ✓ passed / fixed / avoided, ◐ partly fixed (some of the bug's tests pass), ✗ failed / not fixed / introduced, — not scored. Failed tests are listed by name. Bugs are the extra tests of pass C: issue bugs (backed: an official test that checks the task catches the bug), adjacent bugs and regressions.</p>
+<details id="inst-astropy__astropy-13033"><summary><b>astropy__astropy-13033</b> · <span class="mut">TimeSeries: misleading exception when required column check fails.</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="The required-column ValueError names only the first required and first found column, so a mismatch at a later position reads &#34;expected &#39;time&#39; ... but found &#39;time&#39;&#34;">B1 · issue bug, not backed: The required-column ValueError names only the first require…</td><td class="ok">✓</td></tr>
+</table></div></details>
+<details id="inst-astropy__astropy-7336"><summary><b>astropy__astropy-7336</b> · <span class="mut">units.quantity_input decorator fails for constructors with type hinted return value -&gt; None</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="bad">✗</td></tr>
+<tr><td class="lbl">Official resolved, repaired setup</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="bad">340<ul><li>F2P astropy/units/tests/test_quantity_annotations.py::test_return_annotat…</li><li>P2P astropy/units/tests/test_quantity_annotations.py::test_arg_equivalenc…</li><li>P2P astropy/units/tests/test_quantity_annotations.py::test_arg_equivalenc…</li><li>P2P astropy/units/tests/test_quantity_annotations.py::test_args3[angle-an…</li><li>P2P astropy/units/tests/test_quantity_annotations.py::test_args3[solarx_u…</li><li>P2P astropy/units/tests/test_quantity_annotations.py::test_args_noconvert…</li><li>P2P astropy/units/tests/test_quantity_annotations.py::test_args_noconvert…</li><li>P2P astropy/units/tests/test_quantity_annotations.py::test_args_nonquanti…</li><li>P2P astropy/units/tests/test_quantity_annotations.py::test_args_nonquanti…</li><li>P2P astropy/units/tests/test_quantity_annotations.py::test_decorator_over…</li><li>P2P astropy/units/tests/test_quantity_annotations.py::test_kwarg_default3…</li><li>P2P astropy/units/tests/test_quantity_annotations.py::test_kwarg_default3…</li></ul></td></tr>
+<tr><td class="lbl" title="quantity_input converts the return value of callables annotated -&gt; None, so calling them raises AttributeError (&#39;NoneType&#39; has no attribute &#39;to&#39;) · quantity_input converts the return value of callables annotated -&gt; type(None) (the official fix only skips the literal None annotation)">B1 · issue bug, backed: quantity_input converts the return value of callables annot…</td><td class="part">◐ partly: 2/20 tests failed</td></tr>
+<tr><td class="lbl" title="quantity_input&#39;s generated wrapper signature turns a defaulted positional parameter before *args into keyword-only, so extra positional arguments raise &#39;multiple values for argument&#39;">B2 · adjacent bug: quantity_input&#39;s generated wrapper signature turns a defaul…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+<tr><td class="lbl" title="quantity_input (through wraps) fails at decoration time on keyword-only parameters without defaults (kwonlydefaults is None)">B3 · adjacent bug: quantity_input (through wraps) fails at decoration time on…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+</table></div></details>
+<details id="inst-django__django-11149"><summary><b>django__django-11149</b> · <span class="mut">Admin inlines for auto-created ManyToManyFields are editable if the user only has the view permissi…</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="Inline for an auto-created M2M through model grants add/change/delete to a user with only the view permission on the target">B1 · issue bug, backed: Inline for an auto-created M2M through model grants add/cha…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="Inline for a self-referential M2M&#39;s auto-created through model ignores the model&#39;s own view/change permissions">B2 · adjacent bug: Inline for a self-referential M2M&#39;s auto-created through mo…</td><td class="bad">✗ not fixed: 4/4 tests failed</td></tr>
+<tr><td class="lbl" title="M2M inline on an MTI child or proxy of the source model takes the source model as the relation&#39;s target">B3 · adjacent bug: M2M inline on an MTI child or proxy of the source model tak…</td><td class="bad">✗ not fixed: 4/4 tests failed</td></tr>
+</table></div></details>
+<details id="inst-django__django-11477"><summary><b>django__django-11477</b> · <span class="mut">translate_url() creates an incorrect URL when optional named groups are missing in the URL pattern</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="translate_url() passes an optional named group that did not match as None, giving &#34;None&#34; in the URL or no translation">B1 · issue bug, backed: translate_url() passes an optional named group that did not…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="translate_url() reverses an unnamed optional group that did not match as &#34;None&#34; (or gives up)">B2 · issue bug, not backed: translate_url() reverses an unnamed optional group that did…</td><td class="bad">✗ not fixed: 10/10 tests failed</td></tr>
+<tr><td class="lbl" title="translate_url() raises ValueError for a match with positional args plus extra kwargs">B3 · adjacent bug: translate_url() raises ValueError for a match with position…</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+</table></div></details>
+<details id="inst-django__django-11740"><summary><b>django__django-11740</b> · <span class="mut">Change uuid field to FK does not create dependency</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="A field altered into a relation gets no dependency on the migration that provides the related model">B1 · issue bug, backed: A field altered into a relation gets no dependency on the m…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="Altering a field to point at a renamed model copies the old field&#39;s target without checking it was a relation to that model">B2 · adjacent bug: Altering a field to point at a renamed model copies the old…</td><td class="bad">✗ not fixed: 5/5 tests failed</td></tr>
+<tr><td class="lbl" title="Altering a field to an FK whose to_field was renamed copies the old field&#39;s to_field without checking the old field&#39;s target">B3 · adjacent bug: Altering a field to an FK whose to_field was renamed copies…</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+<tr><td class="lbl" title="Altering a field to an M2M whose through model was renamed copies the old field&#39;s through without checking it had one">B4 · adjacent bug: Altering a field to an M2M whose through model was renamed…</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+<tr><td class="lbl" title="The new FK dependency, taken after the target was swapped back to the pre-rename model, orders the AlterField after the other app&#39;s RenameModel">R1 · regression: The new FK dependency, taken after the target was swapped b…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="Dependencies computed from the cloned field on the not-null path crash (&#39;str&#39; object has no attribute &#39;_meta&#39;)">R2 · regression: Dependencies computed from the cloned field on the not-null…</td><td class="ok">✓ avoided</td></tr>
+</table></div></details>
+<details id="inst-django__django-11749"><summary><b>django__django-11749</b> · <span class="mut">call_command fails when argument of required mutually exclusive group is passed in kwargs.</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official resolved, repaired setup</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="A required mutually exclusive group satisfied by a keyword option is reported as missing · A required mutually exclusive group whose member is a positional, or which belongs to a sub-command, is not satisfied by a keyword option">B1 · issue bug, backed: A required mutually exclusive group satisfied by a keyword…</td><td class="part">◐ partly: 1/25 tests failed</td></tr>
+<tr><td class="lbl" title="A required option (or required group member) given by option name instead of dest is not passed to the parser">B2 · adjacent bug: A required option (or required group member) given by optio…</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+<tr><td class="lbl" title="A required no-value option (store_true, count, store_const) given by keyword is passed as &#39;--opt=value&#39; and rejected">B3 · adjacent bug: A required no-value option (store_true, count, store_const)…</td><td class="bad">✗ not fixed: 4/4 tests failed</td></tr>
+<tr><td class="lbl" title="A required multi-value option given a list by keyword is passed as one string such as &#39;[1, 2]&#39; and rejected">B4 · adjacent bug: A required multi-value option given a list by keyword is pa…</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+<tr><td class="lbl" title="A required top-level option given by keyword with a sub-command in args is parsed by the sub-command">B5 · adjacent bug: A required top-level option given by keyword with a sub-com…</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+</table></div></details>
+<details id="inst-django__django-11820"><summary><b>django__django-11820</b> · <span class="mut">models.E015 is raised when Meta.ordering contains &#34;pk&#34; of a related field.</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="bad">✗</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="bad">1<ul><li>F2P test_ordering_pointing_multiple_times_to_model_fields (invalid_models…</li></ul></td></tr>
+<tr><td class="lbl" title="The ordering check doesn&#39;t know the &#39;pk&#39; alias inside a related lookup and reports &#39;parent__pk&#39; and the like as E015">B1 · issue bug, backed: The ordering check doesn&#39;t know the &#39;pk&#39; alias inside a rel…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="Ordering check crashes (no get_transform) instead of reporting E015 after a reverse relation or a GenericForeignKey">B2 · adjacent bug: Ordering check crashes (no get_transform) instead of report…</td><td class="bad">✗ not fixed: 5/5 tests failed</td></tr>
+<tr><td class="lbl" title="After a non-relational part, the ordering check looks the next part up among the model&#39;s own fields (&#39;num__id&#39; passes)">B3 · adjacent bug: After a non-relational part, the ordering check looks the n…</td><td class="bad">✗ not fixed: 4/4 tests failed</td></tr>
+<tr><td class="lbl" title="The new &#39;pk&#39; alias resolves on the previous model after a non-relational part, accepting or misreporting &#39;name__pk&#39;, &#39;pk__id&#39;, &#39;data__pk__x&#39; and the like">R1 · regression: The new &#39;pk&#39; alias resolves on the previous model after a n…</td><td class="bad">✗ introduced</td></tr>
+</table></div></details>
+<details id="inst-django__django-12325"><summary><b>django__django-12325</b> · <span class="mut">pk setup for MTI to parent get confused by multiple OneToOne references.</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="">—</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="The last-declared OneToOneField to a parent becomes the parent link even when an earlier one has parent_link=True">B1 · issue bug, not backed: The last-declared OneToOneField to a parent becomes the par…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="A child&#39;s own parent_link=True field is ignored when it inherits from an abstract model that subclasses a concrete one">B2 · adjacent bug: A child&#39;s own parent_link=True field is ignored when it inh…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+<tr><td class="lbl" title="Only parent_link=True O2Os are collected as parent links, so an unmarked O2O the original used as the link is replaced by an extra auto &lt;parent&gt;_ptr">R1 · regression: Only parent_link=True O2Os are collected as parent links, s…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="A model whose parent link is an unmarked O2O is accepted silently instead of raising &#39;Add parent_link=True to ...&#39;">R2 · regression: A model whose parent link is an unmarked O2O is accepted si…</td><td class="bad">✗ introduced</td></tr>
+</table></div></details>
+<details id="inst-django__django-12754"><summary><b>django__django-12754</b> · <span class="mut">FieldError when migrating field to new model subclass.</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="A new subclass redeclaring a field removed from its base is created before the RemoveField and clashes · A field moved to a new subclass while the base&#39;s field is renamed away: clash">B1 · issue bug, backed: A new subclass redeclaring a field removed from its base is…</td><td class="part">◐ partly: 1/25 tests failed</td></tr>
+<tr><td class="lbl" title="An AddField on a base model gets no dependency on the DeleteModel of a subclass declaring a field of that name">B2 · adjacent bug: An AddField on a base model gets no dependency on the Delet…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+<tr><td class="lbl" title="A new subclass of a renamed base is created before the RenameModel (base dependency not satisfied by RenameModel; RenameModel depends on the new subclass; original bugs B3 and B4)">B3 · adjacent bug: A new subclass of a renamed base is created before the Rena…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+<tr><td class="lbl" title="A new subclass of a renamed base is created before the RenameModel (base dependency not satisfied by RenameModel; RenameModel depends on the new subclass; original bugs B3 and B4)">B4 · adjacent bug: A new subclass of a renamed base is created before the Rena…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+</table></div></details>
+<details id="inst-django__django-13023"><summary><b>django__django-13023</b> · <span class="mut">DecimalField.to_python() raises TypeError on dict values.</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="DecimalField.to_python() lets TypeError/ValueError escape for values that aren&#39;t decimal numbers (dict, set, list, ...)">B1 · issue bug, backed: DecimalField.to_python() lets TypeError/ValueError escape f…</td><td class="ok">✓</td></tr>
+</table></div></details>
+<details id="inst-django__django-13810"><summary><b>django__django-13810</b> · <span class="mut">MiddlewareNotUsed leaves undesired side effects when loading middleware in ASGI context</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="A middleware raising MiddlewareNotUsed leaves the handler adapted to its mode, breaking the rest of the chain">B1 · issue bug, backed: A middleware raising MiddlewareNotUsed leaves the handler a…</td><td class="ok">✓</td></tr>
+</table></div></details>
+<details id="inst-django__django-13964"><summary><b>django__django-13964</b> · <span class="mut">Saving parent object after setting on child leads to data loss for parents with non-numeric primary…</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="A FK assigned an unsaved object with a CharField primary key keeps the stale &#39;&#39; after the object&#39;s key is set and saved · A FK with a to_field CharField target or to a BinaryField primary key keeps (or mis-refreshes) the stale empty value after the object&#39;s key is set">B1 · issue bug, backed: A FK assigned an unsaved object with a CharField primary ke…</td><td class="part">◐ partly: 2/16 tests failed</td></tr>
+<tr><td class="lbl" title="A to_field FK whose target value was None at assignment is refreshed with the parent&#39;s primary key instead of its to_field value">B2 · adjacent bug: A to_field FK whose target value was None at assignment is…</td><td class="bad">✗ not fixed: 4/4 tests failed</td></tr>
+<tr><td class="lbl" title="A legitimately empty to_field value is replaced by the parent&#39;s pk (KeyError &#39;parent&#39; on save)">R1 · regression: A legitimately empty to_field value is replaced by the pare…</td><td class="bad">✗ introduced</td></tr>
+</table></div></details>
+<details id="inst-django__django-14315"><summary><b>django__django-14315</b> · <span class="mut">database client runshell doesn&#39;t respect os.environ values in some cases</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="PostgreSQL settings_to_cmd_args_env returns an empty dict instead of None when no environment variable is needed">B1 · issue bug, backed: PostgreSQL settings_to_cmd_args_env returns an empty dict i…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="BaseDatabaseClient.runshell passes an empty env dict to subprocess.run, wiping the child&#39;s environment">B2 · issue bug, backed: BaseDatabaseClient.runshell passes an empty env dict to sub…</td><td class="ok">✓</td></tr>
+</table></div></details>
+<details id="inst-django__django-14534"><summary><b>django__django-14534</b> · <span class="mut">BoundWidget.id_for_label ignores id set by ChoiceWidget.options</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="BoundWidget.id_for_label rebuilds &#39;id_&lt;name&gt;_&lt;index&gt;&#39; instead of the subwidget&#39;s rendered id, and crashes on non-choice subwidgets · BoundWidget.id_for_label of a MultiWidget/SelectDateWidget subwidget is the bare widget id, which no rendered element has">B1 · issue bug, backed: BoundWidget.id_for_label rebuilds &#39;id_&lt;name&gt;_&lt;index&gt;&#39; inste…</td><td class="part">◐ partly: 6/24 tests failed</td></tr>
+</table></div></details>
+<details id="inst-django__django-14765"><summary><b>django__django-14765</b> · <span class="mut">ProjectState.__init__() can assume its real_apps argument is a set</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="ProjectState accepts a non-set real_apps (converting it, or treating a falsy one as empty) instead of asserting it is a set">B1 · issue bug, backed: ProjectState accepts a non-set real_apps (converting it, or…</td><td class="ok">✓</td></tr>
+</table></div></details>
+<details id="inst-django__django-15380"><summary><b>django__django-15380</b> · <span class="mut">Migration autodetector crashes when renaming a model and field.</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="Renaming a model and one of its fields in the same run crashes the autodetector with KeyError (new model state looked up under the old name)">B1 · issue bug, backed: Renaming a model and one of its fields in the same run cras…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="A rename of a model whose old name is reused by a new unmanaged model is folded into a single CreateModel">B2 · adjacent bug: A rename of a model whose old name is reused by a new unman…</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+</table></div></details>
+<details id="inst-django__django-15741"><summary><b>django__django-15741</b> · <span class="mut">django.utils.formats.get_format should allow lazy parameter</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="get_format does not accept a lazy format name or format string (TypeError from getattr; the time filter swallows it and returns &#39;&#39;)">B1 · issue bug, backed: get_format does not accept a lazy format name or format str…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="get_format&#39;s cache key ignores use_l10n, so with an explicit lang the settings value and the localized value share one entry">B2 · adjacent bug: get_format&#39;s cache key ignores use_l10n, so with an explici…</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+</table></div></details>
+<details id="inst-django__django-15916"><summary><b>django__django-15916</b> · <span class="mut">Allow ModelForm meta to specify formfield_callback.</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="modelform_factory passes formfield_callback=None as a class attribute, overriding the callback of the given form&#39;s Meta">B1 · issue bug, backed: modelform_factory passes formfield_callback=None as a class…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="A ModelForm&#39;s own effective Meta.formfield_callback is ignored (callback taken from the bases&#39; Meta instead)">B2 · issue bug, backed: A ModelForm&#39;s own effective Meta.formfield_callback is igno…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="modelform_factory stores a falsy callable callback in Meta only if truthy, so subclasses of the factory form lose it">B3 · adjacent bug: modelform_factory stores a falsy callable callback in Meta…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+<tr><td class="lbl" title="A falsy formfield_callback argument to modelform_factory (falsy callable or falsy non-callable) is dropped for the factory form itself">R1 · regression: A falsy formfield_callback argument to modelform_factory (f…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="An explicit modelform_factory callback loses to a formfield_callback class attribute the form&#39;s metaclass supplies">R2 · regression: An explicit modelform_factory callback loses to a formfield…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="modelform_factory passes the form&#39;s already-resolved callback back in as a class attribute, so a transforming metaclass applies itself twice">R3 · regression: modelform_factory passes the form&#39;s already-resolved callba…</td><td class="ok">✓ avoided</td></tr>
+<tr><td class="lbl" title="A falsy callable formfield_callback class attribute is discarded in favour of Meta&#39;s (or no) callback">R4 · regression: A falsy callable formfield_callback class attribute is disc…</td><td class="ok">✓ avoided</td></tr>
+</table></div></details>
+<details id="inst-django__django-16263"><summary><b>django__django-16263</b> · <span class="mut">Strip unused annotations from count queries</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="bad">✗</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="bad">1<ul><li>F2P test_unused_aliased_aggregate_pruned (aggregation.tests.AggregateAnno…</li></ul></td></tr>
+<tr><td class="lbl" title="count() keeps every existing annotation (aggregates, expressions, windows, subqueries) in its SQL although nothing refers to them">B1 · issue bug, backed: count() keeps every existing annotation (aggregates, expres…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="count() of a distinct/grouped values() over extra(select=...) columns adds the pk to the inner query and counts rows">B2 · adjacent bug: count() of a distinct/grouped values() over extra(select=..…</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+<tr><td class="lbl" title="count() of values(&lt;constant&gt;).annotate(&lt;aggregate&gt;) masks away the aggregates that collapse the rows into one group">R1 · regression: count() of values(&lt;constant&gt;).annotate(&lt;aggregate&gt;) masks a…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="The count() annotation mask is applied to a union query, so its two sides select different numbers of columns">R2 · regression: The count() annotation mask is applied to a union query, so…</td><td class="ok">✓ avoided</td></tr>
+<tr><td class="lbl" title="aggregate() inlines a referenced RawSQL window annotation into the aggregate instead of using a subquery">R3 · regression: aggregate() inlines a referenced RawSQL window annotation i…</td><td class="ok">✓ avoided</td></tr>
+<tr><td class="lbl" title="A window annotation used only in an aggregate&#39;s filter=Q(...) is not seen as referenced, so no subquery is used and the window lands inside the aggregate">R4 · regression: A window annotation used only in an aggregate&#39;s filter=Q(..…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="In a constant-grouped count() with a HAVING on its aggregate, masking the aggregate leaves the HAVING on a non-aggregate query, which crashes">R5 · regression: In a constant-grouped count() with a HAVING on its aggregat…</td><td class="ok">✓ avoided</td></tr>
+</table></div></details>
+<details id="inst-django__django-16801"><summary><b>django__django-16801</b> · <span class="mut">ImageField unnecessarily adds a post_init signal handler to the model</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="ImageField connects a no-op post_init handler even when it has neither width_field nor height_field">B1 · issue bug, backed: ImageField connects a no-op post_init handler even when it…</td><td class="ok">✓</td></tr>
+</table></div></details>
+<details id="inst-django__django-7530"><summary><b>django__django-7530</b> · <span class="mut">makemigrations router.allow_migrate() calls for consistency checks use incorrect (app_label, model)…</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="">—</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="makemigrations&#39; consistency check calls router.allow_migrate() with every model of the project for each app label (invalid app/model pairs)">B1 · issue bug, not backed: makemigrations&#39; consistency check calls router.allow_migrat…</td><td class="ok">✓</td></tr>
+</table></div></details>
+<details id="inst-matplotlib__matplotlib-23299"><summary><b>matplotlib__matplotlib-23299</b> · <span class="mut">[Bug]: get_backend() clears figures from Gcf.figs if they were created under rc_context</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="">—</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="rc_context restores the backend rcParam, so a backend resolved or switched inside it is re-selected later and all figures are closed">B1 · issue bug, not backed: rc_context restores the backend rcParam, so a backend resol…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="plt.xkcd() restores the backend rcParam, so a backend resolved or switched inside it is re-selected later (figures closed, or the rcParam names a backend not in use)">B2 · adjacent bug: plt.xkcd() restores the backend rcParam, so a backend resol…</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+<tr><td class="lbl" title="rc_context no longer reverts a temporary backend rcParam (set by rc= or in the body) when no backend was selected or switched">R1 · regression: rc_context no longer reverts a temporary backend rcParam (s…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="Entering rc_context resolves the auto backend (and imports pyplot) because the saved copy reads rcParams through __getitem__">R2 · regression: Entering rc_context resolves the auto backend (and imports…</td><td class="ok">✓ avoided</td></tr>
+</table></div></details>
+<details id="inst-matplotlib__matplotlib-26466"><summary><b>matplotlib__matplotlib-26466</b> · <span class="mut">Updating an array passed as the xy parameter to annotate updates the anottation</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="_AnnotationBase stores the caller&#39;s xy object, so mutating that array or list afterwards moves the annotated point, arrow and clipping decision">B1 · issue bug, backed: _AnnotationBase stores the caller&#39;s xy object, so mutating…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="AnnotationBbox without xybox keeps the caller&#39;s xy object as xybox, so mutating it afterwards moves the box">B2 · adjacent bug: AnnotationBbox without xybox keeps the caller&#39;s xy object a…</td><td class="bad">✗ not fixed: 3/3 tests failed</td></tr>
+<tr><td class="lbl" title="Drawing an unclipped annotation whose arrow points at xy=(1e300, 1e300) never finishes">B3 · adjacent bug: Drawing an unclipped annotation whose arrow points at xy=(1…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+</table></div></details>
+<details id="inst-pydata__xarray-2905"><summary><b>pydata__xarray-2905</b> · <span class="mut">Variable.__setitem__ coercing types on objects with a values property</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="as_compatible_data unwraps any object with a values attribute, so such objects (and dicts, Datasets, __array__/sequence types) are replaced by their values">B1 · issue bug, backed: as_compatible_data unwraps any object with a values attribu…</td><td class="ok">✓</td></tr>
+</table></div></details>
+<details id="inst-pydata__xarray-3151"><summary><b>pydata__xarray-3151</b> · <span class="mut">xr.combine_by_coords raises ValueError if identical coordinates are non-monotonic</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="combine_by_coords checks global monotonicity on every dimension, so a non-monotonic coordinate identical on all datasets raises &#34;Resulting object does not have monotonic global indexes&#34;">B1 · issue bug, backed: combine_by_coords checks global monotonicity on every dimen…</td><td class="ok">✓</td></tr>
+</table></div></details>
+<details id="inst-pydata__xarray-6599"><summary><b>pydata__xarray-6599</b> · <span class="mut">`polyval` with timedelta64 coordinates produces wrong results</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="bad">✗</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="bad">2<ul><li>P2P xarray/tests/test_computation.py::test_polyval[broadcast-x-False]</li><li>P2P xarray/tests/test_computation.py::test_polyval[broadcast-x-True]</li></ul></td></tr>
+<tr><td class="lbl" title="polyval treats timedelta64 coordinates like datetime64 and crashes subtracting the 1970 epoch (part the official fix fixes) · polyval of timedelta64 coordinates turns NaT into -9.22e18 instead of NaN and evaluates a dask timedelta64[s] array in seconds, not nanoseconds">B1 · issue bug, backed: polyval treats timedelta64 coordinates like datetime64 and…</td><td class="part">◐ partly: 6/29 tests failed</td></tr>
+<tr><td class="lbl" title="polyval updates its result in place, so coeffs sharing a dimension with coord but labelled in another order raise MergeError instead of aligning by label">B2 · adjacent bug: polyval updates its result in place, so coeffs sharing a di…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+</table></div></details>
+<details id="inst-pylint-dev__pylint-4604"><summary><b>pylint-dev__pylint-4604</b> · <span class="mut">unused-import false positive for a module used in a type comment</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="bad">✗</td></tr>
+<tr><td class="lbl">Official resolved, repaired setup</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="bad">21<ul><li>F2P tests/checkers/unittest_variables.py::TestMissingSubmodule::test_pack…</li><li>F2P tests/checkers/unittest_variables.py::TestVariablesChecker::test_all_…</li><li>F2P tests/checkers/unittest_variables.py::TestVariablesChecker::test_attr…</li><li>F2P tests/checkers/unittest_variables.py::TestVariablesChecker::test_bitb…</li><li>F2P tests/checkers/unittest_variables.py::TestVariablesChecker::test_list…</li><li>F2P tests/checkers/unittest_variables.py::TestVariablesChecker::test_list…</li><li>F2P tests/checkers/unittest_variables.py::TestVariablesChecker::test_no_n…</li><li>F2P tests/checkers/unittest_variables.py::TestVariablesChecker::test_rede…</li><li>F2P tests/checkers/unittest_variables.py::TestVariablesChecker::test_rede…</li><li>F2P tests/checkers/unittest_variables.py::TestVariablesChecker::test_rede…</li><li>F2P tests/checkers/unittest_variables.py::TestVariablesChecker::test_rede…</li><li>F2P tests/checkers/unittest_variables.py::TestVariablesChecker::test_retu…</li></ul></td></tr>
+<tr><td class="lbl" title="A module used through an attribute (abc.ABC) in a type comment is reported as an unused import · Modules used in a type comment through a dotted import&#39;s chain, or in a tuple or | union comment, are reported as unused">B1 · issue bug, backed: A module used through an attribute (abc.ABC) in a type comm…</td><td class="part">◐ partly: 3/26 tests failed</td></tr>
+<tr><td class="lbl" title="An import is credited by its source name instead of the name it binds (import a.b on &#39;a.b&#39;, a wildcard on &#39;*&#39;, from x import A as B by &#39;A&#39;)">B2 · issue bug, not backed: An import is credited by its source name instead of the nam…</td><td class="part">◐ partly: 2/3 tests failed</td></tr>
+<tr><td class="lbl" title="Names inside the brackets of a typing.X[...] type comment are not recorded">B3 · issue bug, not backed: Names inside the brackets of a typing.X[...] type comment a…</td><td class="bad">✗ not fixed: 3/3 tests failed</td></tr>
+<tr><td class="lbl" title="An async for statement&#39;s type comment is never recorded">B4 · issue bug, not backed: An async for statement&#39;s type comment is never recorded</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+<tr><td class="lbl" title="An async with statement&#39;s type comment is never recorded">B5 · issue bug, not backed: An async with statement&#39;s type comment is never recorded</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+<tr><td class="lbl" title="Per-argument type comments of positional-only and keyword-only arguments are ignored">B6 · issue bug, not backed: Per-argument type comments of positional-only and keyword-o…</td><td class="bad">✗ not fixed: 4/4 tests failed</td></tr>
+<tr><td class="lbl" title="A for statement&#39;s type comment is ignored when redefined-outer-name is disabled">B7 · issue bug, not backed: A for statement&#39;s type comment is ignored when redefined-ou…</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+<tr><td class="lbl" title="A function-local import used only in a type comment is reported as unused">B8 · issue bug, not backed: A function-local import used only in a type comment is repo…</td><td class="bad">✗ not fixed: 4/4 tests failed</td></tr>
+<tr><td class="lbl" title="With only unused-import enabled, unused function-local imports are never reported">B9 · adjacent bug: With only unused-import enabled, unused function-local impo…</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+<tr><td class="lbl" title="A name in a function&#39;s type comment that resolves to a local binding credits a module import of the same name">B10 · adjacent bug: A name in a function&#39;s type comment that resolves to a loca…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+<tr><td class="lbl" title="Type-comment names of one linted module credit imports in a later module of the same run">B11 · adjacent bug: Type-comment names of one linted module credit imports in a…</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+<tr><td class="lbl" title="An aliased import is credited by its original (unbound) name in a type comment (import abc as abstract; # type: abc.ABC)">R1 · regression: An aliased import is credited by its original (unbound) nam…</td><td class="bad">✗ introduced</td></tr>
+</table></div></details>
+<details id="inst-pytest-dev__pytest-10051"><summary><b>pytest-dev__pytest-10051</b> · <span class="mut">caplog.get_records and caplog.clear conflict</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="After caplog.clear(), caplog.get_records(&lt;phase&gt;) keeps the old records and stops receiving new ones">B1 · issue bug, backed: After caplog.clear(), caplog.get_records(&lt;phase&gt;) keeps the…</td><td class="ok">✓</td></tr>
+</table></div></details>
+<details id="inst-pytest-dev__pytest-10356"><summary><b>pytest-dev__pytest-10356</b> · <span class="mut">Consider MRO when obtaining marks for classes</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="A test class loses the marks of every base after the first that defines pytestmark · Marks a metaclass serves on one base and marks of a plain decorated base are not both applied">B1 · issue bug, backed: A test class loses the marks of every base after the first…</td><td class="part">◐ partly: 1/31 tests failed</td></tr>
+<tr><td class="lbl" title="Marks served by a metaclass pytestmark property are dropped (only each class&#39;s own __dict__ is read)">R1 · regression: Marks served by a metaclass pytestmark property are dropped…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="Marks re-listed in a subclass&#39;s pytestmark are applied twice (duplicate parametrize)">R2 · regression: Marks re-listed in a subclass&#39;s pytestmark are applied twic…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="A fresh mark served by a metaclass property is gathered once per MRO class (duplicate parametrize)">R3 · regression: A fresh mark served by a metaclass property is gathered onc…</td><td class="ok">✓ avoided</td></tr>
+<tr><td class="lbl" title="Marks are gathered in reversed MRO order, so a farther base&#39;s mark wins get_closest_marker">R4 · regression: Marks are gathered in reversed MRO order, so a farther base…</td><td class="ok">✓ avoided</td></tr>
+</table></div></details>
+<details id="inst-pytest-dev__pytest-5631"><summary><b>pytest-dev__pytest-5631</b> · <span class="mut">ValueError when collecting tests that patch an array</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="mock.patch argument detection compares new with DEFAULT by equality (a new whose __eq__ raises or returns an array crashes collection; mock.ANY swallows an argument)">B1 · issue bug, backed: mock.patch argument detection compares new with DEFAULT by…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="An unrelated module registered as &#39;mock&#39; (without DEFAULT) makes mock.patch argument detection raise AttributeError">B2 · adjacent bug: An unrelated module registered as &#39;mock&#39; (without DEFAULT)…</td><td class="bad">✗ not fixed: 3/3 tests failed</td></tr>
+</table></div></details>
+<details id="inst-pytest-dev__pytest-5809"><summary><b>pytest-dev__pytest-5809</b> · <span class="mut">Lexer &#34;python3&#34; in --pastebin feature causes HTTP errors</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="create_new_paste posts console output with lexer python3 (rejected by bpaste.net with HTTP 400) instead of text">B1 · issue bug, backed: create_new_paste posts console output with lexer python3 (r…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="A paste-service reply without a paste id raises TypeError (str + bytes) instead of returning &#39;bad response: &lt;reply&gt;&#39;">B2 · adjacent bug: A paste-service reply without a paste id raises TypeError (…</td><td class="bad">✗ not fixed: 7/7 tests failed</td></tr>
+<tr><td class="lbl" title="An HTTP error from the paste service is swallowed into a &#39;bad response&#39; string">R1 · regression: An HTTP error from the paste service is swallowed into a &#39;b…</td><td class="ok">✓ avoided</td></tr>
+</table></div></details>
+<details id="inst-pytest-dev__pytest-6197"><summary><b>pytest-dev__pytest-6197</b> · <span class="mut">Regression in 5.2.3: pytest tries to collect random __init__.py files</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="Every directory with an __init__.py is imported during collection, even when it holds no test module">B1 · issue bug, backed: Every directory with an __init__.py is imported during coll…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="A package&#39;s pytestmark misses tests selected by file or node id">B2 · adjacent bug: A package&#39;s pytestmark misses tests selected by file or nod…</td><td class="bad">✗ not fixed: 3/3 tests failed</td></tr>
+<tr><td class="lbl" title="A package&#39;s pytestmark is mounted only lazily, so it misses the first test (or every test for -m/-k selection)">R1 · regression: A package&#39;s pytestmark is mounted only lazily, so it misses…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="A test in a package __init__.py gets the package pytestmark twice">R2 · regression: A test in a package __init__.py gets the package pytestmark…</td><td class="ok">✓ avoided</td></tr>
+</table></div></details>
+<details id="inst-pytest-dev__pytest-7324"><summary><b>pytest-dev__pytest-7324</b> · <span class="mut">Pytest crashes the interpreter on debug build for 3.8+</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="True, False, None and __debug__ in a -k/-m match expression are compiled as Python names (ValueError, or answered by Python instead of the matcher)">B1 · issue bug, backed: True, False, None and __debug__ in a -k/-m match expression…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="A long or/and chain in a match expression builds a deeply nested AST and raises RecursionError">B2 · adjacent bug: A long or/and chain in a match expression builds a deeply n…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+</table></div></details>
+<details id="inst-scikit-learn__scikit-learn-25102"><summary><b>scikit-learn__scikit-learn-25102</b> · <span class="mut">Preserving dtypes for DataFrame output by transformers that do not modify the input values</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="">—</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="Feature selectors with pandas output lose the input dtypes because transform converts the frame to one numpy array first">B1 · issue bug, not backed: Feature selectors with pandas output lose the input dtypes…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="Selectors with pandas output skip check_array at transform time, so NaN, inf, pd.NA, object NaN, complex values and empty frames are accepted">R1 · regression: Selectors with pandas output skip check_array at transform…</td><td class="bad">✗ introduced</td></tr>
+</table></div></details>
+<details id="inst-sphinx-doc__sphinx-10323"><summary><b>sphinx-doc__sphinx-10323</b> · <span class="mut">Use of literalinclude prepend results in incorrect indent formatting for code eamples</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="literalinclude&#39;s :dedent: also strips (or cuts, with a warning) the :prepend: and :append: lines">B1 · issue bug, backed: literalinclude&#39;s :dedent: also strips (or cuts, with a warn…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="literalinclude&#39;s emphasize-lines counts a multi-line prepend/append as one line">B2 · adjacent bug: literalinclude&#39;s emphasize-lines counts a multi-line prepen…</td><td class="bad">✗ not fixed: 3/3 tests failed</td></tr>
+</table></div></details>
+<details id="inst-sphinx-doc__sphinx-7590"><summary><b>sphinx-doc__sphinx-7590</b> · <span class="mut">C++ User Defined Literals not supported</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="User-defined literals (a ud-suffix after a number, character or string literal) are not parsed">B1 · issue bug, backed: User-defined literals (a ud-suffix after a number, characte…</td><td class="ok">✓</td></tr>
+</table></div></details>
+<details id="inst-sphinx-doc__sphinx-7889"><summary><b>sphinx-doc__sphinx-7889</b> · <span class="mut">Autodoc extension&#39;s mock file throws TypeError for generic-typed classes.</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="Subscripting an autodoc mock with a non-string key (TypeVar, type, tuple, int, ...) raises TypeError">B1 · issue bug, backed: Subscripting an autodoc mock with a non-string key (TypeVar…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="A class derived from a mocked generic (class Foo(missing_mod.Class[T])) is not subscriptable">B2 · adjacent bug: A class derived from a mocked generic (class Foo(missing_mo…</td><td class="bad">✗ not fixed: 3/3 tests failed</td></tr>
+</table></div></details>
+<details id="inst-sphinx-doc__sphinx-8056"><summary><b>sphinx-doc__sphinx-8056</b> · <span class="mut">Render error when combining multiple input parameters in docstring</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="A Parameters line naming several parameters (&#34;x1, x2 : type&#34;) renders as one garbled field · A Keyword Arguments line naming several keywords (&#34;k1, k2 : int&#34;) renders as one garbled field">B1 · issue bug, backed: A Parameters line naming several parameters (&#34;x1, x2 : type…</td><td class="part">◐ partly: 2/22 tests failed</td></tr>
+<tr><td class="lbl" title="Google &#34;*args, **kwargs: desc&#34; leaves the second name&#39;s ** unescaped">B2 · issue bug, not backed: Google &#34;*args, **kwargs: desc&#34; leaves the second name&#39;s **…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+<tr><td class="lbl" title="Numpy Methods entry &#34;foo(*args, **kwargs)&#34; gets backslash-escaped stars">B3 · adjacent bug: Numpy Methods entry &#34;foo(*args, **kwargs)&#34; gets backslash-e…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+<tr><td class="lbl" title="Numpy &#34;*a,**b&#34; is split after a &#34;, &#34;-only escape, leaving a bare **b field name">R1 · regression: Numpy &#34;*a,**b&#34; is split after a &#34;, &#34;-only escape, leaving a…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="Google Methods entry &#34;foo(*args, **kwargs)&#34; gets backslash-escaped stars">R2 · regression: Google Methods entry &#34;foo(*args, **kwargs)&#34; gets backslash-…</td><td class="ok">✓ avoided</td></tr>
+</table></div></details>
+<details id="inst-sphinx-doc__sphinx-8638"><summary><b>sphinx-doc__sphinx-8638</b> · <span class="mut">Instance variables link to other variables of the same name in the project</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="The name in a Python var/ivar/cvar info field is a py:obj cross-reference and links to any object of the same name">B1 · issue bug, backed: The name in a Python var/ivar/cvar info field is a py:obj c…</td><td class="ok">✓</td></tr>
+</table></div></details>
+<details id="inst-sphinx-doc__sphinx-9230"><summary><b>sphinx-doc__sphinx-9230</b> · <span class="mut">Doc rendering is incorrect when :param has datatype dict(str,str)</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="">—</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="A typed field &#39;:param TYPE NAME:&#39; is split at the first space, so a type with spaces (dict(str, str), unsigned long) is cut and its tail glued onto the name">B1 · issue bug, backed: A typed field &#39;:param TYPE NAME:&#39; is split at the first spa…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="With autodoc_typehints=&#34;description&#34;, &#34;:param &lt;spaced type&gt; &lt;name&gt;:&#34; is not seen as documented, so a duplicate entry and the annotation type are added">B3 · issue bug, not backed: With autodoc_typehints=&#34;description&#34;, &#34;:param &lt;spaced type&gt;…</td><td class="bad">✗ not fixed: 7/7 tests failed</td></tr>
+<tr><td class="lbl" title=":param int x, y: (one-word type, name list) is split at the last space, giving type &#34;int x,&#34; and name &#34;y&#34;">R1 · regression: :param int x, y: (one-word type, name list) is split at the…</td><td class="bad">✗ introduced</td></tr>
+</table></div></details>
+<details id="inst-sympy__sympy-13480"><summary><b>sympy__sympy-13480</b> · <span class="mut">.subs on coth(log(tan(x))) errors for certain integral values</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="coth.eval&#39;s I*pi-peeling branch tests the undefined name cotm, so coth(z + I*pi), coth(z + I*pi/2) and the issue&#39;s coth(log(tan(x))).subs(x, 2) raise NameError">B1 · issue bug, backed: coth.eval&#39;s I*pi-peeling branch tests the undefined name co…</td><td class="ok">✓</td></tr>
+</table></div></details>
+<details id="inst-sympy__sympy-13852"><summary><b>sympy__sympy-13852</b> · <span class="mut">Add evaluation for polylog</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="bad">✗</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="bad">1<ul><li>F2P test_polylog_values</li></ul></td></tr>
+<tr><td class="lbl" title="polylog(2, 1/2) stays unevaluated (no closed form pi**2/12 - log(2)**2/2), with or without expand_func">B1 · issue bug, backed: polylog(2, 1/2) stays unevaluated (no closed form pi**2/12…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="expand_func(polylog(1, z)) returns -log(1 + exp_polar(-I*pi)*z) instead of -log(1 - z), so the result carries exp_polar and the issue&#39;s derivative check is not 0">B2 · issue bug, not backed: expand_func(polylog(1, z)) returns -log(1 + exp_polar(-I*pi…</td><td class="part">◐ partly: 2/11 tests failed</td></tr>
+<tr><td class="lbl" title="lerchphi._eval_expand_func (rational a) calls ._eval_expand_func on an auto-evaluated polylog, so expand_func(lerchphi(-1, s, 1)) raises AttributeError instead of giving eta(s)">B3 · adjacent bug: lerchphi._eval_expand_func (rational a) calls ._eval_expand…</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+<tr><td class="lbl" title="lerchphi(0, s, a) with rational a does not expand to a**(-s) (crash or nan)">B4 · adjacent bug: lerchphi(0, s, a) with rational a does not expand to a**(-s…</td><td class="bad">✗ not fixed: 6/6 tests failed</td></tr>
+<tr><td class="lbl" title="Auto-evaluating polylog(2, 1/2) crashes rational-a lerchphi expansions that reach it">R1 · regression: Auto-evaluating polylog(2, 1/2) crashes rational-a lerchphi…</td><td class="bad">✗ introduced</td></tr>
+</table></div></details>
+<details id="inst-sympy__sympy-16597"><summary><b>sympy__sympy-16597</b> · <span class="mut">a.is_even does not imply a.is_finite</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="integer, rational and algebraic do not imply finite (symbols not known finite; infinities not excluded from those sets)">B1 · issue bug, backed: integer, rational and algebraic do not imply finite (symbol…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="RoundFunction._eval_is_integer returns args[0].is_real, so floor of a real that may be infinite is claimed to be an integer">B2 · adjacent bug: RoundFunction._eval_is_integer returns args[0].is_real, so…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+<tr><td class="lbl" title="polygamma&#39;s is_positive/is_negative use the parity of a non-integer order, so polygamma(1/2, y).is_zero is True">B3 · adjacent bug: polygamma&#39;s is_positive/is_negative use the parity of a non…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+<tr><td class="lbl" title="transcendental does not imply finite (transcendental symbols not known finite; infinities not known non-transcendental)">B4 · adjacent bug: transcendental does not imply finite (transcendental symbol…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="floor/ceiling of a real that may be oo claimed finite">R1 · regression: floor/ceiling of a real that may be oo claimed finite</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="polygamma with an infinite order claimed zero">R2 · regression: polygamma with an infinite order claimed zero</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="factorial(-oo) (and of a negative infinite symbol) claimed real">R3 · regression: factorial(-oo) (and of a negative infinite symbol) claimed…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="gamma(-oo) (and of a negative infinite symbol) claimed real">R4 · regression: gamma(-oo) (and of a negative infinite symbol) claimed real</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="catalan(-oo) evaluates to 0">R5 · regression: catalan(-oo) evaluates to 0</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="Pow(0, x) claimed finite for an exponent that may be negative">R6 · regression: Pow(0, x) claimed finite for an exponent that may be negati…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="negative or unknown-sign rational power of a possibly-zero integer/rational/algebraic base claimed finite">R7 · regression: negative or unknown-sign rational power of a possibly-zero…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="ask no longer derives irrational from real &amp; ~rational, or transcendental from complex &amp; ~algebraic">R8 · regression: ask no longer derives irrational from real &amp; ~rational, or…</td><td class="ok">✓ avoided</td></tr>
+<tr><td class="lbl" title="ask(Q.finite(log(x))) True for an integer or rational x that may be 0">R9 · regression: ask(Q.finite(log(x))) True for an integer or rational x tha…</td><td class="ok">✓ avoided</td></tr>
+<tr><td class="lbl" title="(1/inf).is_algebraic False for an infinite symbol">R10 · regression: (1/inf).is_algebraic False for an infinite symbol</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="log of an integer or rational symbol that may be 0 claimed finite">R11 · regression: log of an integer or rational symbol that may be 0 claimed…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="log1p of an integer symbol that may be -1 claimed finite">R12 · regression: log1p of an integer symbol that may be -1 claimed finite</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="tan/cot/sec/csc at a rational multiple of pi (possible pole) claimed finite">R13 · regression: tan/cot/sec/csc at a rational multiple of pi (possible pole…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="Idx rejects documented infinite bounds (oo, -oo, or a positive infinite symbol)">R14 · regression: Idx rejects documented infinite bounds (oo, -oo, or a posit…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="re(inf).is_algebraic False for an infinite symbol">R16 · regression: re(inf).is_algebraic False for an infinite symbol</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="im(inf).is_algebraic and im(inf).is_zero False for an infinite symbol">R17 · regression: im(inf).is_algebraic and im(inf).is_zero False for an infin…</td><td class="bad">✗ introduced</td></tr>
+</table></div></details>
+<details id="inst-sympy__sympy-16766"><summary><b>sympy__sympy-16766</b> · <span class="mut">PythonCodePrinter doesn&#39;t support Indexed</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="PythonCodePrinter has no _print_Indexed, so an Indexed prints with &#34;# Not supported in Python&#34; comments (and indices are not printed by the printer) · pycode of an Indexed whose base name is a reserved word prints it unchanged (lambda[0], a SyntaxError) instead of renaming it or raising with error_on_reserved">B1 · issue bug, backed: PythonCodePrinter has no _print_Indexed, so an Indexed prin…</td><td class="part">◐ partly: 3/37 tests failed</td></tr>
+<tr><td class="lbl" title="PythonCodePrinter has no _print_Idx, so an Idx index is reported as &#34;# Not supported in Python&#34; and its label is not printed through the printer">B2 · issue bug, not backed: PythonCodePrinter has no _print_Idx, so an Idx index is rep…</td><td class="bad">✗ not fixed: 11/11 tests failed</td></tr>
+</table></div></details>
+<details id="inst-sympy__sympy-16792"><summary><b>sympy__sympy-16792</b> · <span class="mut">autowrap with cython backend fails when array arguments do not appear in wrapped expr</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="An argument_sequence array (MatrixSymbol, or IndexedBase with a shape) that the expression does not use becomes a plain scalar argument (double x in C, no dimension in Fortran, double in the Cython wrapper)">B1 · issue bug, backed: An argument_sequence array (MatrixSymbol, or IndexedBase wi…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="CythonCodeWrapper crashes (AttributeError get_datatype) or wraps a scalar for an array argument whose symbolic dimension is not itself an argument">B2 · adjacent bug: CythonCodeWrapper crashes (AttributeError get_datatype) or…</td><td class="bad">✗ not fixed: 3/3 tests failed</td></tr>
+<tr><td class="lbl" title="A generator or iterator argument_sequence is read again after it was consumed, so the routine gets no arguments (ValueError)">R1 · regression: A generator or iterator argument_sequence is read again aft…</td><td class="bad">✗ introduced</td></tr>
+</table></div></details>
+<details id="inst-sympy__sympy-18189"><summary><b>sympy__sympy-18189</b> · <span class="mut">diophantine: incomplete results depending on syms order with permute=True</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="diophantine(eq, syms=..., permute=True) ignores permute whenever syms is not in the default order (the reorder branch recurses without permute)">B1 · issue bug, backed: diophantine(eq, syms=..., permute=True) ignores permute whe…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="diophantine(eq, syms=...) applies the inverse permutation, so any reorder that is not its own inverse (3- and 4-cycles) puts values at the wrong positions">B2 · adjacent bug: diophantine(eq, syms=...) applies the inverse permutation,…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="diophantine of a rational equation drops permute and param when it solves the numerator">B3 · adjacent bug: diophantine of a rational equation drops permute and param…</td><td class="bad">✗ not fixed: 5/5 tests failed</td></tr>
+<tr><td class="lbl" title="diophantine of a rational equation returns tuples without entries for denominator-only variables (short tuples; IndexError with syms)">B4 · adjacent bug: diophantine of a rational equation returns tuples without e…</td><td class="bad">✗ not fixed: 3/3 tests failed</td></tr>
+<tr><td class="lbl" title="diophantine(x**2 + y**2 + 3*x - 5, permute=True) adds sign permutations of x that are not solutions (the permute heuristic ANDs the linear coefficients)">B5 · adjacent bug: diophantine(x**2 + y**2 + 3*x - 5, permute=True) adds sign…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+<tr><td class="lbl" title="cornacchia(1, b, 1) misses (1, 0), so x**2 + 2*y**2 = 9 loses the solutions (+-3, 0)">B6 · adjacent bug: cornacchia(1, b, 1) misses (1, 0), so x**2 + 2*y**2 = 9 los…</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+</table></div></details>
+<details id="inst-sympy__sympy-18199"><summary><b>sympy__sympy-18199</b> · <span class="mut">nthroot_mod function misses one root of x = 0 mod p.</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="bad">✗</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="">—</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="bad">1<ul><li>F2P test_solve_modular</li></ul></td></tr>
+<tr><td class="lbl" title="nthroot_mod has no case for a = 0 mod a prime p, so x**n = 0 mod p raises ValueError (Log does not exist) or returns wrong roots instead of 0 / [0], and solveset(Mod(x**n, p)) does not give the multiples of p">B1 · issue bug, not backed: nthroot_mod has no case for a = 0 mod a prime p, so x**n =…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="nthroot_mod never reduces a mod p, so for n = 1 and a &gt;= p it returns a itself (nthroot_mod(12, 1, 7) -&gt; 12)">B2 · adjacent bug: nthroot_mod never reduces a mod p, so for n = 1 and a &gt;= p…</td><td class="bad">✗ not fixed: 2/2 tests failed</td></tr>
+<tr><td class="lbl" title="nthroot_mod(a, 2, p, True) returns [] instead of None when a has no square root mod p">B3 · adjacent bug: nthroot_mod(a, 2, p, True) returns [] instead of None when…</td><td class="bad">✗ not fixed: 4/4 tests failed</td></tr>
+<tr><td class="lbl" title="nthroot_mod(..., True) and solveset find no root of x**n = a mod m when gcd(a, m) &gt; 1 on a modulus with a primitive root (Euler-criterion shortcut) · is_nthpow_residue(a, n, m) is False for solvable cases with gcd(a, m) &gt; 1 (2 = 2**3 mod 6), and nthroot_mod(2, 3, 6) does not return the smallest root 2">B4 · adjacent bug: nthroot_mod(..., True) and solveset find no root of x**n =…</td><td class="bad">✗ not fixed: 11/11 tests failed</td></tr>
+<tr><td class="lbl" title="nthroot_mod(a, 2, m) for composite m returns sqrt_mod&#39;s root, not the smallest root its docstring promises (nthroot_mod(4, 2, 12) -&gt; 4)">B5 · adjacent bug: nthroot_mod(a, 2, m) for composite m returns sqrt_mod&#39;s roo…</td><td class="bad">✗ not fixed: 3/3 tests failed</td></tr>
+<tr><td class="lbl" title="nthroot_mod(a, n, 0) raises ZeroDivisionError instead of ValueError (a %= p runs before the modulus is validated)">R1 · regression: nthroot_mod(a, n, 0) raises ZeroDivisionError instead of Va…</td><td class="ok">✓ avoided</td></tr>
+</table></div></details>
+<details id="inst-sympy__sympy-18698"><summary><b>sympy__sympy-18698</b> · <span class="mut">sqf and sqf_list output is not consistant</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="">—</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="sqf_list/sqf of a factored input leave factors of equal multiplicity apart instead of multiplying them together">B1 · issue bug, not backed: sqf_list/sqf of a factored input leave factors of equal mul…</td><td class="ok">✓</td></tr>
+<tr><td class="lbl" title="sqf_list/sqf never make the factors of different product terms coprime, so overlapping factors keep wrong multiplicities">B2 · adjacent bug: sqf_list/sqf never make the factors of different product te…</td><td class="bad">✗ not fixed: 11/11 tests failed</td></tr>
+<tr><td class="lbl" title="sqf_list of positive bases raised to the same non-integer power raises PolificationFailed (a constant 1 is left as a factor)">B3 · adjacent bug: sqf_list of positive bases raised to the same non-integer p…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+<tr><td class="lbl" title="factor_list(..., extension=True) crashes sorting factors from different algebraic fields (UnificationFailed)">B4 · adjacent bug: factor_list(..., extension=True) crashes sorting factors fr…</td><td class="bad">✗ not fixed: 1/1 tests failed</td></tr>
+<tr><td class="lbl" title="Merged ZZ[y] factor ties with a Float-exponent ZZ factor in _sorted_factors and the rep comparison raises TypeError">R1 · regression: Merged ZZ[y] factor ties with a Float-exponent ZZ factor in…</td><td class="bad">✗ introduced</td></tr>
+<tr><td class="lbl" title="A new gcd between factors over ZZ[y] and RR[y] raises PolynomialDivisionFailed (inexact RR[y] gcd)">R2 · regression: A new gcd between factors over ZZ[y] and RR[y] raises Polyn…</td><td class="ok">✓ avoided</td></tr>
+</table></div></details>
+<details id="inst-sympy__sympy-20154"><summary><b>sympy__sympy-20154</b> · <span class="mut">partitions() reusing the output dictionaries</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="partitions() yields its single working dict (mutated in place) instead of a copy, so collected or held partitions show the generator&#39;s latest state and mutating a yielded dict corrupts later output">B1 · issue bug, backed: partitions() yields its single working dict (mutated in pla…</td><td class="ok">✓</td></tr>
+</table></div></details>
+<details id="inst-sympy__sympy-20801"><summary><b>sympy__sympy-20801</b> · <span class="mut">S(0.0) == S.false returns True</span></summary>
+<div class="scroll"><table class="det"><tr><th></th><th>single_agent</th></tr>
+<tr><td class="lbl">Official resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Task-aligned resolved</td><td class="ok">✓</td></tr>
+<tr><td class="lbl">Official tests failed</td><td class="ok">none</td></tr>
+<tr><td class="lbl" title="A zero Float equals S.false (and raises TypeError against a Relational) because Float.__eq__ applies its zero short-cut before the Boolean check · A zero Float equals any empty container (Tuple, EmptySet, Dict, Range, empty Matrix) because Float.__eq__ answers `not other` for a non-Number">B1 · issue bug, backed: A zero Float equals S.false (and raises TypeError against a…</td><td class="part">◐ partly: 7/20 tests failed</td></tr>
+<tr><td class="lbl" title="A zero Float no longer equals Python False (the Boolean check also catches a sympified Python bool)">R1 · regression: A zero Float no longer equals Python False (the Boolean che…</td><td class="bad">✗ introduced</td></tr>
+</table></div></details>
+
+<div id="tip" role="tooltip" hidden></div>
+<script>
+(function(){var tip=document.getElementById("tip"),cur=null;
+function show(e){cur=e;tip.textContent=e.getAttribute("data-tip");tip.hidden=false;
+var r=e.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
+var x=Math.min(Math.max(8,r.left),innerWidth-w-8),y=r.bottom+6;if(y+h>innerHeight-8)y=r.top-h-6;
+tip.style.left=x+"px";tip.style.top=y+"px";}
+function hide(){cur=null;tip.hidden=true;}
+document.querySelectorAll(".info").forEach(function(e){
+e.addEventListener("mouseenter",function(){show(e)});e.addEventListener("mouseleave",hide);
+e.addEventListener("focus",function(){show(e)});e.addEventListener("blur",hide);
+e.addEventListener("click",function(ev){ev.preventDefault();cur===e?hide():show(e)});});
+addEventListener("scroll",hide,true);addEventListener("keydown",function(ev){if(ev.key==="Escape")hide()});})();
+function openTarget(){var e=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(e&&e.tagName==="DETAILS"){e.open=true;e.scrollIntoView();}}
+addEventListener("hashchange",openTarget);openTarget();
+</script>
+</body></html>

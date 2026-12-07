@@ -1,0 +1,37 @@
+bugs:
+- id: B1
+  kind: original
+  title: translate_url() passes an optional named group that did not match as None, giving "None" in the
+    URL or no translation
+  tests:
+  - test_b1_digit_optional_absent (i18n.patterns.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_many_optionals_sparse (i18n.patterns.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_nested_optional_inner_absent (i18n.patterns.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_optional_absent_absolute_url_with_query (i18n.patterns.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_optional_absent_in_translated_namespaced_include (i18n.patterns.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_optional_absent_not_language_prefixed (i18n.patterns.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_optional_absent_prefix_default_language_false (i18n.patterns.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_set_language_redirect (i18n.patterns.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_two_optionals_first_present (i18n.patterns.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_two_optionals_second_present (i18n.patterns.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_word_optional_absent (i18n.patterns.test_zz_hidden_b1.HiddenB1Tests)
+- id: B2
+  kind: original
+  title: translate_url() reverses an unnamed optional group that did not match as "None" (or gives up)
+  tests:
+  - test_b2_nested_unnamed_optional_absent (i18n.patterns.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_only_group_unnamed_optional_absent (i18n.patterns.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_two_unnamed_optionals_both_absent (i18n.patterns.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_two_unnamed_optionals_first_absent (i18n.patterns.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_two_unnamed_optionals_second_absent (i18n.patterns.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_unnamed_digit_optional_absent (i18n.patterns.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_unnamed_optional_absent (i18n.patterns.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_unnamed_optional_absent_script_prefix (i18n.patterns.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_unnamed_optional_absent_translated_include (i18n.patterns.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_unnamed_optional_absent_unicode (i18n.patterns.test_zz_hidden_b2.HiddenB2Tests)
+- id: B3
+  kind: original
+  title: translate_url() raises ValueError for a match with positional args plus extra kwargs
+  tests:
+  - test_b3_positional_args_with_extra_kwargs (i18n.patterns.test_zz_hidden_b3.HiddenB3Tests)
+  - test_b3_positional_args_with_extra_kwargs_absent_optional (i18n.patterns.test_zz_hidden_b3.HiddenB3Tests)

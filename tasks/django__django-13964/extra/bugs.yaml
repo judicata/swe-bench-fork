@@ -1,0 +1,41 @@
+bugs:
+- id: B1a
+  kind: original
+  title: A FK assigned an unsaved object with a CharField primary key keeps the stale '' after the object's
+    key is set and saved
+  tests:
+  - test_b1a_bulk_create (many_to_one.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_constructor_assignment (many_to_one.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_issue_example (many_to_one.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_no_db_constraint (many_to_one.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_non_empty_edge_values (many_to_one.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_nullable_fk (many_to_one.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_one_to_one (many_to_one.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_reassignment (many_to_one.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_self_referential_fk (many_to_one.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_two_children_share_parent (many_to_one.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_two_fks_on_one_model (many_to_one.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_unsaved_parent_attribute_follows_key (many_to_one.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_update_existing_child (many_to_one.test_zz_hidden_b1a.HiddenB1aTests)
+  - test_b1a_update_fields (many_to_one.test_zz_hidden_b1a.HiddenB1aTests)
+- id: B1b
+  kind: original
+  title: A FK with a to_field CharField target or to a BinaryField primary key keeps (or mis-refreshes)
+    the stale empty value after the object's key is set
+  tests:
+  - test_b1b_binary_primary_key (many_to_one.test_zz_hidden_b1b.HiddenB1bTests)
+  - test_b1b_to_field_char (many_to_one.test_zz_hidden_b1b.HiddenB1bTests)
+- id: B2
+  kind: original
+  title: A to_field FK whose target value was None at assignment is refreshed with the parent's primary
+    key instead of its to_field value
+  tests:
+  - test_b2_integer_to_field_points_at_other_row (many_to_one.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_integer_to_field_zero (many_to_one.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_nullable_to_field_never_set (many_to_one.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_nullable_to_field_set_after_assignment (many_to_one.test_zz_hidden_b2.HiddenB2Tests)
+- id: R1
+  kind: regression
+  title: A legitimately empty to_field value is replaced by the parent's pk (KeyError 'parent' on save)
+  tests:
+  - test_r1_to_field_empty_string_kept (many_to_one.test_zz_hidden_r1.HiddenR1Tests)

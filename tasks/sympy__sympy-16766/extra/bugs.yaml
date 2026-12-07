@@ -1,0 +1,64 @@
+bugs:
+- id: B1a
+  kind: original
+  title: PythonCodePrinter has no _print_Indexed, so an Indexed prints with "# Not supported in Python"
+    comments (and indices are not printed by the printer)
+  tests:
+  - test_b1a_issue_example
+  - test_b1a_printer_method
+  - test_b1a_two_indices
+  - test_b1a_symbolic_indices
+  - test_b1a_negative_index
+  - test_b1a_large_index
+  - test_b1a_string_base
+  - test_b1a_symbol_base
+  - test_b1a_shape_not_printed
+  - test_b1a_unicode_names
+  - test_b1a_index_known_func
+  - test_b1a_index_settings
+  - test_b1a_index_mod
+  - test_b1a_nested_indexed
+  - test_b1a_reserved_index
+  - test_b1a_no_reserved_error
+  - test_b1a_dummy_base
+  - test_b1a_tuple_base
+  - test_b1a_in_arithmetic
+  - test_b1a_in_function
+  - test_b1a_power
+  - test_b1a_negation
+  - test_b1a_piecewise
+  - test_b1a_relational
+  - test_b1a_sum
+  - test_b1a_matrix
+  - test_b1a_assign_to
+  - test_b1a_not_supported_set
+  - test_b1a_numpy_printer
+  - test_b1a_mpmath_printer
+  - test_b1a_scipy_printer
+  - test_b1a_lambda_printer
+  - test_b1a_sympy_printer
+  - test_b1a_lambdify_source
+- id: B1b
+  kind: original
+  title: pycode of an Indexed whose base name is a reserved word prints it unchanged (lambda[0], a SyntaxError)
+    instead of renaming it or raising with error_on_reserved
+  tests:
+  - test_b1b_lambda_base
+  - test_b1b_none_base
+  - test_b1b_error_on_reserved
+- id: B2
+  kind: original
+  title: PythonCodePrinter has no _print_Idx, so an Idx index is reported as "# Not supported in Python"
+    and its label is not printed through the printer
+  tests:
+  - test_b2_idx_index
+  - test_b2_two_ranged_idx
+  - test_b2_symbolic_bounds
+  - test_b2_idx_in_expression
+  - test_b2_expression_label
+  - test_b2_reserved_label
+  - test_b2_product_eval
+  - test_b2_assign_to_idx
+  - test_b2_idx_both_sides
+  - test_b2_sum_over_idx
+  - test_b2_numpy_printer

@@ -1,0 +1,390 @@
+{
+  "test_zero_not_false": {
+    "category": "A",
+    "split_from": null
+  },
+  "test_seterr": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_mod": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_divmod": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_igcd": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_igcd_lehmer": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_igcd2": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_ilcm": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_igcdex": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Integer_new": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Rational_new": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Number_new": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Number_cmp": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Rational_cmp": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Float": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_float_mpf": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Float_RealElement": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Float_default_to_highprec_from_str": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Float_eval": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Float_issue_2107": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_14289": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Float_from_tuple": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Infinity": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Infinity_2": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Mul_Infinity_Zero": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Div_By_Zero": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Infinity_inequations": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_NaN": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_special_numbers": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_powers": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_integer_nthroot_overflow": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_integer_log": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_isqrt": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_powers_Integer": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_powers_Rational": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_powers_Float": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_abs1": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_accept_int": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_dont_accept_str": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_int": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_real_bug": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_bug_sqrt": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_pi_Pi": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_no_len": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_3321": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_3692": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_3423": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_3449": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_13890": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Integer_factors": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Rational_factors": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_4107": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_IntegerInteger": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Rational_gcd_lcm_cofactors": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Float_gcd_lcm_cofactors": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_4611": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_conversion_to_mpmath": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_relational": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Integer_as_index": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Rational_int": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_zoo": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_4122": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_GoldenRatio_expand": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_TribonacciConstant_expand": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_as_content_primitive": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_hashing_sympy_integers": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_rounding_issue_4172": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Catalan_EulerGamma_prec": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Catalan_rewrite": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_bool_eq": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Float_eq": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_int_NumberSymbols": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_6640": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_6349": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_mpf_norm": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_latex": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_7742": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_simplify_AlgebraicNumber": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Float_idempotence": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_comp1": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_9491": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_10063": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_10020": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_invert_numbers": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_mod_inverse": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_golden_ratio_rewrite_as_sqrt": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_tribonacci_constant_rewrite_as_sqrt": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_comparisons_with_unknown_type": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_NumberSymbol_comparison": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Integer_precision": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Integer_ceiling_floor": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_ComplexInfinity": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Infinity_floor_ceiling_power": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_One_power": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_NegativeInfinity": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_6133": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_abc": {
+    "category": "P",
+    "split_from": null
+  }
+}

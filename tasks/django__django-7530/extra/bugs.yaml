@@ -1,0 +1,14 @@
+bugs:
+- id: B1
+  kind: original
+  title: makemigrations' consistency check calls router.allow_migrate() with every model of the project
+    for each app label (invalid app/model pairs)
+  tests:
+  - test_b1_router_gets_valid_pairs (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_app_label_given_still_valid_pairs (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_router_chain_gets_valid_pairs (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_app_without_models_not_asked (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_each_own_model_asked_once (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_strict_router_does_not_break (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_invalid_pair_does_not_enable_check (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_modelless_app_does_not_enable_check (migrations.test_zz_hidden_b1.HiddenB1Tests)

@@ -1,0 +1,594 @@
+{
+  "test_factor_terms": {
+    "category": "B",
+    "split_from": null
+  },
+  "test_Poly_mixed_operations": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_from_dict": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_from_list": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_from_poly": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_from_expr": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly__new__": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly__args": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly__gens": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_zero": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_one": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly__unify": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_free_symbols": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_PurePoly_free_symbols": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly__eq__": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_PurePoly__eq__": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_PurePoly_Poly": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_get_domain": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_set_domain": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_get_modulus": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_set_modulus": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_add_ground": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_sub_ground": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_mul_ground": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_quo_ground": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_exquo_ground": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_abs": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_neg": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_add": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_sub": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_mul": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_13079": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_sqr": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_pow": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_divmod": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_eq_ne": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_nonzero": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_properties": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_is_irreducible": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_subs": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_replace": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_reorder": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_ltrim": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_has_only_gens": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_to_ring": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_to_field": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_to_exact": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_retract": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_slice": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_coeffs": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_monoms": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_terms": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_all_coeffs": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_all_monoms": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_all_terms": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_termwise": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_length": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_as_dict": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_as_expr": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_lift": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_deflate": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_inject": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_eject": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_exclude": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly__gen_to_level": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_degree": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_degree_list": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_total_degree": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_homogenize": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_homogeneous_order": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_LC": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_TC": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_EC": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_coeff": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_nth": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_LM": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_LM_custom_order": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_EM": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_LT": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_ET": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_max_norm": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_l1_norm": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_clear_denoms": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_rat_clear_denoms": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_integrate": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_diff": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_9585": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_eval": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly___call__": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_parallel_poly_from_expr": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_pdiv": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_div": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_7864": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_gcdex": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_revert": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_subresultants": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_resultant": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_discriminant": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_dispersion": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_gcd_list": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_lcm_list": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_gcd": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_gcd_numbers_vs_polys": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_terms_gcd": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_trunc": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_monic": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_content": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_primitive": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_compose": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_shift": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_transform": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sturm": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_gff": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_norm": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sqf_norm": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_sqf": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_factor": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_factor_large": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_factor_noeval": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_intervals": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_refine_root": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_count_roots": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_root": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_real_roots": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_all_roots": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_nroots": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_ground_roots": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_nth_power_roots_poly": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_torational_factor_list": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_cancel": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_reduced": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_groebner": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_fglm": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_is_zero_dimensional": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_GroebnerBasis": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_poly": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_keep_coeff": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_poly_matching_consistency": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_noncommutative": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_to_rational_coeffs": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_as_list": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_11198": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_Poly_precision": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_12400": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_14364": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_15669": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_17988": {
+    "category": "P",
+    "split_from": null
+  },
+  "test_issue_18205": {
+    "category": "P",
+    "split_from": null
+  }
+}

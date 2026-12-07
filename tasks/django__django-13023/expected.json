@@ -1,0 +1,54 @@
+{
+  "instance_id": "django__django-13023",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "test_invalid_value__A (model_fields.test_decimalfield.DecimalFieldTests)": {
+        "base": "error"
+      },
+      "test_invalid_value__B (model_fields.test_decimalfield.DecimalFieldTests)": {
+        "base": "error"
+      },
+      "test_invalid_value__N (model_fields.test_decimalfield.DecimalFieldTests)": {
+        "base": "pass"
+      },
+      "test_lookup_really_big_value (model_fields.test_decimalfield.DecimalFieldTests)": {
+        "base": "pass"
+      },
+      "test_default (model_fields.test_decimalfield.DecimalFieldTests)": {
+        "base": "pass"
+      },
+      "test_filter_with_strings (model_fields.test_decimalfield.DecimalFieldTests)": {
+        "base": "pass"
+      },
+      "test_get_prep_value (model_fields.test_decimalfield.DecimalFieldTests)": {
+        "base": "pass"
+      },
+      "test_max_decimal_places_validation (model_fields.test_decimalfield.DecimalFieldTests)": {
+        "base": "pass"
+      },
+      "test_max_digits_validation (model_fields.test_decimalfield.DecimalFieldTests)": {
+        "base": "pass"
+      },
+      "test_max_whole_digits_validation (model_fields.test_decimalfield.DecimalFieldTests)": {
+        "base": "pass"
+      },
+      "Trailing zeros in the fractional part aren't truncated.": {
+        "base": "pass"
+      },
+      "test_save_without_float_conversion (model_fields.test_decimalfield.DecimalFieldTests)": {
+        "base": "pass"
+      },
+      "test_to_python (model_fields.test_decimalfield.DecimalFieldTests)": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    }
+  }
+}

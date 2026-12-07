@@ -1,0 +1,16 @@
+repo: sympy/sympy
+base_commit: 09786a173e7a0a488f46dd6000177c23e5d24eed
+environment_setup_commit: 70381f282f2d9d039da860e391fe51649df2779d
+version: '1.5'
+created_at: '2019-05-09T03:40:54Z'
+difficulty: 15 min - 1 hour
+image: swebench/sweb.eval.x86_64.sympy_1776_sympy-16792:latest
+log_parser: parse_log_sympy
+eval_type: pass_and_fail
+instance_id: sympy__sympy-16792
+image_digest: sha256:2cb71c3fea9be968b204a39cb1af5d178f32af3cf916b0383f51c65f9c3181ab
+image_pinned: swebench/sweb.eval.x86_64.sympy_1776_sympy-16792@sha256:2cb71c3fea9be968b204a39cb1af5d178f32af3cf916b0383f51c65f9c3181ab
+platform: linux/amd64
+datasets:
+- swebv-fork
+split: test

@@ -1,0 +1,50 @@
+{
+  "test_runshell_use_environ__A (backends.base.test_client.SimpleDatabaseClientTests)": {
+    "category": "A",
+    "split_from": "test_runshell_use_environ (backends.base.test_client.SimpleDatabaseClientTests)"
+  },
+  "test_runshell_use_environ__C (backends.base.test_client.SimpleDatabaseClientTests)": {
+    "category": "C",
+    "split_from": "test_runshell_use_environ (backends.base.test_client.SimpleDatabaseClientTests)"
+  },
+  "test_settings_to_cmd_args_env (backends.base.test_client.SimpleDatabaseClientTests)": {
+    "category": "N",
+    "split_from": null
+  },
+  "test_accent (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+    "category": "N",
+    "split_from": null
+  },
+  "test_basic (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+    "category": "N",
+    "split_from": null
+  },
+  "test_column (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+    "category": "N",
+    "split_from": null
+  },
+  "test_crash_password_does_not_leak (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+    "category": "N",
+    "split_from": null
+  },
+  "test_nopass (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+    "category": "A",
+    "split_from": null
+  },
+  "test_parameters (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+    "category": "A",
+    "split_from": null
+  },
+  "test_passfile (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+    "category": "N",
+    "split_from": null
+  },
+  "test_service (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+    "category": "N",
+    "split_from": null
+  },
+  "test_ssl_certificate (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)": {
+    "category": "N",
+    "split_from": null
+  }
+}

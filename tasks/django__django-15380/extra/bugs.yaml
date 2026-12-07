@@ -1,0 +1,33 @@
+bugs:
+- id: B1
+  kind: original
+  title: Renaming a model and one of its fields in the same run crashes the autodetector with KeyError
+    (new model state looked up under the old name)
+  tests:
+  - test_b1_issue_example (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_interactive_questioner (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_field_rename_declined (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_several_fields_of_different_types (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_several_fields_of_same_type (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_same_db_column (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_kept_model_fk_to_renamed_model (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_fk_field_renamed_on_renamed_model (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_two_renamed_models (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_renamed_models_in_two_apps (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_unicode_names (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_unique_together_follows_field (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_index_follows_field (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_primary_key_field (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_m2m_field (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_with_new_unrelated_model (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_cross_app_fk_to_renamed_model (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_both_models_renamed_fk_field_renamed (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_self_fk_renamed (migrations.test_zz_hidden_b1.HiddenB1Tests)
+  - test_b1_questioner_gets_new_model_name (migrations.test_zz_hidden_b1.HiddenB1Tests)
+- id: B2
+  kind: original
+  title: A rename of a model whose old name is reused by a new unmanaged model is folded into a single
+    CreateModel
+  tests:
+  - test_b2_unmanaged_model_reuses_old_name (migrations.test_zz_hidden_b2.HiddenB2Tests)
+  - test_b2_unmanaged_model_reuses_old_name_with_new_field_name (migrations.test_zz_hidden_b2.HiddenB2Tests)

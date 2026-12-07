@@ -1,0 +1,49 @@
+{
+  "instance_id": "sympy__sympy-13852",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "test_polylog_values__A": {
+        "base": "fail"
+      },
+      "test_polylog_values__D": {
+        "base": "fail"
+      },
+      "test_zeta_eval": {
+        "base": "pass"
+      },
+      "test_dirichlet_eta_eval": {
+        "base": "pass"
+      },
+      "test_stieltjes": {
+        "base": "pass"
+      },
+      "test_stieltjes_evalf": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B4": {
+      "status": "validated",
+      "official_fix": "leaves"
+    },
+    "R1": {
+      "status": "validated",
+      "proven": true
+    },
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    },
+    "B2": {
+      "status": "validated",
+      "official_fix": "partly"
+    },
+    "B3": {
+      "status": "validated",
+      "official_fix": "leaves"
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "instance_id": "sphinx-doc__sphinx-8638",
+  "fork_version": "1.0.0-dev",
+  "quarantined": [],
+  "passes": {
+    "b": {
+      "tests/test_domain_py.py::test_info_field_list_var": {
+        "base": "fail"
+      },
+      "tests/test_domain_py.py::test_function_signatures": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_domain_py_xrefs": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_domain_py_objects": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_resolve_xref_for_properties": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_domain_py_find_obj": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_get_full_qualified_name": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_parse_annotation": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pyfunction_signature": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pyfunction_signature_full": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pyfunction_signature_full_py38": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pyfunction_with_number_literals": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_optional_pyfunction_signature": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pyexception_signature": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_exceptions_module_is_ignored": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pydata_signature": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pydata_signature_old": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pyobject_prefix": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pydata": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pyfunction": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pyclass_options": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pymethod_options": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pyclassmethod": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pystaticmethod": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pyattribute": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pydecorator_signature": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_pydecoratormethod_signature": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_canonical": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_info_field_list": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_module_index": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_module_index_submodule": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_module_index_not_collapsed": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_modindex_common_prefix": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_noindexentry": {
+        "base": "pass"
+      },
+      "tests/test_domain_py.py::test_warn_missing_reference": {
+        "base": "pass"
+      }
+    }
+  },
+  "bugs": {
+    "B1": {
+      "status": "validated",
+      "official_fix": "fixes"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+bugs:
+- id: B1
+  kind: original
+  title: ImageField connects a no-op post_init handler even when it has neither width_field nor height_field
+  tests:
+  - test_b1_no_dimensions_not_connected (model_fields.test_zz_hidden_b1.HiddenB1Tests.test_b1_no_dimensions_not_connected)
+  - test_b1_empty_string_dimensions_not_connected (model_fields.test_zz_hidden_b1.HiddenB1Tests.test_b1_empty_string_dimensions_not_connected)
+  - test_b1_explicit_none_dimensions_not_connected (model_fields.test_zz_hidden_b1.HiddenB1Tests.test_b1_explicit_none_dimensions_not_connected)
+  - test_b1_two_fields_without_dimensions_not_connected (model_fields.test_zz_hidden_b1.HiddenB1Tests.test_b1_two_fields_without_dimensions_not_connected)
+  - test_b1_cloned_field_not_connected (model_fields.test_zz_hidden_b1.HiddenB1Tests.test_b1_cloned_field_not_connected)
+  - test_b1_inherited_from_abstract_not_connected (model_fields.test_zz_hidden_b1.HiddenB1Tests.test_b1_inherited_from_abstract_not_connected)
+  - test_b1_user_receiver_is_the_only_receiver (model_fields.test_zz_hidden_b1.HiddenB1Tests.test_b1_user_receiver_is_the_only_receiver)
+  - test_b1_mixed_fields_only_dimension_field_handled (model_fields.test_zz_hidden_b1.HiddenB1Tests.test_b1_mixed_fields_only_dimension_field_handled)
+  - test_b1_no_handler_calls_on_init (model_fields.test_zz_hidden_b1.HiddenB1Tests.test_b1_no_handler_calls_on_init)
+  - test_b1_no_handler_calls_loading_from_db (model_fields.test_zz_hidden_b1.HiddenB1DbTests.test_b1_no_handler_calls_loading_from_db)
